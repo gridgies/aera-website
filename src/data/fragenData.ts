@@ -113,7 +113,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Symptome, die oft übersehen werden",
-          text: "Weniger bekannte, aber häufig berichtete frühe Perimenopause-Symptome: Herzrasen und Herzstolpern (Palpitationen) durch Veränderungen des autonomen Nervensystems, auch ohne Hitzewallungen. Migräne verändert sich oder tritt erstmals auf – Östrogenschwankungen sind ein bekannter Migräne-Trigger. Brain Fog und Vergesslichkeit: Östrogen unterstützt kognitive Funktionen im Hippocampus. Diffuse Gelenkschmerzen und Muskelsteifigkeit morgens, die oft mit Rheuma verwechselt werden. Trockene Haut und Schleimhäute – auch Scheidentrockenheit beginnt früher als gedacht. Erhöhte Empfindlichkeit gegenüber Alkohol, Koffein und Stress. Veränderung des Körpergeruchs. All diese Symptome können Jahre vor Hitzewallungen beginnen.",
+          text: "Weniger bekannte, aber häufig berichtete frühe Perimenopause-Symptome: Herzrasen und Herzstolpern (Palpitationen) durch Veränderungen des autonomen Nervensystems, auch ohne Hitzewallungen. Migräne verändert sich oder tritt erstmals auf – Östrogenschwankungen sind ein bekannter Migräne-Trigger. Brain Fog und Vergesslichkeit: Östrogen unterstützt kognitive Funktionen im Hippocampus. Diffuse Gelenkschmerzen und Muskelsteifigkeit morgens, die oft mit Rheuma verwechselt werden. Trockene Haut und Schleimhäute – auch Scheidentrockenheit beginnt früher als gedacht. Erhöhte Empfindlichkeit gegenüber Alkohol, Koffein und Stress. Veränderung des Körpergeruchs. All diese Symptome können Jahre vor Hitzewallungen beginnen. Ein vollständiges Hormonpanel – FSH, Östradiol, Progesteron, AMH und TSH – beim Frauenarzt gibt Aufschluss und ermöglicht frühzeitige Unterstützung.",
         },
       ],
     },
@@ -152,7 +152,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Warum wird Hashimoto so oft spät erkannt?",
-          text: "Hashimoto wird im Durchschnitt 5–10 Jahre zu spät erkannt, weil mehrere Faktoren zusammenkommen. Erstens sind die Symptome unspezifisch – Müdigkeit, Gewichtszunahme und Stimmungsprobleme werden häufig als Burnout, Depressionen oder einfach 'Stress' fehlgedeutet. Zweitens liegt TSH oft noch im Normbereich, selbst wenn die Autoimmunreaktion bereits aktiv ist und Schilddrüsengewebe angegriffen wird – viele Ärzte testen nur TSH, nicht die entscheidenden Antikörper. Drittens schwanken die Symptome – in guten Phasen verschwinden Beschwerden fast ganz, was die Diagnose weiter verzögert. Wer klassische Symptome hat, sollte explizit nach TPO-Antikörpern und fT3 fragen – und nicht nur auf einen TSH-Wert warten.",
+          text: "Hashimoto wird im Durchschnitt 5–10 Jahre zu spät erkannt, weil mehrere Faktoren zusammenkommen. Erstens sind die Symptome unspezifisch – Müdigkeit, Gewichtszunahme und Stimmungsprobleme werden häufig als Burnout, Depressionen oder einfach 'Stress' fehlgedeutet. Zweitens liegt TSH oft noch im Normbereich, selbst wenn die Autoimmunreaktion bereits aktiv ist und Schilddrüsengewebe angegriffen wird – viele Ärzte testen nur TSH, nicht die entscheidenden Antikörper. Drittens schwanken die Symptome – in guten Phasen verschwinden Beschwerden fast ganz, was die Diagnose weiter verzögert. Wer klassische Symptome hat, sollte explizit nach TPO-Antikörpern und fT3 fragen – und nicht nur auf einen TSH-Wert warten. Frühzeitige Diagnose ermöglicht eine gezielte Behandlung mit Selen, Ernährungsanpassung und bei Bedarf Hormontherapie – und kann irreversible Schäden am Schilddrüsengewebe verlangsamen.",
         },
       ],
     },
@@ -273,7 +273,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Langfristige Strategien",
-          text: "Regelmäßiger Ausdauersport (mindestens 150 Minuten pro Woche) reduziert nachweislich Häufigkeit und Intensität von Hitzewallungen und verbessert Schlaf und Stimmung erheblich. Pflanzliche Präparate: Traubsilberkerze (Cimicifuga racemosa, 20–40 mg täglich) ist das am besten untersuchte Mittel – Meta-Analysen zeigen eine Reduktion von Hitzewallungen um ca. 26 %. Rotklee-Isoflavone (40–80 mg täglich) helfen ebenfalls moderat. Entspannungstechniken (Yoga, Meditations-basierte Atemübungen) sind durch Cochrane-Reviews als wirksam bestätigt. Schlafumgebung auf 16–18 °C kühlen und atmungsaktive Bettwäsche verwenden. Bei stark alltagsbeeinträchtigenden Hitzewallungen ist die Hormonersatztherapie (HRT) mit Abstand die wirksamste Behandlung – sie spricht bei 80–90 % der Frauen an.",
+          text: "Regelmäßiger Ausdauersport (mindestens 150 Minuten pro Woche) reduziert nachweislich Häufigkeit und Intensität von Hitzewallungen und verbessert Schlaf und Stimmung erheblich. Pflanzliche Präparate: Traubsilberkerze (Cimicifuga racemosa, 20–40 mg täglich) ist das am besten untersuchte Mittel – Meta-Analysen zeigen eine Reduktion von Hitzewallungen um ca. 26 %. Rotklee-Isoflavone (40–80 mg täglich) helfen ebenfalls moderat. Entspannungstechniken (Yoga, Meditations-basierte Atemübungen) sind durch Cochrane-Reviews als wirksam bestätigt. Schlafumgebung auf 16–18 °C kühlen und atmungsaktive Bettwäsche verwenden. Bei stark alltagsbeeinträchtigenden Hitzewallungen ist die Hormonersatztherapie (HRT) mit Abstand die wirksamste Behandlung – sie spricht bei 80–90 % der Frauen an. Eine Kombination aus Lebensstilmaßnahmen, pflanzlichen Mitteln und bei starken Beschwerden HRT bietet den effektivsten und individuell abstimmbaren Schutz.",
         },
       ],
     },
@@ -460,7 +460,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Was hilft bei Progesteronmangel?",
-          text: "Lifestyle: Stressreduktion ist der wichtigste Hebel. Schlaf priorisieren, Gewicht normalisieren. Magnesium und B6 unterstützen die Progesteronsynthese. Mönchspfeffer (Vitex agnus-castus) fördert über LH die Gelbkörperfunktion. Medizinisch: Mikronisiertes Progesteron (Utrogest, Progestan) ist bioidentisch und gut verträglich – oral eingenommen gleichzeitig schlaffördernd.",
+          text: "Lifestyle: Stressreduktion ist der wichtigste Hebel. Schlaf priorisieren, Gewicht normalisieren. Magnesium und B6 unterstützen die Progesteronsynthese. Mönchspfeffer (Vitex agnus-castus) fördert über LH die Gelbkörperfunktion. Medizinisch: Mikronisiertes Progesteron (Utrogest, Progestan) ist bioidentisch und gut verträglich – oral eingenommen gleichzeitig schlaffördernd. Wer Progesteron natürlich optimieren möchte, sollte Stressreduktion und Schlaf priorisieren, da chronisches Cortisol über den Pregnenolon-Steal die Progesteronproduktion direkt hemmt.",
         },
       ],
     },
@@ -586,7 +586,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Was ist aussagekräftiger?",
-          text: "Symptome und ihre Entwicklung über Zeit sind für die Diagnose der Perimenopause oft verlässlicher als ein Einzeltest. Eine Gynäkologin kann mit einem vollständigen ärztlichen Bluttest (FSH, LH, Östradiol, AMH, Progesteron, TSH und Antikörper) ein genaues Bild der Hormonsituation erstellen. Wichtig: Die Hormone müssen zum richtigen Zeitpunkt im Zyklus gemessen werden – Östradiol und FSH idealerweise an Tag 3–5, Progesteron an Tag 19–22. Ein Symptomtagebuch über 2–3 Monate, in dem Zykluslänge, Stimmung, Schlaf und Beschwerden notiert werden, liefert Ihrer Gynäkologin oft mehr Informationen als ein einmaliger Urintest.",
+          text: "Symptome und ihre Entwicklung über Zeit sind für die Diagnose der Perimenopause oft verlässlicher als ein Einzeltest. Eine Gynäkologin kann mit einem vollständigen ärztlichen Bluttest (FSH, LH, Östradiol, AMH, Progesteron, TSH und Antikörper) ein genaues Bild der Hormonsituation erstellen. Wichtig: Die Hormone müssen zum richtigen Zeitpunkt im Zyklus gemessen werden – Östradiol und FSH idealerweise an Tag 3–5, Progesteron an Tag 19–22. Ein Symptomtagebuch über 2–3 Monate, in dem Zykluslänge, Stimmung, Schlaf und Beschwerden notiert werden, liefert Ihrer Gynäkologin oft mehr Informationen als ein einmaliger Urintest. Die Kombination aus Heimtest und professionellem Blutpanel ergibt das vollständigste und zuverlässigste Bild der hormonellen Situation.",
         },
       ],
     },
@@ -624,7 +624,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Was die Dauer beeinflusst",
-          text: "Genetik ist der stärkste Einflussfaktor: Wann Ihre Mutter und Großmutter in die Menopause kamen, gilt als der verlässlichste Vorhersagewert für den eigenen Zeitpunkt. Rauchen beschleunigt den Follikelverlust und verfrüht die Menopause um durchschnittlich 1–2 Jahre – das Risiko steigt proportional zur Rauchdauer. Körpergewicht hat eine zweiseitige Rolle: Untergewicht und intensiver Ausdauersport können Zyklen destabilisieren, während Übergewicht die hormonellen Schwankungen in der Perimenopause verstärkt. Chronischer Stress erhöht dauerhaft Cortisol, was Progesteron verdrängt und die HPA-Achse belastet. Autoimmunerkrankungen wie Hashimoto sowie bestimmte Operationen oder Chemotherapie können die Perimenopause erheblich früher einsetzen lassen.",
+          text: "Genetik ist der stärkste Einflussfaktor: Wann Ihre Mutter und Großmutter in die Menopause kamen, gilt als der verlässlichste Vorhersagewert für den eigenen Zeitpunkt. Rauchen beschleunigt den Follikelverlust und verfrüht die Menopause um durchschnittlich 1–2 Jahre – das Risiko steigt proportional zur Rauchdauer. Körpergewicht hat eine zweiseitige Rolle: Untergewicht und intensiver Ausdauersport können Zyklen destabilisieren, während Übergewicht die hormonellen Schwankungen in der Perimenopause verstärkt. Chronischer Stress erhöht dauerhaft Cortisol, was Progesteron verdrängt und die HPA-Achse belastet. Autoimmunerkrankungen wie Hashimoto sowie bestimmte Operationen oder Chemotherapie können die Perimenopause erheblich früher einsetzen lassen. AMH (Anti-Müller-Hormon) ist der verlässlichste Marker, um die verbleibende Ovarialreserve zu messen und den voraussichtlichen Zeitpunkt der Menopause abzuschätzen.",
         },
       ],
     },
@@ -861,7 +861,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum TSH allein nicht reicht",
-          text: "TSH misst nicht direkt die Schilddrüsenhormone, sondern das Steuersignal der Hirnanhangsdrüse. Die eigentlich aktiven Hormone sind fT3 und fT4. Es ist möglich, dass TSH normal ist, aber fT3 (das aktive Hormon) zu niedrig ist – weil die Umwandlung von T4 zu T3 gestört ist.",
+          text: "TSH misst nicht direkt die Schilddrüsenhormone, sondern das Steuersignal der Hirnanhangsdrüse. Die eigentlich aktiven Hormone sind fT3 und fT4. Es ist möglich, dass TSH normal ist, aber fT3 (das aktive Hormon) zu niedrig ist – weil die Umwandlung von T4 zu T3 gestört ist. Diese Umwandlung findet hauptsächlich in Leber, Darm und peripherem Gewebe statt und kann durch Entzündung, Selenmangel, Insulinresistenz oder chronischen Stress beeinträchtigt werden. Ein normales TSH schließt deshalb weder eine suboptimale Schilddrüsenfunktion noch Hashimoto aus – ein erweitertes Schilddrüsenpanel ist entscheidend.",
         },
         {
           heading: "Der 'Normbereich' ist zu weit",
@@ -869,11 +869,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Hashimoto ohne TSH-Veränderung",
-          text: "In frühen Phasen von Hashimoto kann TSH jahrelang normal sein, während die Autoimmunreaktion (messbar durch erhöhte TPO-Antikörper) aktiv ist und Symptome verursacht. Ohne Antikörpertest bleibt Hashimoto oft jahrelang unerkannt.",
+          text: "In frühen Phasen von Hashimoto kann TSH jahrelang normal sein, während die Autoimmunreaktion (messbar durch erhöhte TPO-Antikörper) aktiv ist und Symptome verursacht. Ohne Antikörpertest bleibt Hashimoto oft jahrelang unerkannt. Studien zeigen, dass TPO-Antikörper im Durchschnitt 7–10 Jahre positiv sein können, bevor TSH den Normbereich verlässt – Antikörper sind das entscheidende Frühwarnsystem und sollten bei jedem Verdacht mitgemessen werden.",
         },
         {
           heading: "Andere Ursachen bei normalem TSH",
-          text: "Wenn TSH, fT3, fT4 und Antikörper alle normal sind: andere Ursachen prüfen. Ferritin unter 70 µg/l, Vitamin D unter 30 ng/ml, Vitamin B12 unter 300 pg/ml, Östrogenmangel (Perimenopause) oder Cortisol-Dysregulation können identische Symptome wie eine Schilddrüsenstörung verursachen.",
+          text: "Wenn TSH, fT3, fT4 und Antikörper alle normal sind: andere Ursachen prüfen. Ferritin unter 70 µg/l, Vitamin D unter 30 ng/ml, Vitamin B12 unter 300 pg/ml, Östrogenmangel (Perimenopause) oder Cortisol-Dysregulation können identische Symptome wie eine Schilddrüsenstörung verursachen. In diesem Fall empfiehlt sich ein erweitertes Blutbild: Ferritin, 25-OH-Vitamin D, Vitamin B12, Homocystein, Nüchterninsulin, Östradiol und Cortisol-Tagesprofil. Viele Patientinnen erhalten nach Jahren mit normalem TSH und persistierenden Beschwerden erst durch dieses erweiterte Panel eine ursächliche Diagnose. Ein ganzheitlicher Ansatz – Schilddrüse, Mikronährstoffe, Stresshormone und Sexualhormone gemeinsam betrachten – ist der Schlüssel.",
         },
       ],
     },
@@ -986,11 +986,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Symptome, die oft übersehen werden",
-          text: "Weniger bekannte, aber klinisch relevante Zeichen einer Schilddrüsenunterfunktion: Verlangsamte Reflexe (testbar beim Neurologen mit dem Reflexhammer – bei Hypothyreose ist die Entspannungsphase des Reflexes verlangsamt). Geschwollenes, aufgedunsenes Gesicht morgens, besonders die Augenlider (Myxödem – Flüssigkeitseinlagerung durch veränderte Gewebseigenschaften). Erhöhter Cholesterinspiegel trotz gesunder Ernährung (T3-Mangel hemmt den Cholesterinabbau in der Leber). Carpal-Tunnel-Syndrom durch Wassereinlagerungen, die den Nerv komprimieren. Unregelmäßiger Zyklus, starke Periodenblutungen oder Zyklusaussetzer – Schilddrüsenhormone sind für die Reproduktionshormonachse essenziell.",
+          text: "Weniger bekannte, aber klinisch relevante Zeichen einer Schilddrüsenunterfunktion: Verlangsamte Reflexe (testbar beim Neurologen mit dem Reflexhammer – bei Hypothyreose ist die Entspannungsphase des Reflexes verlangsamt). Geschwollenes, aufgedunsenes Gesicht morgens, besonders die Augenlider (Myxödem – Flüssigkeitseinlagerung durch veränderte Gewebseigenschaften). Erhöhter Cholesterinspiegel trotz gesunder Ernährung (T3-Mangel hemmt den Cholesterinabbau in der Leber). Carpal-Tunnel-Syndrom durch Wassereinlagerungen, die den Nerv komprimieren. Unregelmäßiger Zyklus, starke Periodenblutungen oder Zyklusaussetzer – Schilddrüsenhormone sind für die Reproduktionshormonachse essenziell. Viele Frauen mit Schilddrüsenunterfunktion berichten zudem über erhöhte Kälteempfindlichkeit, brüchige Nägel, trockene Augen und häufige Infekte – das Immunsystem arbeitet bei Hypothyreose ebenfalls suboptimal.",
         },
         {
           heading: "Wann ist Hashimoto die Ursache?",
-          text: "In Deutschland ist Hashimoto Thyreoiditis die mit Abstand häufigste Ursache einer Schilddrüsenunterfunktion bei Frauen – sie erklärt schätzungsweise 90 % aller Hypothyreose-Fälle. Der Unterschied zur einfachen Hypothyreose: Bei Hashimoto sind TPO-Antikörper (Thyreoperoxidase-Antikörper) erhöht, was die zugrunde liegende Autoimmunreaktion nachweist. Bei gewöhnlicher Hypothyreose ohne Autoimmunkomponente (z.B. nach Radiojodtherapie oder Schilddrüsenoperation) sind die Antikörper normal. Die Behandlung mit L-Thyroxin ist in beiden Fällen ähnlich, aber das Wissen um Hashimoto ermöglicht gezieltere Maßnahmen: Selen-Supplementierung, Stressreduktion und Kontrolle von Nahrungsmittelunverträglichkeiten zur Reduktion der Autoimmunaktivität.",
+          text: "In Deutschland ist Hashimoto Thyreoiditis die mit Abstand häufigste Ursache einer Schilddrüsenunterfunktion bei Frauen – sie erklärt schätzungsweise 90 % aller Hypothyreose-Fälle. Der Unterschied zur einfachen Hypothyreose: Bei Hashimoto sind TPO-Antikörper (Thyreoperoxidase-Antikörper) erhöht, was die zugrunde liegende Autoimmunreaktion nachweist. Bei gewöhnlicher Hypothyreose ohne Autoimmunkomponente (z.B. nach Radiojodtherapie oder Schilddrüsenoperation) sind die Antikörper normal. Die Behandlung mit L-Thyroxin ist in beiden Fällen ähnlich, aber das Wissen um Hashimoto ermöglicht gezieltere Maßnahmen: Selen-Supplementierung, Stressreduktion und Kontrolle von Nahrungsmittelunverträglichkeiten zur Reduktion der Autoimmunaktivität. Frauen mit Schilddrüsenunterfunktion haben ein erhöhtes Risiko für Herzerkrankungen, Osteoporose und Depression bei dauerhaft unzureichender Behandlung – regelmäßige TSH-Kontrolle alle 6–12 Monate ist essenziell.",
         },
       ],
     },
@@ -1033,11 +1033,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Wie lange dauert ein Hashimoto-Schub?",
-          text: "Die Dauer variiert erheblich: Leichte Schübe können wenige Tage bis zwei Wochen dauern. Mittelschwere Schübe halten typischerweise 2–6 Wochen an. Schwere Schübe mit stark erhöhten Antikörpern können mehrere Monate dauern.",
+          text: "Die Dauer variiert erheblich: Leichte Schübe können wenige Tage bis zwei Wochen dauern. Mittelschwere Schübe halten typischerweise 2–6 Wochen an. Schwere Schübe mit stark erhöhten Antikörpern können mehrere Monate dauern. Während eines Schubs sollte intensive sportliche Belastung vermieden werden, da Übertraining die Autoimmunaktivität weiter erhöhen kann.",
         },
         {
           heading: "Was hilft bei einem Hashimoto-Schub?",
-          text: "Ruhe und Stressreduktion als wichtigste Maßnahme. L-Thyroxin-Dosis überprüfen lassen. Selen 200 µg täglich – reduziert oxidativen Stress in der Schilddrüse. Vitamin D optimieren (40–60 ng/ml). Entzündungshemmende Ernährung: wenig Zucker, viel Omega-3. Jodquellen einschränken: keine hochdosierten Algenpräparate. Schlaf priorisieren.",
+          text: "Ruhe und Stressreduktion als wichtigste Maßnahme. L-Thyroxin-Dosis überprüfen lassen. Selen 200 µg täglich – reduziert oxidativen Stress in der Schilddrüse. Vitamin D optimieren (40–60 ng/ml). Entzündungshemmende Ernährung: wenig Zucker, viel Omega-3. Jodquellen einschränken: keine hochdosierten Algenpräparate. Schlaf priorisieren. Therapeutisches Ziel: Anti-TPO-Antikörper unter 100 IU/mL als Orientierungswert. Bei anhaltend schweren Schüben kann ein kurzer Corticosteroid-Kurs in enger Abstimmung mit dem Endokrinologen die akute Entzündungsreaktion dämpfen. Die Erholungszeit nach einem schweren Schub beträgt oft 4–12 Wochen mit angepasster Schonung und Stressreduktion.",
         },
       ],
     },
@@ -1165,11 +1165,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Welche Bluttests bei Haarausfall sinnvoll sind",
-          text: "Beim Arztgespräch sollten diese Werte aktiv angesprochen werden: Ferritin (Zielwert >70 µg/l), TSH, fT3, fT4 und Anti-TPO (Schilddrüse und Hashimoto), Östradiol und FSH (Perimenopause), Testosteron und DHEA-S (Androgenisierung), Vitamin D (25-OH), Zink und Biotin. Ein TSH-Wert allein ist nicht ausreichend – fT3 und Antikörper können trotz normalem TSH pathologisch sein.",
+          text: "Beim Arztgespräch sollten diese Werte aktiv angesprochen werden: Ferritin (Zielwert >70 µg/l), TSH, fT3, fT4 und Anti-TPO (Schilddrüse und Hashimoto), Östradiol und FSH (Perimenopause), Testosteron und DHEA-S (Androgenisierung), Vitamin D (25-OH), Zink und Biotin. Ein TSH-Wert allein ist nicht ausreichend – fT3 und Antikörper können trotz normalem TSH pathologisch sein. Trichoskopie (Dermatoskopie der Kopfhaut) kann diffusen von androgenetischem Haarausfall unterscheiden und die Therapieentscheidung wesentlich erleichtern. Zeitfaktor: Je früher Ursachen erkannt und behandelt werden, desto besser die Regenerationschancen der Haarfollikel. Ernährungsoptimierung – ausreichend Protein, Eisen, Zink und Biotin aus natürlichen Lebensmitteln – sollte parallel zu jeder medizinischen Behandlung konsequent erfolgen.",
         },
         {
           heading: "Was wirklich hilft – je nach Ursache",
-          text: "Bei Ferritinmangel: Eisenpräparate bringen Haarwachstum erst nach 3–6 Monaten zurück. Bei Hashimoto: Korrekte L-Thyroxin-Einstellung und Selen 200 µg täglich (senkt Antikörper und unterstützt Schilddrüse). Bei Östrogenmangel: Hormontherapie (topisch oder systemisch) zeigt den stärksten Effekt. Bei Androgenisierung: Anti-androgene Therapie, ggf. Speironolacton. Allgemein: Stressreduktion, Zink, Biotin – aber Supplemente helfen nur bei tatsächlichem Mangel.",
+          text: "Bei Ferritinmangel: Eisenpräparate bringen Haarwachstum erst nach 3–6 Monaten zurück. Eisenbisglycinat ist magenverträglicher als Eisensulfat. Zielwert: Ferritin über 70–100 µg/l. Bei Hashimoto: Korrekte L-Thyroxin-Einstellung (TSH-Ziel: 0,5–2,0 mU/L) und Selen 200 µg täglich (senkt Antikörper und unterstützt die T4-zu-T3-Umwandlung). Bei Östrogenmangel in der Perimenopause: Hormontherapie (topisch oder systemisch) zeigt den stärksten Effekt auf Haarfollikel, da diese Östrogenrezeptoren tragen. Bei Androgenisierung (PCOS): Anti-androgene Therapie, ggf. Spironolacton oder Flutamid, nach dermatologischer oder gynäkologischer Abklärung. Allgemein hilfreich: Stressreduktion (Cortisol verlängert die Telogenfase), Zink (25 mg täglich bei Mangel), Biotin (nur bei tatsächlichem Biotinmangel wirksam – unkritisches Supplementieren zeigt keine Wirkung). Minoxidil (topisch, 2–5 %) ist die einzige dermatologisch belegte topische Option bei androgenetischem Haarausfall und kann ergänzend eingesetzt werden. Geduld ist entscheidend: Haarwachstumszyklen dauern 3–6 Monate.",
         },
       ],
     },
@@ -1205,11 +1205,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Vorteile der Hormonersatztherapie",
-          text: "HRT lindert vasomotorische Symptome (Hitzewallungen, Nachtschweiß) bei 80–90 % der Frauen wirksam. Weitere belegte Vorteile: Verbesserung von Schlaf, Stimmung und Libido. Schutz vor Osteoporose (belegt durch multiple RCTs). Reduzierung des kardiovaskulären Risikos, wenn in den ersten 10 Jahren nach Menopause begonnen (Window of Opportunity). Schutz vor urogenitaler Atrophie (lokale Östrogentherapie). Mögliche Reduktion des Demenzrisikos bei frühem Beginn.",
+          text: "HRT lindert vasomotorische Symptome (Hitzewallungen, Nachtschweiß) bei 80–90 % der Frauen wirksam – das ist die stärkste Wirkung aller verfügbaren Optionen. Weitere belegte Vorteile: Verbesserung von Schlaf, Stimmung und Libido innerhalb von 4–8 Wochen nach Therapiebeginn. Schutz vor Osteoporose: HRT ist eine der wirksamsten Methoden zur Knochendichteerhaltung; RCTs zeigen eine Frakturrisikoreduktion von bis zu 33 %. Reduzierung des kardiovaskulären Risikos, wenn in den ersten 10 Jahren nach Menopause begonnen (Window of Opportunity-Hypothese; ELITE-Studie 2016). Schutz vor urogenitaler Atrophie (lokale Östrogentherapie als Zäpfchen oder Creme): Lindert Scheidentrockenheit und reduziert Harnwegsinfekte. Mögliche Reduktion des Demenzrisikos bei frühem Beginn – die Cache County Study zeigt eine Risikoreduktion um 30 % bei frühzeitiger Anwendung. Verbesserung der Hautqualität und Kollagenproduktion (Haut verliert in den ersten 5 Jahren nach Menopause bis zu 30 % Kollagen).",
         },
         {
           heading: "Risiken und für wen HRT nicht geeignet ist",
-          text: "Das Brustkrebsrisiko durch HRT ist geringer als lange angenommen: Die vieldiskutierte WHI-Studie hatte methodische Mängel und verwendete synthetische Hormone. Bioidentische Östrogen-Progesteron-Kombinationen zeigen in neueren Studien (KEEPS, ELITE) kein erhöhtes Brustkrebsrisiko. Kontraindikationen: Östrogenabhängige Tumoren (Brustkrebs, bestimmte Uteruskarzinome), aktive Thrombose/Lungenembolie, schwere Lebererkrankung. Bei Raucherinnen über 35: transdermal statt oral, um Thromboserisiko zu minimieren.",
+          text: "Das Brustkrebsrisiko durch HRT ist geringer als lange angenommen: Die vieldiskutierte WHI-Studie hatte methodische Mängel und verwendete synthetische Hormone. Bioidentische Östrogen-Progesteron-Kombinationen zeigen in neueren Studien (KEEPS, ELITE) kein erhöhtes Brustkrebsrisiko. Kontraindikationen: Östrogenabhängige Tumoren (Brustkrebs, bestimmte Uteruskarzinome), aktive Thrombose/Lungenembolie, schwere Lebererkrankung. Bei Raucherinnen über 35: transdermal statt oral, um Thromboserisiko zu minimieren. Frauen ohne Gebärmutter (nach Hysterektomie) können reines Östrogen ohne Gestagen einnehmen – die WHI-Östrogen-only-Studie zeigte dabei sogar eine leichte Reduktion des Brustkrebsrisikos.",
         },
         {
           heading: "Bioidentische vs. synthetische Hormone",
@@ -1249,15 +1249,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum chronisch erhöhtes Cortisol gefährlich ist",
-          text: "Cortisol ist das primäre Stresshormon der HPA-Achse (Hypothalamus-Hypophysen-Nebennieren). Kurzfristig lebensnotwendig – langfristig erhöht zerstört es Muskelmasse, erhöht Blutzucker, supprimiert das Immunsystem, stört den Schlaf und blockiert die Produktion von Östrogen, Progesteron und Schilddrüsenhormonen (Pregnenolon-Steal). Typische Zeichen zu hohen Cortisols: Bauchfett trotz normaler Ernährung, Einschlafprobleme um 22–2 Uhr, Herzrasen ohne Anlass, Heißhunger auf Süßes, tired-but-wired.",
+          text: "Cortisol ist das primäre Stresshormon der HPA-Achse (Hypothalamus-Hypophysen-Nebennieren). Kurzfristig lebensnotwendig – langfristig erhöht zerstört es Muskelmasse, erhöht Blutzucker, supprimiert das Immunsystem, stört den Schlaf und blockiert die Produktion von Östrogen, Progesteron und Schilddrüsenhormonen (Pregnenolon-Steal). Typische Zeichen zu hohen Cortisols: Bauchfett trotz normaler Ernährung, Einschlafprobleme um 22–2 Uhr, Herzrasen ohne Anlass, Heißhunger auf Süßes, tired-but-wired. Die erste sinnvolle diagnostische Maßnahme ist ein Cortisol-Tagesprofil (Speicheltest zu 4 Tageszeitpunkten), um die individuelle HPA-Dysregulation zu charakterisieren.",
         },
         {
           heading: "Evidenzbasierte Maßnahmen mit der stärksten Wirkung",
-          text: "Ashwagandha (Withania somnifera, 300–600 mg Vollextrakt täglich): Eine randomisierte Doppelblindstudie (Chandrasekhar et al. 2012) zeigte eine Cortisol-Reduktion um 27,9 %. Mehrere Meta-Analysen bestätigen die Wirkung. Ausdauertraining (150 min/Woche, moderat): Senkt Basiscortisol und verbessert Cortisolabbau. Wichtig: Übermäßiges Hochintensiv-Training erhöht Cortisol. Schlaf 7–9 Stunden, Schlafbeginn vor 23 Uhr: Die Nebennieren regenerieren primär zwischen 22 und 2 Uhr. Atemübungen (4-7-8-Atmung, Kohärenzatmung): Aktivieren den Vagusnerv und senken Cortisol innerhalb von Minuten.",
+          text: "Ashwagandha (Withania somnifera, 300–600 mg Vollextrakt täglich): Eine randomisierte Doppelblindstudie (Chandrasekhar et al. 2012) zeigte eine Cortisol-Reduktion um 27,9 %. Mehrere Meta-Analysen bestätigen die Wirkung. Ausdauertraining (150 min/Woche, moderat): Senkt Basiscortisol und verbessert Cortisolabbau. Wichtig: Übermäßiges Hochintensiv-Training erhöht Cortisol. Schlaf 7–9 Stunden, Schlafbeginn vor 23 Uhr: Die Nebennieren regenerieren primär zwischen 22 und 2 Uhr. Atemübungen (4-7-8-Atmung, Kohärenzatmung): Aktivieren den Vagusnerv und senken Cortisol innerhalb von Minuten. Kältereize (kalte Dusche 30 Sekunden täglich) verbessern langfristig die HPA-Achsen-Regulation und erhöhen die Stressresistenz.",
         },
         {
           heading: "Ernährung und Supplemente",
-          text: "Magnesiumglycinat 300–400 mg abends: Magnesium ist Co-Faktor der Cortisolsynthese; Mangel erhöht Stressanfälligkeit. Phosphatidylserin 400 mg: Reduziert stressinduzierte Cortisol-Spitzen, gut belegt durch mehrere RCTs. Koffein nach 14 Uhr meiden: Koffein verlängert die Cortisol-Erhöhungsphase und verschlechtert Schlaf. Zucker und Alkohol reduzieren: Beide triggern Cortisol-Ausschüttung. Omega-3-Fettsäuren (EPA/DHA 2 g täglich): Meta-Analysen zeigen Cortisol-senkende Wirkung bei psychischem Stress.",
+          text: "Magnesiumglycinat 300–400 mg abends: Magnesium ist Co-Faktor der Cortisolsynthese; Mangel erhöht Stressanfälligkeit und Schlafstörungen erheblich. Phosphatidylserin 400 mg: Reduziert stressinduzierte Cortisol-Spitzen um bis zu 30 %, gut belegt durch mehrere RCTs bei sportlichem und psychischem Stress. Koffein nach 14 Uhr meiden: Koffein hat eine Halbwertszeit von 5–7 Stunden und verlängert die Cortisol-Erhöhungsphase; bei empfindlichen Personen beginnt die Wirkung bereits nach dem Mittagskaffee. Zucker und Alkohol reduzieren: Beide triggern Cortisol-Ausschüttung und destabilisieren den Blutzucker, was weitere Stressreaktion auslöst. Omega-3-Fettsäuren (EPA/DHA 2 g täglich): Meta-Analysen zeigen Cortisol-senkende Wirkung bei psychischem Stress und verbessern die HPA-Achsen-Reaktion. Rhodiola rosea (200–400 mg täglich): Adaptogen mit mehreren RCTs, die Stressresistenz und Cortisolregulation verbessern. Ausreichend Proteinzufuhr (1,2–1,6 g/kg Körpergewicht täglich) stabilisiert den Blutzucker und reduziert reaktive Cortisolspitzen nach Mahlzeiten.",
         },
       ],
     },
@@ -1297,11 +1297,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Diagnose: Welche Werte testen lassen?",
-          text: "Für eine vollständige Abklärung sinnvoll: Testosteron (Gesamttestosteron) und SHBG (Sexualhormon-bindendes Globulin) – freies Testosteron ist oft entscheidender als Gesamttestosteron. Östradiol (E2) und FSH. Cortisol-Tagesprofil (Speichel). TSH, fT3, fT4, Anti-TPO. Progesteron (Lutealphase, Tag 19–22). DHEA-S als Vorläufer von Testosteron und Östrogen.",
+          text: "Für eine vollständige Abklärung sinnvoll: Testosteron (Gesamttestosteron) und SHBG (Sexualhormon-bindendes Globulin) – freies Testosteron ist oft entscheidender als Gesamttestosteron. Östradiol (E2) und FSH. Cortisol-Tagesprofil (Speichel). TSH, fT3, fT4, Anti-TPO. Progesteron (Lutealphase, Tag 19–22). DHEA-S als Vorläufer von Testosteron und Östrogen. Wichtig: Frauen, die die Antibabypille einnehmen, haben oft dauerhaft erhöhtes SHBG, das Testosteron bindet – selbst wenn die Pille abgesetzt wird, kann SHBG über Monate oder Jahre erhöht bleiben. In diesem Fall ist das freie (bioverfügbare) Testosteron trotz normaler Gesamtwerte zu niedrig. Eine Blutabnahme morgens (Hormonwerte sind am Vormittag am aussagekräftigsten) verbessert die Reliabilität der Messung.",
         },
         {
           heading: "Was wirklich hilft",
-          text: "Topisches Testosteron für Frauen: In Deutschland als Off-Label-Therapie verfügbar; Studien zeigen signifikante Libidoverbesserung. Östrogen lokal (Creme, Zäpfchen): Lindert Scheidentrockenheit, macht Sex wieder angenehm. Stressreduktion: Cortisol-Management ist oft der unterschätzteste Hebel. Bei Schilddrüsenproblemen: Korrekte TSH-Einstellung auf 0,5–2,0 mU/L verbessert Libido deutlich. Offene Kommunikation in der Partnerschaft und ggf. Sexualtherapie ergänzen medizinische Maßnahmen wirkungsvoll.",
+          text: "Topisches Testosteron für Frauen: In Deutschland als Off-Label-Therapie verfügbar; mehrere randomisierte Studien (APHRODITE-Studie u. a.) zeigen signifikante Libidoverbesserung bei postmenopausalen Frauen. Östrogen lokal (Creme, Zäpfchen): Lindert Scheidentrockenheit, macht Sex wieder angenehm – auch ohne systemische Hormontherapie möglich. Stressreduktion: Cortisol-Management ist oft der unterschätzte Hebel; Ashwagandha, Schlafoptimierung und Atemübungen helfen konkret. Bei Schilddrüsenproblemen: Korrekte TSH-Einstellung auf 0,5–2,0 mU/L verbessert Libido deutlich. Antidepressiva (SSRI) sind ein häufig übersehener Auslöser – Wechsel zu Bupropion oder Buspiron kann die Libido verbessern. Offene Kommunikation in der Partnerschaft und ggf. Sexualtherapie ergänzen medizinische Maßnahmen wirkungsvoll. Regelmäßige aerobe Bewegung verbessert den Testosteronhaushalt, das Körperbild und die Durchblutung der Beckenorgane nachweislich und ist eine wichtige nicht-pharmakologische Basis.",
         },
       ],
     },
@@ -1341,11 +1341,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Was die Studien zeigen",
-          text: "Eine Meta-Analyse von Fan et al. (2014) mit 7 randomisierten Studien zeigte: Selen 200 µg täglich senkt Anti-TPO-Antikörper um durchschnittlich 49 % nach 12 Monaten. Eine Cochrane-Übersichtsarbeit (2013) bestätigte diesen Effekt, forderte aber weitere Langzeitstudien. Die SELENOH-Studie (2018) zeigte, dass Selen neben Antikörpern auch die Lebensqualität verbessert. Wichtig: Selen senkt Antikörper, kuriert Hashimoto aber nicht. Es ist eine wichtige Begleitmaßnahme, keine Monotherapie.",
+          text: "Eine Meta-Analyse von Fan et al. (2014) mit 7 randomisierten Studien zeigte: Selen 200 µg täglich senkt Anti-TPO-Antikörper um durchschnittlich 49 % nach 12 Monaten. Eine Cochrane-Übersichtsarbeit (2013) bestätigte diesen Effekt, forderte aber weitere Langzeitstudien. Die SELENOH-Studie (2018) zeigte, dass Selen neben Antikörpern auch die Lebensqualität verbessert. Wichtig: Selen senkt Antikörper, kuriert Hashimoto aber nicht. Es ist eine wichtige Begleitmaßnahme, keine Monotherapie. Neuere Studien untersuchen die Kombination von Selen mit Myo-Inositol (3000 mg täglich) – erste Ergebnisse zeigen synergistische Wirkung auf Antikörper und Schilddrüsenfunktion.",
         },
         {
           heading: "Dosierung, Form und Sicherheit",
-          text: "Empfohlene Dosierung: 100–200 µg täglich. Die organische Form Selenomethionin (in Nahrungsergänzungsmitteln und natürlichen Quellen wie Paranüssen) wird besser absorbiert als anorganisches Natriumselenit. Natürliche Quellen: 2–3 Paranüsse täglich liefern ca. 100–150 µg Selen – eine einfache Alternative. Obere sichere Grenze: 300 µg täglich (EU). Bei dauerhaft mehr als 400 µg täglich droht Selenvergiftung (Selenose) mit Haarausfall, Nagelbrüchigkeit und neurologischen Symptomen. Bluttest: Selengehalt im Vollblut kann gemessen werden (Zielwert: 120–160 µg/l).",
+          text: "Empfohlene Dosierung: 100–200 µg täglich. Die organische Form Selenomethionin (in Nahrungsergänzungsmitteln und natürlichen Quellen wie Paranüssen) wird besser absorbiert als anorganisches Natriumselenit. Natürliche Quellen: 2–3 Paranüsse täglich liefern ca. 100–150 µg Selen – eine einfache Alternative. Obere sichere Grenze: 300 µg täglich (EU). Bei dauerhaft mehr als 400 µg täglich droht Selenvergiftung (Selenose) mit Haarausfall, Nagelbrüchigkeit und neurologischen Symptomen. Bluttest: Selengehalt im Vollblut kann gemessen werden (Zielwert: 120–160 µg/l). In Deutschland sind selenarme Böden verbreitet, weshalb Selenmangel relativ häufig ist. Ein Test vor Beginn der Supplementierung ist sinnvoll. Selenomethionin (organische Form) wird besser gespeichert als anorganisches Natriumselenit – auf zertifizierte Produkte mit transparenter Analyse achten. Der Selengehalt im Vollblut kann ärztlich kontrolliert werden; ein 12-monatiger Supplementierungskurs ist oft ausreichend.",
         },
       ],
     },
@@ -1381,15 +1381,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "FSH-Normwerte in verschiedenen Lebensphasen",
-          text: "FSH (follikelstimulierendes Hormon) wird in der Hirnanhangsdrüse produziert und stimuliert die Eierstöcke zur Follikelreifung. Normwerte: Reproduktives Alter (Früh-Zyklusphase, Tag 3–5): 3–10 IU/L. Ovulationsphase: 6–17 IU/L. Perimenopause: 10–25 IU/L (schwankend). Menopause: >40 IU/L (dauerhaft). Ein einmalig erhöhter FSH-Wert ist nicht beweisend – in der Perimenopause kann FSH von Monat zu Monat stark schwanken. Für eine verlässliche Aussage sind mehrere Messungen über 6–12 Monate empfehlenswert.",
+          text: "FSH (follikelstimulierendes Hormon) wird in der Hirnanhangsdrüse produziert und stimuliert die Eierstöcke zur Follikelreifung. Normwerte: Reproduktives Alter (Früh-Zyklusphase, Tag 3–5): 3–10 IU/L. Ovulationsphase: 6–17 IU/L. Perimenopause: 10–25 IU/L (schwankend). Menopause: >40 IU/L (dauerhaft). Ein einmalig erhöhter FSH-Wert ist nicht beweisend – in der Perimenopause kann FSH von Monat zu Monat stark schwanken. Für eine verlässliche Aussage sind mehrere Messungen über 6–12 Monate empfehlenswert. FSH allein ist für Therapieentscheidungen nicht ausreichend – Symptome und klinischer Gesamtkontext haben Vorrang.",
         },
         {
           heading: "Warum FSH allein nicht ausreicht",
-          text: "FSH ist der Standard-Screening-Test, hat aber wichtige Grenzen: FSH kann trotz perimenopausaler Symptome monatelang im 'normalen' Bereich bleiben. Eine einmalige Messung erfasst den Schwankungsbereich nicht. Besser in Kombination: Östradiol (E2) – sinkt bei Perimenopause; AMH (Anti-Müller-Hormon) – misst die Eierstockreserve präziser als FSH und schwankt kaum; LH (luteinisierendes Hormon) – steigt parallel zu FSH. Außerdem: Die Symptome sind oft aussagekräftiger als die Laborwerte. Eine Frau mit typischen Perimenopause-Symptomen sollte ernst genommen werden, auch wenn FSH noch normal ist.",
+          text: "FSH ist der Standard-Screening-Test, hat aber wichtige Grenzen: FSH kann trotz perimenopausaler Symptome monatelang im 'normalen' Bereich bleiben. Eine einmalige Messung erfasst den Schwankungsbereich nicht. Besser in Kombination: Östradiol (E2) – sinkt bei Perimenopause; AMH (Anti-Müller-Hormon) – misst die Eierstockreserve präziser als FSH und schwankt kaum; LH (luteinisierendes Hormon) – steigt parallel zu FSH. Außerdem: Die Symptome sind oft aussagekräftiger als die Laborwerte. Eine Frau mit typischen Perimenopause-Symptomen sollte ernst genommen werden, auch wenn FSH noch normal ist. Die Kombination FSH + AMH + Östradiol ergibt das vollständigste Bild der Ovarialfunktion: AMH zeigt die Reserve, FSH die Reaktion der Hirnanhangsdrüse und Östradiol den aktuellen Hormonstatus.",
         },
         {
           heading: "Was tun bei erhöhtem FSH?",
-          text: "Ein FSH-Wert über 25 IU/L zusammen mit typischen Symptomen ist ein klares Signal für eine gynäkologische Abklärung. Sinnvolle nächste Schritte: Vollständiges Hormonsetting (FSH, LH, Östradiol, AMH, Progesteron, TSH). Symptomtagebuch führen – Zyklusveränderungen dokumentieren. Gespräch über Hormontherapie oder pflanzliche Alternativen mit der Gynäkologin führen. Bei FSH >40 IU/L ohne Periode seit 12 Monaten: Menopause kann rückblickend bestätigt werden.",
+          text: "Ein FSH-Wert über 25 IU/L zusammen mit typischen Symptomen ist ein klares Signal für eine gynäkologische Abklärung. Sinnvolle nächste Schritte: Vollständiges Hormonsetting (FSH, LH, Östradiol, AMH, Progesteron, TSH). Symptomtagebuch führen – Zyklusveränderungen dokumentieren. Gespräch über Hormontherapie oder pflanzliche Alternativen mit der Gynäkologin führen. Bei FSH >40 IU/L ohne Periode seit 12 Monaten: Menopause kann rückblickend bestätigt werden. Ein dauerhaft erhöhter FSH-Wert ist ein Signal für präventive Maßnahmen: Knochendichtemessung (DEXA-Scan), kardiovaskuläres Risiko-Assessment und Gespräch über Hormontherapie oder Alternativen sollten nicht aufgeschoben werden.",
         },
       ],
     },
@@ -1424,11 +1424,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Häufige Symptome bei Ferritinmangel",
-          text: "Chronische Erschöpfung, die sich durch Schlaf nicht bessert. Diffuser Haarausfall (besonders am Scheitel und Temporalbereich). Konzentrationsprobleme und Wortfindungsstörungen. Restless-Legs-Syndrom (unruhige Beine, besonders nachts). Blasse Haut, Blässe der Schleimhäute. Herzrasen bei Belastung. Verminderte Kältetoleranz. Brüchige Nägel. Diese Symptome werden häufig mit Burnout, Schilddrüsenproblemen oder Wechseljahresbeschwerden verwechselt – ein Ferritintest ist oft der schnellste Weg zur Aufklärung.",
+          text: "Chronische Erschöpfung, die sich durch Schlaf nicht bessert. Diffuser Haarausfall (besonders am Scheitel und Temporalbereich). Konzentrationsprobleme und Wortfindungsstörungen. Restless-Legs-Syndrom (unruhige Beine, besonders nachts). Blasse Haut, Blässe der Schleimhäute. Herzrasen bei Belastung. Verminderte Kältetoleranz. Brüchige Nägel. Diese Symptome werden häufig mit Burnout, Schilddrüsenproblemen oder Wechseljahresbeschwerden verwechselt – ein Ferritintest ist oft der schnellste Weg zur Aufklärung. Bei gleichzeitiger Schilddrüsenproblematik: Schilddrüsenunterfunktion und Ferritinmangel verstärken sich gegenseitig – beides sollte parallel behandelt werden.",
         },
         {
           heading: "Behandlung: Wie Ferritin effektiv aufgebaut wird",
-          text: "Eisensupplemente: Eisenbisglycinat ist verträglicher als Eisensulfat (weniger Magenbeschwerden). 14–25 mg elementares Eisen täglich auf nüchternen Magen oder mit Vitamin C eingenommen verbessert die Aufnahme. Nicht gleichzeitig mit Kaffee, Tee, Calcium oder Schilddrüsenmedikamenten einnehmen. Ernährung: Rotes Fleisch, Hülsenfrüchte, Kürbiskerne, Nüsse. Eisenräuber meiden: Kaffee und Tee innerhalb von 1 Stunde nach der Mahlzeit blockieren die Eisenaufnahme um bis zu 50 %. Zeitrahmen: Ferritinspiegel steigen langsam – realistische Verbesserung nach 3–6 Monaten. Haarausfall bessert sich oft erst nach 6–12 Monaten.",
+          text: "Eisensupplemente: Eisenbisglycinat ist verträglicher als Eisensulfat (weniger Magenbeschwerden). 14–25 mg elementares Eisen täglich auf nüchternen Magen oder mit Vitamin C eingenommen verbessert die Aufnahme. Nicht gleichzeitig mit Kaffee, Tee, Calcium oder Schilddrüsenmedikamenten einnehmen. Ernährung: Rotes Fleisch, Hülsenfrüchte, Kürbiskerne, Nüsse. Eisenräuber meiden: Kaffee und Tee innerhalb von 1 Stunde nach der Mahlzeit blockieren die Eisenaufnahme um bis zu 50 %. Zeitrahmen: Ferritinspiegel steigen langsam – realistische Verbesserung nach 3–6 Monaten. Haarausfall bessert sich oft erst nach 6–12 Monaten. Eisenpräparate und Schilddrüsenmedikamente (L-Thyroxin) niemals gleichzeitig einnehmen – Abstand von mindestens 4 Stunden. Bluttests alle 3 Monate kontrollieren, bis Ferritin stabil bei 70–100 µg/l liegt. Intravenöse Eiseninfusion ist bei starkem Mangel oder oraler Unverträglichkeit eine schnell wirksame Alternative. Der Ferritinwert steigt nach Infusion oft binnen weniger Wochen auf therapeutische Spiegel.",
         },
       ],
     },
@@ -1464,7 +1464,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum Hashimoto zu Gewichtszunahme führt",
-          text: "Schilddrüsenhormone regulieren den Grundumsatz – die Energie, die der Körper in Ruhe verbrennt. Bei Hashimoto sinkt T3 (das aktive Schilddrüsenhormon), was den Stoffwechsel verlangsamt. Die häufigsten Mechanismen: Verlangsamter Grundumsatz – 200–500 kcal täglich weniger Verbrauch. Myxödem (Wassereinlagerungen) durch veränderte Gewebeproteine. Insulinresistenz – Hashimoto erhöht das Risiko für Insulinresistenz, die weitere Gewichtszunahme fördert. Verstopfung verlangsamt den Darmtransit. Erschöpfung reduziert körperliche Aktivität.",
+          text: "Schilddrüsenhormone regulieren den Grundumsatz – die Energie, die der Körper in Ruhe verbrennt. Bei Hashimoto sinkt T3 (das aktive Schilddrüsenhormon), was den Stoffwechsel verlangsamt. Die häufigsten Mechanismen: Verlangsamter Grundumsatz – 200–500 kcal täglich weniger Verbrauch. Myxödem (Wassereinlagerungen) durch veränderte Gewebeproteine. Insulinresistenz – Hashimoto erhöht das Risiko für Insulinresistenz, die weitere Gewichtszunahme fördert. Verstopfung verlangsamt den Darmtransit. Erschöpfung reduziert körperliche Aktivität. Auch normalgewichtige Frauen mit Hashimoto können trotz fehlender Adipositas unter Insulinresistenz leiden – das Körpergewicht ist kein verlässlicher Indikator.",
         },
         {
           heading: "Schilddrüsenwerte optimieren – der wichtigste Schritt",
@@ -1472,7 +1472,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Ernährung bei Hashimoto und Gewicht",
-          text: "Anti-entzündliche Ernährung ist das Fundament: Wenig verarbeitete Lebensmittel, keine Transfette, wenig Zucker. Glutenfreier Selbstversuch (3 Monate): Bei gleichzeitiger Zöliakie (häufig bei Hashimoto) deutliche Verbesserung. Bei Non-Zöliakie-Glutensensitivität anekdotisch wirksam. Kohlenhydratmoderat, nicht ketogen: Extreme Kalorienrestriktion erhöht Cortisol, was T3 weiter senkt. Jod: Kein Jodexzess – zu viel Jod kann Hashimoto-Schübe triggern. Normaler Jodgehalt (jodiertes Salz, gelegentlich Seefisch) ist unbedenklich. Intervallfasten: 16:8 kann Insulinresistenz verbessern, aber nur bei guter Schilddrüsenfunktion – bei aktiver Hypothyreose mit Vorsicht.",
+          text: "Anti-entzündliche Ernährung ist das Fundament: Wenig verarbeitete Lebensmittel, keine Transfette, wenig Zucker. Glutenfreier Selbstversuch (3 Monate): Bei gleichzeitiger Zöliakie (häufig bei Hashimoto) deutliche Verbesserung. Bei Non-Zöliakie-Glutensensitivität anekdotisch wirksam. Kohlenhydratmoderat, nicht ketogen: Extreme Kalorienrestriktion erhöht Cortisol, was T3 weiter senkt. Jod: Kein Jodexzess – zu viel Jod kann Hashimoto-Schübe triggern. Normaler Jodgehalt (jodiertes Salz, gelegentlich Seefisch) ist unbedenklich. Intervallfasten: 16:8 kann Insulinresistenz verbessern, aber nur bei guter Schilddrüsenfunktion – bei aktiver Hypothyreose mit Vorsicht. Darmgesundheit beachten: Bei Hashimoto ist das Darmmikrobiom oft verändert, was Nährstoffaufnahme und Stoffwechsel beeinträchtigt. Probiotika und ballaststoffreiche Ernährung können helfen. Stressmanagement ist ein unterschätzter Hebel: Cortisol erhöht Insulinresistenz und hemmt T3 – der klassische Teufelskreis aus Stress, Gewicht und Schilddrüsenunterfunktion. Regelmäßiges Krafttraining (2–3 Einheiten pro Woche) erhöht den Grundumsatz und verbessert die Insulinsensitivität – auch bei aktiver Hashimoto gut durchführbar.",
         },
       ],
     },
@@ -1512,11 +1512,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Behandlungsmöglichkeiten",
-          text: "Hormontherapie (HRT): Die wirksamste Behandlung, wenn Stimmungsschwankungen hormonell bedingt sind. Mikronisiertes Progesteron (z.B. Utrogest) hat dabei einen zusätzlichen stimmungsstabilisierenden Effekt. Pflanzliche Alternativen: Traubsilberkerze (Cimicifuga racemosa) zeigte in Meta-Analysen signifikante Verbesserung von Stimmung und vasomotorischen Symptomen. Johanniskraut (Hypericum perforatum, 600–900 mg täglich): Gut belegt bei leichter bis mittelschwerer Depression, auch in den Wechseljahren. Cave: Wechselwirkungen mit Medikamenten. Magnesiumglycinat 400 mg abends: Unterstützt GABA, verbessert Schlaf, reduziert Reizbarkeit.",
+          text: "Hormontherapie (HRT): Die wirksamste Behandlung, wenn Stimmungsschwankungen hormonell bedingt sind. Mikronisiertes Progesteron (z.B. Utrogest) hat dabei einen zusätzlichen stimmungsstabilisierenden Effekt. Pflanzliche Alternativen: Traubsilberkerze (Cimicifuga racemosa) zeigte in Meta-Analysen signifikante Verbesserung von Stimmung und vasomotorischen Symptomen. Johanniskraut (Hypericum perforatum, 600–900 mg täglich): Gut belegt bei leichter bis mittelschwerer Depression, auch in den Wechseljahren. Cave: Wechselwirkungen mit Medikamenten. Magnesiumglycinat 400 mg abends: Unterstützt GABA, verbessert Schlaf, reduziert Reizbarkeit. Regelmäßige Bewegung und konsequente Schlafhygiene bilden die Basis und verstärken die Wirkung pflanzlicher und hormoneller Maßnahmen erheblich.",
         },
         {
           heading: "Lebensstil: Was den Unterschied macht",
-          text: "Regelmäßiger Sport (4× wöchentlich, 30–45 min) erhöht Serotonin und BDNF (Brain-Derived Neurotrophic Factor) nachweislich. Schlafoptimierung ist zentral – Schlafmangel verstärkt Stimmungsschwankungen dramatisch. Stressmanagement (Meditation, Atemübungen): Cortisol senken hilft, weil Cortisol Progesteron weiter abbaut. Soziale Verbindungen: Isolierung verstärkt perimenopausale Depression. Aktiver Aufbau von Gemeinschaft und Unterstützung. Wenn Stimmungsschwankungen in klinische Depression übergehen: Psychiatrische Abklärung und ggf. antidepressive Behandlung parallel zur Hormontherapie.",
+          text: "Regelmäßiger Sport (4× wöchentlich, 30–45 min, aerob oder Krafttraining) erhöht Serotonin und BDNF (Brain-Derived Neurotrophic Factor) nachweislich und ist vergleichbar wirksam wie leichte Antidepressiva bei subklinischer Depression. Schlafoptimierung ist zentral: Schlafmangel verstärkt Stimmungsschwankungen dramatisch und senkt die Reizschwelle erheblich – Melatonin 0,5–1 mg oder Magnesiumglycinat 400 mg können den Schlaf verbessern. Stressmanagement (Meditation, Atemübungen): Cortisol senken hilft, weil Cortisol den Pregnenolon-Steal aktiviert und Progesteron weiter abbaut. Schon 10 Minuten tägliche Achtsamkeitspraxis zeigen messbare Effekte nach 8 Wochen. Soziale Verbindungen: Isolierung verstärkt perimenopausale Depression erheblich; aktiver Aufbau von Gemeinschaft und Unterstützungsnetzwerken ist eine unterschätzte therapeutische Intervention. Proteinreiche Ernährung: Tryptophan (Vorläufer von Serotonin) aus Geflügel, Eiern, Nüssen und Hülsenfrüchten kann die serotonerge Basis stärken. Wenn Stimmungsschwankungen in eine klinische Depression übergehen: Psychiatrische Abklärung und ggf. antidepressive Behandlung parallel zur Hormontherapie – beide Ansätze zusammen wirken synergistisch.",
         },
       ],
     },
@@ -1547,7 +1547,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Was ist AMH und was misst es?",
-          text: "Anti-Müller-Hormon (AMH) wird von den Granulosazellen kleiner Follikel in den Eierstöcken produziert. Es ist ein direktes Maß für die Anzahl verbliebener Follikel – also die Eierstockreserve (ovarian reserve). AMH sinkt mit dem Alter und mit abnehmender Follikelzahl. Wichtige Eigenschaften: AMH schwankt kaum im Zyklus (kann an jedem Zyklustag gemessen werden). AMH ist früher aussagekräftig als FSH – es sinkt schon Jahre bevor FSH ansteigt. AMH ist der beste einzelne Marker für die Eierstockreserve, besser als FSH allein.",
+          text: "Anti-Müller-Hormon (AMH) wird von den Granulosazellen kleiner Follikel in den Eierstöcken produziert. Es ist ein direktes Maß für die Anzahl verbliebener Follikel – also die Eierstockreserve (ovarian reserve). AMH sinkt mit dem Alter und mit abnehmender Follikelzahl. Wichtige Eigenschaften: AMH schwankt kaum im Zyklus (kann an jedem Zyklustag gemessen werden). AMH ist früher aussagekräftig als FSH – es sinkt schon Jahre bevor FSH ansteigt. AMH ist der beste einzelne Marker für die Eierstockreserve, besser als FSH allein. Jährliche AMH-Messungen ab 35 können den individuellen Follikelverlust sichtbar machen und ermöglichen eine vorausschauende reproduktive Planung.",
         },
         {
           heading: "Normwerte nach Altersgruppe",
@@ -1555,7 +1555,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Niedriger AMH: Was tun?",
-          text: "Mit Kinderwunsch: Reproduktionsmedizinische Beratung baldmöglichst – weniger Zeit bis zur Menopause bedeutet weniger Zeit für eine natürliche Schwangerschaft oder reproduktive Optionen. IVF kann bei niedrigem AMH trotzdem erfolgreich sein. Ohne Kinderwunsch: Niedriger AMH deutet auf frühe Perimenopause hin. Symptome ernst nehmen, Hormonpanel (FSH, Östradiol, AMH) regelmäßig kontrollieren. Präventive Maßnahmen: Rauchen stoppen (beschleunigt Follikelverlust), Stressreduktion, optimale Ernährung. AMH kann nicht direkt 'erhöht' werden – die Follikelzahl ist genetisch und alterskorrekt. DHEA-Supplementierung (25–75 mg täglich) wird diskutiert, Evidenz ist noch begrenzt.",
+          text: "Mit Kinderwunsch: Reproduktionsmedizinische Beratung baldmöglichst – weniger Zeit bis zur Menopause bedeutet weniger Zeit für eine natürliche Schwangerschaft oder reproduktive Optionen. IVF kann bei niedrigem AMH trotzdem erfolgreich sein. Ohne Kinderwunsch: Niedriger AMH deutet auf frühe Perimenopause hin. Symptome ernst nehmen, Hormonpanel (FSH, Östradiol, AMH) regelmäßig kontrollieren. Präventive Maßnahmen: Rauchen stoppen (beschleunigt Follikelverlust), Stressreduktion, optimale Ernährung. AMH kann nicht direkt 'erhöht' werden – die Follikelzahl ist genetisch und alterskorrekt. DHEA-Supplementierung (25–75 mg täglich) wird diskutiert, Evidenz ist noch begrenzt. Wer trotz niedrigem AMH eine Schwangerschaft anstrebt: Reproduktionsmedizin frühzeitig kontaktieren, da Zeit entscheidend ist. IVF-Ergebnisse sind mit niedrigem AMH schlechter, aber nicht unmöglich – junge Eizellen sind trotz geringer Anzahl oft von guter Qualität. Rechtzeitige Beratung eröffnet Optionen wie Eizellkryokonservierung für spätere Familienplanung.",
         },
       ],
     },
@@ -1586,7 +1586,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum Progesteronmangel so häufig ist",
-          text: "Progesteron wird hauptsächlich nach der Ovulation vom Corpus luteum produziert. Sinkt die Ovulationsqualität – was in der Perimenopause schleichend passiert –, sinkt Progesteron als erstes Hormon. Hinzu kommt: Chronischer Stress führt zu erhöhtem Cortisol, das über den sogenannten 'Pregnenolon-Steal' Progesteron verdrängt. Beide Mechanismen (Perimenopause + Stress) zusammen erklären, warum so viele Frauen ab Mitte 30 unter Progesteronmangel-Symptomen leiden: PMS, Schlafprobleme, Angst vor der Periode, Brustspannen, Wassereinlagerungen.",
+          text: "Progesteron wird hauptsächlich nach der Ovulation vom Corpus luteum produziert. Sinkt die Ovulationsqualität – was in der Perimenopause schleichend passiert –, sinkt Progesteron als erstes Hormon. Hinzu kommt: Chronischer Stress führt zu erhöhtem Cortisol, das über den sogenannten 'Pregnenolon-Steal' Progesteron verdrängt. Beide Mechanismen (Perimenopause + Stress) zusammen erklären, warum so viele Frauen ab Mitte 30 unter Progesteronmangel-Symptomen leiden: PMS, Schlafprobleme, Angst vor der Periode, Brustspannen, Wassereinlagerungen. Viele Frauen beschreiben sich ab Ende 30 als plötzlich emotionaler oder stressanfälliger als zuvor – ohne zu wissen, dass ein messbares hormonelles Ungleichgewicht dahintersteckt, das gezielt behandelt werden kann.",
         },
         {
           heading: "Natürliche Maßnahmen mit Evidenz",
@@ -1594,7 +1594,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Wann bioidentisches Progesteron sinnvoll ist",
-          text: "Wenn natürliche Maßnahmen nicht ausreichen, ist bioidentisches Progesteron (mikronisiertes Progesteron, z.B. Utrogest 200–300 mg Tag 14–28) eine sehr wirksame Option. Es ist verschreibungspflichtig in Deutschland und unterscheidet sich von synthetischen Gestagenen (Progestinen): Bioidentisches Progesteron hat dieselbe Molekülstruktur wie körpereigenes Progesteron. Es wirkt über GABA-Rezeptoren schlaffördernd und angstlösend. Es zeigt in Studien kein erhöhtes Brustkrebsrisiko (im Gegensatz zu synthetischen Gestagenen). Die Gynäkologin fragen: Utrogest vaginal (höhere Bioverfügbarkeit) oder oral (stärker sedierend).",
+          text: "Wenn natürliche Maßnahmen nicht ausreichen, ist bioidentisches Progesteron (mikronisiertes Progesteron, z.B. Utrogest 200–300 mg Tag 14–28) eine sehr wirksame Option. Es ist verschreibungspflichtig in Deutschland und unterscheidet sich von synthetischen Gestagenen (Progestinen): Bioidentisches Progesteron hat dieselbe Molekülstruktur wie körpereigenes Progesteron. Es wirkt über GABA-Rezeptoren schlaffördernd und angstlösend. Es zeigt in Studien kein erhöhtes Brustkrebsrisiko (im Gegensatz zu synthetischen Gestagenen). Die Gynäkologin fragen: Utrogest vaginal (höhere Bioverfügbarkeit) oder oral (stärker sedierend). Frauen mit ausgeprägtem PMS oder Schlafproblemen in der Lutealphase können mit 100 mg Utrogest starten; die Dosis wird bei Bedarf auf 200–300 mg erhöht. Bioidentisches Progesteron hat kein erhöhtes Brustkrebsrisiko – im Gegensatz zu synthetischen Gestagenen.",
         },
       ],
     },
@@ -1629,11 +1629,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Lebensstilmaßnahmen mit starker Evidenz",
-          text: "Regelmäßiger Sport (150 min/Woche, aerob): Reduziert Hitzewallungen, verbessert Schlaf und Stimmung, schützt Knochen und Herz. Yoga und Meditations-basierte Ansätze: Cochrane-Review zeigt signifikante Reduktion von Hitzewallungen durch Mind-Body-Interventionen. Ernährung: Mehr Phytoöstrogene (Soja, Leinsamen, Hülsenfrüchte), weniger Trigger-Lebensmittel (Alkohol, Koffein, scharfe Speisen). Gewichtsmanagement: Adipositas verstärkt Hitzewallungen, da Fettgewebe Östrogen produziert und den Wärmehaushalt stört. Schlafoptimierung: Kühles Schlafzimmer, atmungsaktive Bettwäsche, kein Alkohol.",
+          text: "Regelmäßiger Sport (150 min/Woche, aerob): Reduziert Hitzewallungen, verbessert Schlaf und Stimmung, schützt Knochen und Herz. Yoga und Meditations-basierte Ansätze: Cochrane-Review zeigt signifikante Reduktion von Hitzewallungen durch Mind-Body-Interventionen. Ernährung: Mehr Phytoöstrogene (Soja, Leinsamen, Hülsenfrüchte), weniger Trigger-Lebensmittel (Alkohol, Koffein, scharfe Speisen). Gewichtsmanagement: Adipositas verstärkt Hitzewallungen, da Fettgewebe Östrogen produziert und den Wärmehaushalt stört. Schlafoptimierung: Kühles Schlafzimmer, atmungsaktive Bettwäsche, kein Alkohol. Rauchen aufhören ist eine der wirksamsten Maßnahmen: Raucherinnen erleben die Menopause 1–2 Jahre früher und leiden unter intensiveren Hitzewallungen. Intervallfasten (16:8) kann bei übergewichtigen Frauen metabolische Parameter verbessern.",
         },
         {
           heading: "Supplemente mit wissenschaftlicher Grundlage",
-          text: "Magnesium (300–400 mg abends): Verbessert Schlaf, reduziert Reizbarkeit und Muskelkrämpfe. Vitamin D (2000–4000 IE täglich): Essentiell für Knochenschutz und Stimmung; Mangel verschlechtert Wechseljahresbeschwerden. Omega-3-Fettsäuren (2 g EPA/DHA täglich): Zeigen in einigen Studien moderate Reduktion von Hitzewallungen und Depressivität. Probiotika: Darm-Mikrobiom beeinflusst Östrogenmetabolismus (Östrobolom). Vielversprechende Forschung, aber noch keine abschließende Evidenz. Wenn natürliche Maßnahmen nicht ausreichen: Die DGGG empfiehlt ausdrücklich, HRT nicht zu vermeiden, wenn es klinisch sinnvoll ist. Angst vor Hormonen ist bei gesunden Frauen unter 60 oft unbegründet.",
+          text: "Magnesium (300–400 mg abends): Verbessert Schlaf, reduziert Reizbarkeit und Muskelkrämpfe. Vitamin D (2000–4000 IE täglich): Essentiell für Knochenschutz und Stimmung; Mangel verschlechtert Wechseljahresbeschwerden. Omega-3-Fettsäuren (2 g EPA/DHA täglich): Zeigen in einigen Studien moderate Reduktion von Hitzewallungen und Depressivität. Probiotika: Darm-Mikrobiom beeinflusst Östrogenmetabolismus (Östrobolom). Vielversprechende Forschung, aber noch keine abschließende Evidenz. Wenn natürliche Maßnahmen nicht ausreichen: Die DGGG empfiehlt ausdrücklich, HRT nicht zu vermeiden, wenn es klinisch sinnvoll ist. Angst vor Hormonen ist bei gesunden Frauen unter 60 oft unbegründet. Transdermale Östradiolgele oder -pflaster haben ein niedrigeres Thromboserisiko als orale Präparate und gelten als besonders verträgliche Option. Die Entscheidung für oder gegen HRT sollte auf individueller Nutzen-Risiko-Abwägung basieren – nicht auf Angst. Eine gynäkologische Beratung schafft Klarheit über die individuell besten Optionen.",
         },
       ],
     },
@@ -1781,7 +1781,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Welche Hormone sollte ich testen lassen?",
-          text: "Ein sinnvolles Basis-Hormonpanel für Frauen ab 35 umfasst: TSH, fT3, fT4, Anti-TPO (Schilddrüse und Hashimoto), FSH, LH, Östradiol (Eierstockfunktion und Wechseljahre), Testosteron gesamt (Androgenüberschuss), DHEA-S (Nebennierenrinde), AMH (Eierstockreserve, besonders ab 35), Vitamin D (25-OH), Eisen und Ferritin (häufige Ursache von Müdigkeit). Je nach Symptomen kann das Panel erweitert werden (z.B. Cortisol, Progesteron, Schilddrüsen-Ultraschall).",
+          text: "Ein sinnvolles Basis-Hormonpanel für Frauen ab 35 umfasst: TSH, fT3, fT4, Anti-TPO (Schilddrüse und Hashimoto), FSH, LH, Östradiol (Eierstockfunktion und Wechseljahre), Testosteron gesamt (Androgenüberschuss), DHEA-S (Nebennierenrinde), AMH (Eierstockreserve, besonders ab 35), Vitamin D (25-OH), Eisen und Ferritin (häufige Ursache von Müdigkeit). Je nach Symptomen kann das Panel erweitert werden (z.B. Cortisol, Progesteron, Schilddrüsen-Ultraschall). Ein jährlicher Basis-Check ab 35 Jahren erlaubt es, hormonelle Trends frühzeitig zu erkennen – bevor Symptome eskalieren.",
         },
       ],
     },
@@ -2144,7 +2144,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Was ist Östrogenmangel?",
           text:
-            "Östrogen wirkt auf nahezu jedes Organ – von Gehirn und Knochen bis zu Haut, Herz und Vaginalschleimhaut. Östrogenmangel entsteht nicht nur in den Wechseljahren: Auch chronischer Stress, starke sportliche Belastung, Untergewicht, Essstörungen und bestimmte Medikamente (z. B. die Pille oder GnRH-Analoga) können den Östrogenspiegel senken.",
+            "Östrogen wirkt auf nahezu jedes Organ – von Gehirn und Knochen bis zu Haut, Herz und Vaginalschleimhaut. Östrogenmangel entsteht nicht nur in den Wechseljahren: Auch chronischer Stress, starke sportliche Belastung, Untergewicht, Essstörungen und bestimmte Medikamente (z. B. die Pille oder GnRH-Analoga) können den Östrogenspiegel senken. Auch intensive sportliche Belastung bei sehr niedrigem Körperfett (athletische Frauen) kann den Östrogenspiegel so stark senken, dass Menstruation und Knochendichte beeinträchtigt werden.",
         },
         {
           heading: "Die häufigsten Symptome bei Östrogenmangel",
@@ -2159,12 +2159,12 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Diagnose: Relevante Blutwerte",
           text:
-            "Östradiol (E2): Hauptindikator; postmenopausale Werte liegen unter 20 pg/ml. FSH: Erhöhtes FSH (>25 IU/L) zeigt, dass die Eierstöcke zu wenig Östrogen produzieren. AMH: Gibt Auskunft über Eierstockreserve; fällt vor FSH/LH ab. SHBG: Beeinflusst die Verfügbarkeit von freiem Östrogen. Tipp: Blutabnahme idealerweise am Zyklustag 3–5 für vergleichbare Werte.",
+            "Östradiol (E2): Hauptindikator; postmenopausale Werte liegen unter 20 pg/ml. FSH: Erhöhtes FSH (>25 IU/L) zeigt, dass die Eierstöcke zu wenig Östrogen produzieren. AMH: Gibt Auskunft über Eierstockreserve; fällt vor FSH/LH ab. SHBG: Beeinflusst die Verfügbarkeit von freiem Östrogen. Tipp: Blutabnahme idealerweise am Zyklustag 3–5 für vergleichbare Werte. Östradiol-Zielwert bei Hormontherapie in der Peri- und Postmenopause: 40–200 pg/ml. Postmenopausale Frauen ohne HRT haben oft unter 20 pg/ml – das erklärt die klassischen Östrogenmangelsymptome.",
         },
         {
           heading: "Was hilft bei Östrogenmangel?",
           text:
-            "In den Wechseljahren: Hormonersatztherapie (HRT) mit bio-identischem Östrogen ist die wirksamste Therapie. Lokale Östrogentherapie (Creme, Zäpfchen) hilft gezielt bei urogenitalen Symptomen ohne systemische Risiken. Im gebärfähigen Alter: Ursache behandeln (Stress reduzieren, Gewicht normalisieren, Pille überdenken). Phytoöstrogene (Soja-Isoflavone, Rotklee) können mild unterstützen.",
+            "In den Wechseljahren: Hormonersatztherapie (HRT) mit bio-identischem Östrogen ist die wirksamste Therapie. Lokale Östrogentherapie (Creme, Zäpfchen) hilft gezielt bei urogenitalen Symptomen ohne systemische Risiken. Im gebärfähigen Alter: Ursache behandeln (Stress reduzieren, Gewicht normalisieren, Pille überdenken). Phytoöstrogene (Soja-Isoflavone, Rotklee) können mild unterstützen. Lokal angewendetes Östrogen (Vaginalcreme, Zäpfchen) wirkt ohne systemische Risiken direkt am Ort des Mangels und ist auch für Frauen geeignet, die systemische HRT nicht möchten oder dürfen.",
         },
       ],
     },
@@ -2206,7 +2206,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Typische Symptome der Insulinresistenz",
           text:
-            "Gewichtszunahme trotz Diät: Hohe Insulinspiegel blockieren die Fettverbrennung und fördern Bauchfett. Energie-Einbrüche nach Mahlzeiten: Schläfrigkeit 1–2 Stunden nach kohlenhydratreichen Speisen. Heißhunger auf Süßes nachmittags. Acanthosis nigricans: dunkle, samtige Hautflecken in Achseln oder Nacken. Brain Fog durch Glukoseverwertungsstörung. Menstruationsstörungen durch erhöhte Androgenproduktion.",
+            "Gewichtszunahme trotz Diät: Hohe Insulinspiegel blockieren die Fettverbrennung und fördern Bauchfett. Energie-Einbrüche nach Mahlzeiten: Schläfrigkeit 1–2 Stunden nach kohlenhydratreichen Speisen. Heißhunger auf Süßes nachmittags. Acanthosis nigricans: dunkle, samtige Hautflecken in Achseln oder Nacken. Brain Fog durch Glukoseverwertungsstörung. Menstruationsstörungen durch erhöhte Androgenproduktion. Dunkel verfärbte Haut in Achseln, Nacken oder Leistenbeuge (Acanthosis nigricans) ist ein klinisches Warnsignal für ausgeprägte Insulinresistenz und sollte immer weiter abgeklärt werden.",
         },
         {
           heading: "Insulinresistenz und hormonelle Dysbalancen",
@@ -2221,7 +2221,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Was hilft bei Insulinresistenz?",
           text:
-            "Ernährung ist die wirksamste Maßnahme: Reduktion schnell resorbierbarer Kohlenhydrate, mehr Ballaststoffe, Eiweiß und gesunde Fette. Low-Carb und mediterrane Ernährung verbessern die Insulinsensitivität nachweislich. Krafttraining ist besonders effektiv – Muskeln sind der wichtigste Insulinverbraucher. Schon 2–3 Einheiten pro Woche senken HOMA-IR messbar.",
+            "Ernährung ist die wirksamste Maßnahme: Reduktion schnell resorbierbarer Kohlenhydrate, mehr Ballaststoffe, Eiweiß und gesunde Fette. Low-Carb und mediterrane Ernährung verbessern die Insulinsensitivität nachweislich. Krafttraining ist besonders effektiv – Muskeln sind der wichtigste Insulinverbraucher. Schon 2–3 Einheiten pro Woche senken HOMA-IR messbar. Schlafoptimierung ist ebenso entscheidend: 7–9 Stunden Schlaf verbessern die Insulinsensitivität erheblich – Schlafmangel erhöht den Nüchterninsulinwert schon nach einer Nacht. Stressreduktion über Cortisol-Management ist ein direkt wirksamer ergänzender Hebel.",
         },
       ],
     },
@@ -2268,17 +2268,17 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Östrogen und Knorpelschutz: Der Mechanismus",
           text:
-            "Östrogenrezeptoren wurden in Chondrozyten (Knorpelzellen), Synovialmembran und Knochen nachgewiesen. Östrogen hemmt Matrix-Metalloproteasen (Enzyme, die Knorpel abbauen), fördert die Kollagensynthese und wirkt entzündungshemmend in der Gelenkkapsel. Wenn Östrogen abfällt, steigen entzündliche Zytokine (IL-1, TNF-alpha) an – das erklärt auch, warum viele Frauen in der Perimenopause von Sehnenentzündungen berichten.",
+            "Östrogenrezeptoren wurden in Chondrozyten (Knorpelzellen), Synovialmembran und Knochen nachgewiesen. Östrogen hemmt Matrix-Metalloproteasen (Enzyme, die Knorpel abbauen), fördert die Kollagensynthese und wirkt entzündungshemmend in der Gelenkkapsel. Wenn Östrogen abfällt, steigen entzündliche Zytokine (IL-1, TNF-alpha) an – das erklärt auch, warum viele Frauen in der Perimenopause von Sehnenentzündungen berichten. Besonders betroffen sind Schultern (Frozen Shoulder, Impingement) und Knie – Gelenke mit vielen Östrogenrezeptoren in den umgebenden Sehnen und Bändern.",
         },
         {
           heading: "Diagnose: Gelenkschmerzen richtig einordnen",
           text:
-            "Ausschluss notwendig: Rheumafaktor, Anti-CCP-Antikörper (rheumatoide Arthritis), ANA (Lupus), CRP und BSG (Entzündungsmarker), Harnsäure (Gicht), TSH (Hypothyreose verursacht ebenfalls Gelenkschmerzen). Hormonal bedingt: typischerweise normaler Rheumafaktor, kein erhöhtes CRP, symmetrisch, wandernd, zeitlich mit Hormonveränderungen korreliert.",
+            "Ausschluss notwendig: Rheumafaktor, Anti-CCP-Antikörper (rheumatoide Arthritis), ANA (Lupus), CRP und BSG (Entzündungsmarker), Harnsäure (Gicht), TSH (Hypothyreose verursacht ebenfalls Gelenkschmerzen). Hormonal bedingt: typischerweise normaler Rheumafaktor, kein erhöhtes CRP, symmetrisch, wandernd, zeitlich mit Hormonveränderungen korreliert. Kurzfristig lindern NSAR (Ibuprofen, Naproxen) die Schmerzen; bei anhaltenden Beschwerden ist eine rheumatologische Differenzialdiagnose sinnvoll.",
         },
         {
           heading: "Was wirklich hilft",
           text:
-            "Hormonersatztherapie (HRT): Studien zeigen deutliche Reduktion der Gelenkbeschwerden. Krafttraining: Stärkt gelenkstabilisierende Muskulatur, verbessert Gelenkschmierung. Omega-3-Fettsäuren (EPA/DHA, 2–3 g täglich): Hemmen entzündliche Prostaglandine, klinisch belegt. Kollagen-Peptide (10 g täglich): Mehrere randomisierte Studien zeigen Schmerz- und Funktionsverbesserung bei Arthrose.",
+            "Hormonersatztherapie (HRT): Studien zeigen deutliche Reduktion der Gelenkbeschwerden. Krafttraining: Stärkt gelenkstabilisierende Muskulatur, verbessert Gelenkschmierung. Omega-3-Fettsäuren (EPA/DHA, 2–3 g täglich): Hemmen entzündliche Prostaglandine, klinisch belegt. Kollagen-Peptide (10 g täglich): Mehrere randomisierte Studien zeigen Schmerz- und Funktionsverbesserung bei Arthrose. Gezielte Physiotherapie und gelenkschützende Kraftübungen reduzieren Schmerzen langfristig wirksamer als Schmerzmedikamente allein und beugen weiterer Degeneration vor.",
         },
       ],
     },
@@ -2330,12 +2330,12 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Behandlung: Hormone, Antidepressiva oder beides?",
           text:
-            "Östrogentherapie ist in der Perimenopause nachweislich wirksam bei Stimmungsveränderungen – besonders wenn körperliche Wechseljahressymptome vorliegen. SSRI/SNRI bei klinischer Depression oder wenn HRT nicht möglich ist. Einige SNRI (z. B. Venlafaxin) helfen gleichzeitig bei Hitzewallungen. Psychotherapie (KVT) ist besonders effektiv in Kombination mit medikamentöser Therapie.",
+            "Östrogentherapie ist in der Perimenopause nachweislich wirksam bei Stimmungsveränderungen – besonders wenn körperliche Wechseljahressymptome vorliegen. SSRI/SNRI bei klinischer Depression oder wenn HRT nicht möglich ist. Einige SNRI (z. B. Venlafaxin) helfen gleichzeitig bei Hitzewallungen. Psychotherapie (KVT) ist besonders effektiv in Kombination mit medikamentöser Therapie. Soziale Unterstützung und Psychoedukation über die hormonellen Zusammenhänge sind oft ebenso hilfreich wie Medikamente allein.",
         },
         {
           heading: "Wann sofort Hilfe suchen",
           text:
-            "Sofortige Hilfe bei Suizidgedanken oder wenn der Alltag nicht mehr bewältigbar ist. Krisentelefon: Telefonseelsorge 0800 111 0 111 (kostenlos, 24/7). Depression in den Wechseljahren ist eine Erkrankung, keine Schwäche – und besonders gut behandelbar, wenn der hormonelle Kontext erkannt wird.",
+            "Sofortige Hilfe bei Suizidgedanken oder wenn der Alltag nicht mehr bewältigbar ist. Krisentelefon: Telefonseelsorge 0800 111 0 111 (kostenlos, 24/7). Depression in den Wechseljahren ist eine Erkrankung, keine Schwäche – und besonders gut behandelbar, wenn der hormonelle Kontext erkannt wird. Regelmäßige Bewegung (30 Minuten täglich, aerob) hat in Studien antidepressive Wirkung vergleichbar mit Medikamenten und verbessert gleichzeitig Schlaf und Hormonstatus.",
         },
       ],
     },
@@ -2391,7 +2391,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Anti-entzündliche Ernährung: Was wirklich hilft",
           text:
-            "Besser belegt als einzelne Verbote ist eine insgesamt entzündungshemmende Ernährung: reich an Omega-3-Fettsäuren (Lachs, Leinsamen), Antioxidantien (bunte Gemüse, Beeren), Ballaststoffe (Hülsenfrüchte, Vollkorn wenn kein Gluten-Problem). Wenig ultraverarbeitete Lebensmittel, wenig Zucker, wenig Alkohol. Diese Grundsätze sind deutlich evidenzbasierter als strikte Einzelverbote.",
+            "Besser belegt als einzelne Verbote ist eine insgesamt entzündungshemmende Ernährung: reich an Omega-3-Fettsäuren (Lachs, Leinsamen), Antioxidantien (bunte Gemüse, Beeren), Ballaststoffe (Hülsenfrüchte, Vollkorn wenn kein Gluten-Problem). Wenig ultraverarbeitete Lebensmittel, wenig Zucker, wenig Alkohol. Diese Grundsätze sind deutlich evidenzbasierter als strikte Einzelverbote. Darmgesundheit spielt bei Hashimoto eine wichtige Rolle: Ein ausgewogenes Mikrobiom kann Autoimmunreaktionen dämpfen. Fermentierte Lebensmittel (Sauerkraut, Naturjoghurt, Kefir) und ballaststoffreiche Kost sind sinnvolle Ergänzungen. Regelmäßige Mahlzeiten ohne lange Pausen stabilisieren den Blutzucker und können Entzündungsschübe reduzieren.",
         },
       ],
     },
@@ -2452,7 +2452,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Perimenopause vs. Menopause vs. Postmenopause",
           text:
-            "Perimenopause: Übergangsphase mit hormonellen Schwankungen und ersten Symptomen. Menopause: Zeitpunkt der letzten Menstruation (rückblickend nach 12 Monaten ohne Periode festgestellt). Postmenopause: alles danach – lebenslang. Die durchschnittliche Menopause in Deutschland liegt bei 51–52 Jahren. Die Perimenopause dauert im Schnitt 4–10 Jahre.",
+            "Perimenopause: Übergangsphase mit hormonellen Schwankungen und ersten Symptomen. Menopause: Zeitpunkt der letzten Menstruation (rückblickend nach 12 Monaten ohne Periode festgestellt). Postmenopause: alles danach – lebenslang. Die durchschnittliche Menopause in Deutschland liegt bei 51–52 Jahren. Die Perimenopause dauert im Schnitt 4–10 Jahre. Je früher sie beginnt, desto länger dauert sie typischerweise – was frühere präventive Maßnahmen (Knochenschutz, Herzgesundheit, Hormonmanagement) umso wichtiger macht.",
         },
       ],
     },
@@ -2499,12 +2499,12 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         {
           heading: "Lebensstil: Was Hitzewallungen auslöst und wie man es vermeidet",
           text:
-            "Bekannte Trigger: Alkohol (besonders Rotwein), Koffein, scharfe Speisen, Stress, enge/synthetische Kleidung, heiße Getränke, erhitzende Situationen. Schlafzimmer auf 16–18°C kühlen – Nachtschweiß wird deutlich reduziert. Atmungsaktive Kleidung (Leinen, Bambusstoff) schafft Reserven für den Temperaturanstieg. Leichte Mahlzeiten abends reduzieren nächtliche Wärmeproduktion.",
+            "Bekannte Trigger: Alkohol (besonders Rotwein), Koffein, scharfe Speisen, Stress, enge/synthetische Kleidung, heiße Getränke, erhitzende Situationen. Schlafzimmer auf 16–18°C kühlen – Nachtschweiß wird deutlich reduziert. Atmungsaktive Kleidung (Leinen, Bambusstoff) schafft Reserven für den Temperaturanstieg. Leichte Mahlzeiten abends reduzieren nächtliche Wärmeproduktion. Kühle Dusche vor dem Schlafen senkt die Körperkerntemperatur spürbar. Ein Kühlkissen oder Gelkissen im Bett ermöglicht schnelle Linderung bei nächtlichem Nachtschweiß, ohne vollständig aufwachen zu müssen.",
         },
         {
           heading: "Pflanzliche Alternativen: Was die Evidenz zeigt",
           text:
-            "Traubensilberkerze (Cimicifuga): am besten studiertes pflanzliches Mittel – reduziert Hitzewallungen in kontrollierten Studien um 30–50 %. Rotklee-Isoflavone: ähnliche Wirkung, besonders bei früher Perimenopause. Salbei: traditionell eingesetzt, kleine Studien positiv. Wichtig: Pflanzliche Mittel brauchen 4–8 Wochen bis zur vollen Wirkung.",
+            "Traubensilberkerze (Cimicifuga): am besten studiertes pflanzliches Mittel – reduziert Hitzewallungen in kontrollierten Studien um 30–50 %. Rotklee-Isoflavone: ähnliche Wirkung, besonders bei früher Perimenopause. Salbei: traditionell eingesetzt, kleine Studien positiv. Wichtig: Pflanzliche Mittel brauchen 4–8 Wochen bis zur vollen Wirkung. Kombinationen aus Traubsilberkerze und Johanniskraut zeigen in Studien synergistische Wirkung bei Hitzewallungen mit begleitenden Stimmungssymptomen.",
         },
         {
           heading: "Hormontherapie: Die wirksamste Option",
@@ -2557,7 +2557,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Die 5 häufigsten PCOS-Symptome",
-          text: "**1. Unregelmäßiger oder ausbleibender Zyklus:** Wenn Eisprünge ausbleiben oder sehr unregelmäßig stattfinden, wird der Zyklus unberechenbar. Manche Frauen haben nur 6–8 Perioden pro Jahr.\n\n**2. Zeichen von Androgenüberschuss:** Akne im Kinn-/Kieferbereich, Haarausfall am Scheitel (wie bei Männern) und/oder Hirsutismus (unerwünschte Körperbehaarung im Gesicht, Bauch, Brust).\n\n**3. Gewichtszunahme und Schwierigkeit abzunehmen:** Besonders Bauchfett – oft durch Insulinresistenz verursacht.\n\n**4. Müdigkeit und Brain Fog:** Durch Insulinresistenz und gestörten Energiestoffwechsel.\n\n**5. Stimmungsschwankungen:** Hormondysbalancen und oft begleitende Insulinschwankungen belasten das Nervensystem.",
+          text: "**1. Unregelmäßiger oder ausbleibender Zyklus:** Wenn Eisprünge ausbleiben oder sehr unregelmäßig stattfinden, wird der Zyklus unberechenbar. Manche Frauen haben nur 6–8 Perioden pro Jahr.\n\n**2. Zeichen von Androgenüberschuss:** Akne im Kinn-/Kieferbereich, Haarausfall am Scheitel (wie bei Männern) und/oder Hirsutismus (unerwünschte Körperbehaarung im Gesicht, Bauch, Brust).\n\n**3. Gewichtszunahme und Schwierigkeit abzunehmen:** Besonders Bauchfett – oft durch Insulinresistenz verursacht.\n\n**4. Müdigkeit und Brain Fog:** Durch Insulinresistenz und gestörten Energiestoffwechsel.\n\n**5. Stimmungsschwankungen:** Hormondysbalancen und oft begleitende Insulinschwankungen belasten das Nervensystem.\n\n**6. Fertilität:** Bei 70–80 % der anovulatorischen Infertilität ist PCOS die häufigste Ursache. Ovulationsauslösung (Letrozol, Clomifen) ist in vielen Fällen sehr erfolgreich.",
         },
         {
           heading: "Wie wird PCOS diagnostiziert?",
@@ -2565,7 +2565,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Gibt es PCOS ohne alle typischen Symptome?",
-          text: "Ja – es gibt 4 PCOS-Phänotypen, die unterschiedliche Kombinationen der Kriterien erfüllen. Sogenannte 'schlanke PCOS' (lean PCOS) betrifft Frauen mit normalem BMI – hier ist die Insulinresistenz oft schwerer zu erkennen, aber dennoch vorhanden. Auch ohne Akne oder Hirsutismus kann PCOS vorliegen, wenn Zyklus und Hormonspiegel betroffen sind.",
+          text: "Ja – es gibt 4 PCOS-Phänotypen, die unterschiedliche Kombinationen der Kriterien erfüllen. Sogenannte 'schlanke PCOS' (lean PCOS) betrifft Frauen mit normalem BMI – hier ist die Insulinresistenz oft schwerer zu erkennen, aber dennoch vorhanden. Auch ohne Akne oder Hirsutismus kann PCOS vorliegen, wenn Zyklus und Hormonspiegel betroffen sind. Bei ausgeprägten Symptomen ohne eindeutigem Befund lohnt eine zweite Meinung bei einer auf PCOS spezialisierten Gynäkologin oder Endokrinologin. Frühe Diagnose verbessert langfristig Fertilität und Stoffwechselgesundheit.",
         },
       ],
     },
@@ -2597,7 +2597,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum spielt Ernährung bei PCOS so eine große Rolle?",
-          text: "Insulinresistenz ist bei 70–80 % der Frauen mit PCOS vorhanden – auch bei schlanken. Erhöhter Insulinspiegel stimuliert die Eierstöcke zur Androgenproduktion und hemmt gleichzeitig SHBG (das Protein, das Testosteron bindet), was freies Testosteron erhöht. Jede Mahlzeit, die den Insulinspiegel stark ansteigen lässt, verschlimmert diesen Kreislauf. Deshalb ist die Ernährung bei PCOS kein Lifestyle-Thema, sondern eine direkte hormonelle Intervention.",
+          text: "Insulinresistenz ist bei 70–80 % der Frauen mit PCOS vorhanden – auch bei schlanken. Erhöhter Insulinspiegel stimuliert die Eierstöcke zur Androgenproduktion und hemmt gleichzeitig SHBG (das Protein, das Testosteron bindet), was freies Testosteron erhöht. Jede Mahlzeit, die den Insulinspiegel stark ansteigen lässt, verschlimmert diesen Kreislauf. Deshalb ist die Ernährung bei PCOS kein Lifestyle-Thema, sondern eine direkte hormonelle Intervention. Studien zeigen: Bereits ein Gewichtsverlust von 5–10 % bei übergewichtigen PCOS-Frauen kann Menstruationszyklen regulieren, Androgene senken und die Fertilität verbessern – unabhängig von der konkreten Diätform. Auch normalgewichtige Frauen mit PCOS profitieren von insulinstabilisierender Ernährung, da die Insulinresistenz nicht immer mit dem Körpergewicht korreliert.",
         },
         {
           heading: "Was hilft: Low-GI und entzündungshemmend",
@@ -2605,7 +2605,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Inositol: Das PCOS-Supplement mit der besten Evidenz",
-          text: "Myo-Inositol und D-Chiro-Inositol (idealerweise im Verhältnis 40:1) verbessern die Insulinsensitivität und können bei PCOS Eisprünge auslösen, Androgene senken und Zyklen regulieren. Mehrere randomisierte Studien zeigen Wirksamkeit vergleichbar mit Metformin – bei deutlich besserem Nebenwirkungsprofil. Typische Dosierung: 2 g Myo-Inositol + 50 mg D-Chiro-Inositol, zweimal täglich.",
+          text: "Myo-Inositol und D-Chiro-Inositol (idealerweise im Verhältnis 40:1) verbessern die Insulinsensitivität und können bei PCOS Eisprünge auslösen, Androgene senken und Zyklen regulieren. Mehrere randomisierte Studien zeigen Wirksamkeit vergleichbar mit Metformin – bei deutlich besserem Nebenwirkungsprofil. Typische Dosierung: 2 g Myo-Inositol + 50 mg D-Chiro-Inositol, zweimal täglich. Weitere sinnvolle Supplemente bei PCOS: Vitamin D (Mangel ist bei PCOS-Frauen besonders häufig; Zielwert 40–60 ng/ml), Magnesium (verbessert Insulinsensitivität und reduziert Entzündungsmarker), Omega-3-Fettsäuren (senken erhöhte Triglyzeride und wirken entzündungshemmend). Berberine ist eine pflanzliche Alternative mit metforminähnlicher Wirkung auf den Insulinstoffwechsel – Rücksprache mit der Gynäkologin empfohlen. Die Wirkung von Inositol tritt typischerweise nach 3 Monaten ein; Regelmäßigkeit und Geduld sind entscheidend. Zusätzlich zeigt Alpha-Liponsäure (600 mg täglich) in Studien eine verbesserte Insulinsensitivität und unterstützt die Mitochondrienfunktion in Eizellen.",
         },
       ],
     },
@@ -2633,7 +2633,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Was gilt als unregelmäßiger Zyklus?",
-          text: "Ein normaler Zyklus dauert 21–35 Tage, mit einer Variation von maximal 7–9 Tagen von Zyklus zu Zyklus. Alles, was außerhalb dieses Rahmens liegt oder stark schwankt, gilt als Oligomenorrhoe (seltene Menstruation) oder Amenorrhoe (Ausbleiben der Menstruation über 3+ Monate).",
+          text: "Ein normaler Zyklus dauert 21–35 Tage, mit einer Variation von maximal 7–9 Tagen von Zyklus zu Zyklus. Alles, was außerhalb dieses Rahmens liegt oder stark schwankt, gilt als Oligomenorrhoe (seltene Menstruation) oder Amenorrhoe (Ausbleiben der Menstruation über 3+ Monate). Wichtig: Auch ein regelmäßiger Zyklus kann anovulatorisch sein – d. h., es tritt keine Ovulation auf, obwohl eine Blutung stattfindet. Dies ist besonders häufig in der Perimenopause und bei PCOS. Basaltemperaturmessung oder LH-Tests können helfen, echte Eisprünge zu erkennen.",
         },
         {
           heading: "Die 5 häufigsten Ursachen",
@@ -2641,7 +2641,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Welche Blutwerte helfen bei der Ursachensuche?",
-          text: "TSH + fT3 (Schilddrüse), LH + FSH (Tag 3–5 des Zyklus), Östradiol (E2), Progesteron (Tag 19–22), freies Testosteron + DHEA-S + SHBG (Androgene bei PCOS-Verdacht), AMH (Eierstockreserve / Perimenopause), Prolaktin (Prolaktinom ausschließen). Diese Werte decken die meisten hormonellen Ursachen ab.",
+          text: "TSH + fT3 (Schilddrüse), LH + FSH (Tag 3–5 des Zyklus), Östradiol (E2), Progesteron (Tag 19–22), freies Testosteron + DHEA-S + SHBG (Androgene bei PCOS-Verdacht), AMH (Eierstockreserve / Perimenopause), Prolaktin (Prolaktinom ausschließen). Diese Werte decken die meisten hormonellen Ursachen ab. Der Zeitpunkt der Blutabnahme ist entscheidend: FSH und LH am besten früh im Zyklus (Tag 2–5), Progesteron in der Lutealphase (Tag 19–22 bei 28-Tage-Zyklus). Ein einmaliger Befund reicht oft nicht aus – in der Perimenopause schwanken Hormonspiegel stark. Bei Verdacht auf PCOS lohnt es sich, zusätzlich einen Ultraschall der Eierstöcke (polyzystisches Erscheinungsbild?) und den Nüchternblutzucker sowie Insulinspiegel zu bestimmen, um eine Insulinresistenz auszuschließen. Die meisten Frauenärztinnen kennen diese erweiterten Tests – gezielt nach einem vollständigen Hormonstatus fragen. Bei PCOS-Verdacht ergänzt ein Nüchterninsulin-Test das Panel entscheidend – Insulinresistenz ist in bis zu 80 % der Fälle beteiligt und beeinflusst die Therapiewahl direkt.",
         },
       ],
     },
@@ -2669,11 +2669,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum ähneln sich die Symptome so stark?",
-          text: "Sowohl Perimenopause als auch frühe Schwangerschaft werden durch starke hormonelle Veränderungen ausgelöst. In beiden Fällen schwanken Östrogen und Progesteron deutlich – die Symptome überlappen erheblich: Müdigkeit, Stimmungsschwankungen, Schlafprobleme, ausbleibende Periode, Brustspannen und Gewichtsveränderungen können in beiden Situationen auftreten.",
+          text: "Sowohl Perimenopause als auch frühe Schwangerschaft werden durch starke hormonelle Veränderungen ausgelöst. In der Perimenopause schwanken Östrogen und Progesteron unregelmäßig und unvorhersehbar – mal zu hoch, mal zu niedrig. In der Frühschwangerschaft steigen Progesteron und hCG (Humanes Choriongonadotropin) stark an. Beide Zustände können dieselben Symptome erzeugen: anhaltende Müdigkeit, Stimmungsschwankungen, Schlafprobleme, ausbleibende oder veränderte Menstruation, Brustspannen und Gewichtsveränderungen. Die Überlappung macht die Selbstdiagnose schwierig – gerade für Frauen zwischen 40 und 50, die beides gleichzeitig erleben könnten.",
         },
         {
           heading: "Wie erkenne ich den Unterschied?",
-          text: "**Eher Perimenopause:** Hitzewallungen, Nachtschweiß, Scheidentrockenheit, Gedächtnislücken, sehr unregelmäßiger Zyklus seit längerem, Alter über 45.\n\n**Eher Schwangerschaft:** Übelkeit (besonders morgens), Brustspannen mit Größenzunahme, plötzliche Aversionen gegenüber Gerüchen, positiver Schwangerschaftstest.\n\n**Der sicherste Weg:** Ein Schwangerschaftstest – er ist auch in der Perimenopause zuverlässig und zeigt innerhalb von Tagen nach Ausbleiben der Periode ein Ergebnis. Wer weder Perimenopause noch Schwangerschaft ausschließen kann: Arzttermin für FSH + hCG-Bluttest.",
+          text: "Die Unterscheidung gelingt über charakteristische Merkmale. Eher Perimenopause: Hitzewallungen und Nachtschweiß, die in Wellen auftreten; Scheidentrockenheit oder Schmerzen beim Geschlechtsverkehr; Gedächtnislücken und Konzentrationsprobleme; sehr unregelmäßiger Zyklus seit mehreren Monaten; Alter über 45. Eher Schwangerschaft: Übelkeit und Erbrechen besonders morgens; Brustspannen mit spürbarer Größenzunahme; plötzliche Aversionen gegenüber Gerüchen oder bestimmten Lebensmitteln; häufiger Harndrang bereits in der frühen Phase. Der sicherste erste Schritt: Ein Schwangerschaftstest aus der Apotheke – er ist auch in der Perimenopause zuverlässig, weil er hCG misst, das ausschließlich bei Schwangerschaft gebildet wird. Bei positivem Ergebnis: Gynäkologin aufsuchen. Bei negativem Ergebnis und anhaltenden Beschwerden: FSH und Östradiol im Blut messen lassen.",
+        },
+        {
+          heading: "Verhütung in der Perimenopause: Bis wann ist sie nötig?",
+          text: "Viele Frauen unterschätzen die Fruchtbarkeit in der Perimenopause – und das kann zu ungewollten Schwangerschaften führen. Bis zur bestätigten Menopause (12 aufeinanderfolgende Monate ohne Menstruation) ist eine Schwangerschaft möglich. Auch wenn Eisprünge seltener werden, sind sie nicht ausgeschlossen – auch bei sehr unregelmäßigem Zyklus. Empfohlene Verhütung in der Perimenopause: Barrieremethoden (Kondom, Diaphragma) sind sicher und einfach; das Hormonspirale (Mirena) ist in der Perimenopause besonders sinnvoll – es verhütet und kann gleichzeitig starke perimenopausale Blutungen regulieren; Mini-Pille oder Progesteronpräparate können ebenfalls eingesetzt werden. Die kombinierte Pille (mit Östrogen) ist für Frauen über 40 wegen des Thromboserisikos oft nicht die erste Wahl – ärztliche Absprache ist wichtig. Natürliche Verhütungsmethoden (NFP, Temperatur) sind in der Perimenopause unzuverlässig, weil der Zyklus zu unregelmäßig ist. Erst 12 Monate nach der letzten Menstruation gilt Verhütung als nicht mehr nötig – dieses Datum wird rückblickend festgestellt.",
         },
       ],
     },
@@ -2701,7 +2705,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Was bedeutet Remission bei Hashimoto?",
-          text: "Bei Hashimoto Remission sinken die Antikörperwerte (Anti-TPO, Anti-TG) auf Normwerte und die Schilddrüse produziert ausreichend Hormone ohne oder mit deutlich reduzierter Medikamentendosis. Die Autoimmunreaktion ist gedämpft, nicht verschwunden – ein Schub kann durch Trigger wie starken Stress, Infektionen oder Jodüberschuss jederzeit wieder ausgelöst werden.",
+          text: "Bei Hashimoto-Remission sinken die Antikörperwerte (Anti-TPO, Anti-TG) auf oder unter die Normwerte und die Schilddrüse produziert ausreichend Hormone – ohne Medikamente oder mit deutlich reduzierter Levothyroxin-Dosis. Remission ist kein Satz auf Lebenszeit: Hashimoto ist eine chronische Autoimmunerkrankung – die genetische Veranlagung bleibt. Die Autoimmunreaktion ist in der Remission gedämpft, nicht verschwunden – ein Schub kann durch Trigger wie starken psychischen Stress, schwere Infektionen (besonders Epstein-Barr-Virus), Jodüberschuss, Schwangerschaft oder bestimmte Medikamente jederzeit wieder ausgelöst werden. Trotzdem ist Remission ein realistisches und erreichbares Ziel: Studien zeigen, dass konsequente Lebensstilanpassungen, Selen-Supplementierung und Stressreduktion die Antikörperlast signifikant senken und bei einem Teil der Patientinnen zu dauerhafter Normalisierung führen können.",
         },
         {
           heading: "Was fördert eine Remission?",
@@ -2709,7 +2713,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
         },
         {
           heading: "Was bedeutet 'Normwert' bei Antikörpern?",
-          text: "Anti-TPO-Antikörper unter 35 IU/ml gelten als normal. Bei Hashimoto sind sie oft 200–2.000 IU/ml oder höher. Eine Remission bedeutet nicht zwingend Null-Antikörper, sondern Werte im normalen oder niedrigen Bereich mit stabiler Schilddrüsenfunktion.",
+          text: "Anti-TPO-Antikörper (Thyreoperoxidase-Antikörper) unter 34–35 IU/ml gelten als Normbereich (laborabhängig). Bei Hashimoto sind sie oft 200–5.000 IU/ml oder noch höher. Eine Remission bedeutet nicht zwingend Null-Antikörper – das wäre unrealistisch –, sondern Werte im oder nahe dem normalen Bereich, begleitet von stabiler Schilddrüsenfunktion und Symptomfreiheit. Tg-Antikörper (Anti-Thyreoglobulin) sind bei etwa 40 % der Hashimoto-Patientinnen erhöht, auch wenn Anti-TPO normal ist – beide Werte sollten kontrolliert werden. Der zeitliche Verlauf der Antikörper ist oft aussagekräftiger als ein einzelner Messwert: Ein Trend von 2.000 auf 400 IU/ml über 12 Monate zeigt eine günstige Entwicklung, auch wenn der Wert noch nicht im Normbereich liegt.",
         },
       ],
     },
@@ -2737,15 +2741,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum ist die Schilddrüse in der Schwangerschaft so wichtig?",
-          text: "Schilddrüsenhormone sind für die Hirnentwicklung des Kindes in den ersten 12 Wochen essenziell – in dieser Phase hat das Kind noch keine eigene Schilddrüse und ist vollständig auf die mütterlichen T3/T4-Spiegel angewiesen. Eine unbehandelte Hypothyreose in der Frühschwangerschaft kann die kognitive Entwicklung des Kindes beeinträchtigen.",
+          text: "Die Schilddrüse ist eines der wichtigsten Organe für eine gesunde Schwangerschaft. In den ersten 12 Wochen hat das Ungeborene noch keine funktionierende eigene Schilddrüse – es ist vollständig auf die mütterlichen Schilddrüsenhormone (T3 und T4) angewiesen. T3 ist essenziell für die neuronale Entwicklung: Myelinisierung (Ausbildung der Nervenschutzhüllen), Hirnarchitektur und Synapsenreifung hängen direkt von ausreichendem T3 ab. Eine unbehandelte oder unzureichend behandelte Hypothyreose im ersten Trimester ist mit reduziertem IQ beim Kind und erhöhtem Risiko für Entwicklungsverzögerungen assoziiert. Gleichzeitig steigt der mütterliche Schilddrüsenhormonbedarf in der Schwangerschaft um 30–50 %: Die Plazenta produziert hCG, das die Schilddrüse zusätzlich stimuliert; gleichzeitig binden Östrogene mehr Transportproteine (TBG), sodass mehr freie Hormone benötigt werden.",
         },
         {
           heading: "TSH-Zielwerte in der Schwangerschaft",
-          text: "Die deutschen DGGG-Leitlinien empfehlen: 1. Trimester: TSH < 2,5 mIU/L; 2. Trimester: TSH < 3,0 mIU/L; 3. Trimester: TSH < 3,5 mIU/L. Bei Frauen mit Hashimoto ist der Zielwert oft noch enger – Abstimmung mit der behandelnden Ärztin ist wichtig.",
+          text: "In der Schwangerschaft gelten engere TSH-Zielwerte. Die DGGG- und ETA-Leitlinien empfehlen: 1. Trimester: TSH unter 2,5 mIU/L – der kritischste Zeitraum für die fetale Hirnentwicklung; 2. Trimester: TSH unter 3,0 mIU/L; 3. Trimester: TSH unter 3,5 mIU/L. Bei Frauen mit Anti-TPO-positiver Hashimoto empfehlen viele Endokrinologen einen noch engeren Zielwert von TSH unter 1,5–2,0 mIU/L im ersten Trimester. Kontrolle: TSH sollte bei Frauen mit bekannter Schilddrüsenerkrankung alle 4 Wochen im ersten Trimester und alle 6–8 Wochen danach gemessen werden. Frauen mit Levothyroxin sollten die Dosis bereits bei Schwangerschaftsbestätigung erhöhen – nicht abwarten. Idealerweise wird die Dosis schon beim Kinderwunsch optimiert: TSH unter 2,5 mIU/L vor der Konzeption ist das Ziel.",
         },
         {
           heading: "Hashimoto in der Schwangerschaft",
-          text: "Frauen mit positivem Anti-TPO vor der Schwangerschaft haben ein 2–4-fach erhöhtes Risiko für Fehlgeburten und ein erhöhtes Risiko für postpartale Thyreoiditis. Levothyroxin-Dosis muss meist um 25–50 % erhöht werden – idealerweise bereits beim Kinderwunsch, nicht erst nach Feststellung der Schwangerschaft. Selen (200 µg täglich) kann laut Studien die Antikörper senken und die Schwangerschaftsprognose verbessern.",
+          text: "Hashimoto erhöht das Schwangerschaftsrisiko messbar: Frauen mit positiven Anti-TPO-Antikörpern haben ein 2–4-fach erhöhtes Fehlgeburtsrisiko, selbst wenn TSH noch normal ist. Der genaue Mechanismus ist nicht vollständig geklärt – vermutlich spielen Autoimmun-bedingte Entzündungen im Endometrium und eine gestörte Plazentation eine Rolle. Praktische Maßnahmen bei Hashimoto und Kinderwunsch: TSH vor der Konzeption auf unter 2,5 mIU/L optimieren; Selen 200 µg täglich – mehrere Studien zeigen signifikante Reduktion der Anti-TPO-Antikörper (30–40 %) und Senkung des Fehlgeburtsrisikos bei Anti-TPO-positiven Frauen; Levothyroxin-Dosis nach Schwangerschaftsbestätigung sofort um 25–30 % erhöhen und anschließend TSH-kontrolliert anpassen. Nach der Geburt: Postpartale Thyreoiditis tritt bei 5–10 % der Frauen auf, häufiger bei Anti-TPO-positiven – engmaschige TSH-Kontrollen in den ersten 12 Monaten nach der Geburt sind empfehlenswert.",
         },
       ],
     },
@@ -2773,15 +2777,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Typische Warnzeichen einer Hormonstörung",
-          text: "Hormone regulieren so viele Körperfunktionen, dass Dysbalancen sich sehr unterschiedlich äußern können. Die häufigsten Anzeichen: anhaltende Müdigkeit trotz ausreichend Schlaf, Gewichtszunahme ohne Ernährungsänderung oder Unfähigkeit abzunehmen, Zyklusveränderungen (unregelmäßig, sehr stark oder sehr schwach), Haarausfall diffus über den ganzen Kopf, Stimmungsschwankungen, Reizbarkeit oder depressive Verstimmung, Hitzewallungen oder Kälteempfindlichkeit, Akne im Erwachsenenalter besonders im Kinnbereich.",
+          text: "Hormone regulieren so viele Körperfunktionen gleichzeitig, dass Dysbalancen sich auf viele Arten äußern können – oft ohne offensichtliche Ursache. Die häufigsten Warnzeichen: anhaltende Müdigkeit trotz ausreichend Schlaf (klassisch bei Schilddrüsenunterfunktion oder Nebennierenstörung), Gewichtszunahme ohne Ernährungsänderung oder hartnäckige Unfähigkeit abzunehmen (typisch bei Insulinresistenz oder Hypothyreose), Zyklusveränderungen wie kürzere oder längere Abstände, stärkere oder sehr schwache Blutungen, diffuser Haarausfall über den ganzen Kopf (besonders bei Ferritin- oder Schilddrüsenproblemen), Stimmungsschwankungen und Reizbarkeit ohne erkennbaren Auslöser, Hitzewallungen oder übertriebene Kälteempfindlichkeit (Schilddrüsenzeichen), Akne im Erwachsenenalter besonders im Kinn- und Kieferbereich (Androgenüberschuss oder PCOS) sowie Brain Fog. Treten mehrere Symptome gleichzeitig auf, lohnt sich eine hormonelle Abklärung.",
         },
         {
           heading: "Welche Hormone werden untersucht?",
-          text: "**Schilddrüse:** TSH, fT3, fT4, Anti-TPO. **Sexualhormone:** Östradiol, Progesteron (zyklusabhängig messen!), FSH, LH. **Androgene:** freies Testosteron, DHEA-S, SHBG. **Stoffwechsel:** Nüchterninsulin, HbA1c, Ferritin. **Allgemein:** Vitamin D, Magnesium. Ein gutes Hormonpanel umfasst nicht nur TSH und Östrogen, sondern berücksichtigt den kompletten Kontext.",
+          text: "Ein vollständiges Hormonpanel umfasst mehrere Bereiche. Schilddrüse: TSH allein reicht nicht aus – fT3 (das aktive Schilddrüsenhormon), fT4 und TPO-Antikörper (Anti-TPO) müssen ebenfalls gemessen werden, um Hashimoto und Konversionsstörungen zu erfassen. Sexualhormone: Östradiol und FSH am Zyklustag 3–5; Progesteron ausschließlich in der Lutealphase (Tag 19–22). LH zeigt den Ovulationsrhythmus. Androgene: freies Testosteron (nicht nur Gesamttestosteron), DHEA-S und SHBG – relevant bei Libidoverlust, Akne und PCOS-Verdacht. Stoffwechsel: Nüchterninsulin (Insulinresistenz-Screening), HbA1c und Ferritin (Eisenspeicher, nicht nur Serumeisen). Mikronährstoffe: Vitamin D (25-OH-D), Vitamin B12, Magnesium. Ein gutes Hormonpanel berücksichtigt den gesamten Kontext, nicht nur einzelne Werte.",
         },
         {
           heading: "Wann zum Arzt?",
-          text: "Wenn Symptome länger als 4–6 Wochen anhalten und deinen Alltag beeinträchtigen, ist eine ärztliche Abklärung sinnvoll. Gynäkologin, Endokrinologin oder Internistin sind geeignete Anlaufstellen. Bring am besten ein Symptomtagebuch mit: wann, wie stark, ob zyklusabhängig.",
+          text: "Wenn mehrere Hormonsymptome länger als 4–6 Wochen anhalten und den Alltag – Arbeit, Schlaf, Beziehungen – beeinträchtigen, ist eine ärztliche Abklärung dringend sinnvoll. Geeignete Anlaufstellen: die Gynäkologin für Sexualhormone und Schilddrüse; die Endokrinologin für komplexe Hormonstörungen (PCOS, Nebennierenprobleme); die Internistin oder Hausärztin für Basisdiagnostik. Bereite dich vor: Ein Symptomtagebuch über 4–6 Wochen ist sehr wertvoll – notiere wann Beschwerden auftreten, wie stark sie sind (Skala 1–10), ob sie zyklusabhängig variieren und welche Begleitumstände zeitlich damit zusammenhängen. Frage explizit nach einem vollständigen Hormonpanel – TSH allein ist für Frauen mit mehreren Symptomen unzureichend.",
         },
       ],
     },
@@ -2809,15 +2813,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Was ist das Polyzystische Ovarialsyndrom?",
-          text: "PCOS ist eine komplexe hormonell-metabolische Erkrankung. Der Name ist etwas irreführend: Nicht alle Frauen mit PCOS haben wirklich 'Zysten' – die 'polyzystischen Ovarien' sind eigentlich viele kleine, unreife Follikel. Das zentrale Problem ist ein gestörter Hormonhaushalt: erhöhte Androgene (männliche Hormone wie Testosteron), Insulinresistenz und gestörte Eizellreifung.",
+          text: "PCOS ist eine komplexe hormonell-metabolische Erkrankung, die mit 5–15 % aller Frauen im gebärfähigen Alter die häufigste hormonelle Störung dieser Altersgruppe darstellt. Der Name ist etwas irreführend: Nicht alle Frauen mit PCOS haben wirklich \"Zysten\" – die sogenannten polyzystischen Ovarien sind eigentlich viele kleine, unreife Follikel, die im Ultraschall wie ein Perlenkettenmuster aussehen. Das zentrale Problem ist ein gestörter Hormonhaushalt mit drei Kernelementen: erhöhte Androgenspiegel (männliche Hormone wie Testosteron und DHEA-S), Insulinresistenz in den Ovarien und im Muskelgewebe sowie eine gestörte Eizellreifung (Follikel wachsen, reifen aber nicht zur Ovulation). LH ist bei PCOS häufig relativ zu FSH erhöht – ein LH/FSH-Quotient über 2:1 ist ein klassischer Laborhinweis. Vier verschiedene PCOS-Phänotypen mit unterschiedlichen Symptomkombinationen erklären, warum das Syndrom so heterogen erscheint.",
         },
         {
           heading: "Typische PCOS-Symptome",
-          text: "Die häufigsten Symptome sind: unregelmäßige oder ausbleibende Periode (Oligomenorrhoe), Haarausfall an Kopf und Körperbehaarung (Hirsutismus), Akne, Übergewicht oder Schwierigkeiten beim Abnehmen, Müdigkeit und Antriebslosigkeit sowie Schwierigkeiten bei der Empfängnis. Nicht jede Frau mit PCOS hat alle Symptome – das Syndrom ist sehr heterogen.",
+          text: "Die typischen Symptome variieren erheblich zwischen Betroffenen. Unregelmäßige oder ausbleibende Perioden (Oligomenorrhoe oder Amenorrhoe): Bei PCOS ist der Zyklus oft über 35 Tage lang oder bleibt ganz aus – Ausdruck fehlender Ovulation. Androgenüberschuss-Symptome: Hirsutismus (übermäßige Körperbehaarung an Gesicht, Brust, Bauch), androgenetischer Haarausfall am Kopf (Scheitel und Stirn) und hartnäckige Akne besonders im Kinn- und Kieferbereich bei Erwachsenen. Stoffwechselsymptome: Übergewicht oder Schwierigkeiten beim Abnehmen trotz normaler Ernährung (Insulinresistenz verhindert effiziente Fettverbrennung), Heißhunger auf Süßes nach Mahlzeiten. Allgemein: Müdigkeit, Antriebslosigkeit und Stimmungsschwankungen. Fruchtbarkeitsprobleme: ausbleibende Schwangerschaft bei regelmäßigem ungeschütztem Verkehr. Wichtig: Eine schlanke Frau ohne sichtbare Androgenzeichen kann trotzdem PCOS haben – die Diagnose ist breiter als das Klischee.",
         },
         {
           heading: "Wie wird PCOS diagnostiziert?",
-          text: "Die Diagnose erfolgt nach den Rotterdam-Kriterien: Mindestens 2 von 3 müssen erfüllt sein: (1) Unregelmäßige oder ausbleibende Ovulation, (2) Erhöhte Androgene (klinisch oder im Blut), (3) Polyzystische Ovarien im Ultraschall. Wichtig: Andere Ursachen (Schilddrüse, Prolaktin, Nebennierenstörungen) müssen ausgeschlossen werden.",
+          text: "Die Diagnose erfolgt nach den Rotterdam-Kriterien (2003): Mindestens 2 von 3 der folgenden Kriterien müssen erfüllt sein: (1) Unregelmäßige oder ausbleibende Ovulation – Zyklen über 35 Tage oder unter 8 Zyklen pro Jahr; (2) Klinische oder laborchemische Zeichen von Hyperandrogenismus – Hirsutismus, Akne oder erhöhtes Testosteron bzw. DHEA-S im Blut; (3) Polyzystische Morphologie der Ovarien im transvaginalen Ultraschall – mindestens 20 Follikel pro Ovar oder vergrößertes Ovarvolumen. Vor der Diagnose müssen andere Ursachen ausgeschlossen werden: Schilddrüsenerkrankungen (TSH messen), erhöhtes Prolaktin, kongenitale adrenale Hyperplasie und Cushing-Syndrom. Empfohlenes Blutpanel: FSH, LH, Testosteron, SHBG, DHEA-S, Östradiol, Prolaktin, TSH, Nüchterninsulin und HbA1c. PCOS ist eine Ausschlussdiagnose – sie wird gestellt, wenn andere Ursachen ausgeschlossen sind.",
         },
       ],
     },
@@ -2845,15 +2849,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Lebensstil als Basis: Ernährung und Sport",
-          text: "Bei übergewichtigen PCOS-Patientinnen kann bereits ein Gewichtsverlust von 5–10 % die Insulinsensitivität deutlich verbessern und Zyklen regularisieren. Eine kohlenhydratarme oder mediterrane Ernährung reduziert Insulinresistenz am effektivsten. Ausdauer- und Krafttraining verbessern die Insulinsensitivität unabhängig vom Gewichtsverlust. Das macht Ernährung und Sport zur Basis jeder PCOS-Behandlung – ergänzend zu medikamentösen Optionen.",
+          text: "Lebensstiltherapie ist die wirksamste und nebenwirkungsärmste erste Behandlungsoption bei PCOS. Bei übergewichtigen Patientinnen kann bereits ein Gewichtsverlust von 5–10 % die Insulinsensitivität deutlich verbessern, Androgenspiegel senken und Zyklen regularisieren – in manchen Fällen spontane Ovulationen auslösen. Ernährungsstrategie: Eine kohlenhydratarme oder mediterrane Ernährung mit niedrigem glykämischem Index reduziert Insulinresistenz am effektivsten. Konkret: verarbeitete Kohlenhydrate (Weißmehl, Zucker, Softdrinks) stark reduzieren; Ballaststoffe erhöhen; Protein bei jeder Mahlzeit; Omega-3-Fette aus Seefisch oder Leinsamen. Sport: Ausdauertraining (150 Minuten pro Woche) und Krafttraining (2–3× wöchentlich) verbessern die Insulinsensitivität nachweislich – unabhängig vom Gewichtsverlust. Schon 30 Minuten zügiges Gehen täglich zeigt messbare Effekte auf den Insulinspiegel. Ernährung und Sport bilden die Basis jeder PCOS-Behandlung.",
         },
         {
           heading: "Inositol: Die natürliche Option",
-          text: "Myo-Inositol (4 g täglich) und die Kombination mit D-Chiro-Inositol (40:1 Ratio) haben in klinischen Studien gezeigt, dass sie die Insulinsensitivität verbessern, Androgenspiegel senken, Zyklen regularisieren und Fruchtbarkeit bei PCOS steigern. Inositol gilt als die am besten belegte nicht-verschreibungspflichtige Option und wird von vielen europäischen Gynäkologengesellschaften empfohlen.",
+          text: "Myo-Inositol (4 g täglich) ist die am besten belegte nicht-verschreibungspflichtige Behandlung bei PCOS. Es wirkt als Second-Messenger im Insulinsignalweg und korrigiert einen bei PCOS typischen intrazellulären Inositol-Mangel in den Ovarien. In klinischen Studien und Meta-Analysen (30+ RCTs, über 3.000 Patientinnen) zeigte Myo-Inositol: Verbesserung der Insulinsensitivität vergleichbar mit niedrig dosiertem Metformin; Senkung des Nüchterninsulins und des LH/FSH-Quotienten; Reduktion von Testosteron; Regularisierung des Zyklus bei 60–70 % der Patientinnen innerhalb von 3–6 Monaten. Die Kombination Myo-Inositol mit D-Chiro-Inositol im 40:1-Verhältnis wirkt bei einigen Frauen besser. Das Supplement ist gut verträglich, ohne bekannte schwerwiegende Nebenwirkungen. Einnahme: 2 g morgens + 2 g abends mit dem Essen, mindestens 3 Monate für erste Effekte.",
         },
         {
           heading: "Medikamentöse Optionen",
-          text: "Metformin (off-label, aber weit verbreitet) verbessert Insulinsensitivität direkt. Die Pille kann Zyklen regularisieren und Androgenüberschuss reduzieren, behandelt aber nicht die Ursache. Bei Kinderwunsch: Clomifen oder Letrozol zur Ovulationsauslösung. Spironolacton (antiandrogen) bei Hirsutismus und Akne. Die Wahl hängt vom Behandlungsziel ab.",
+          text: "Wenn Lebensstil und Inositol nicht ausreichen, stehen medikamentöse Optionen zur Verfügung. Metformin (off-label bei PCOS, aber weit verbreitet) verbessert die Insulinsensitivität direkt; häufige Nebenwirkung: Magen-Darm-Beschwerden – einschleichend dosieren und mit dem Essen einnehmen. Die kombinierte hormonale Kontrazeption (Pille) regularisiert Zyklen und reduziert Androgen-Symptome – behandelt aber nicht die zugrunde liegende Insulinresistenz. Geeignet für Frauen ohne Kinderwunsch. Bei Kinderwunsch: Letrozol (Aromatasehemmer) ist heute die erste Wahl zur Ovulationsauslösung bei PCOS und ist Clomifen in Studien überlegen. Alternativ Clomifen. Bei Versagen: Gonadotropin-Injektionen oder IVF. Spironolacton (antiandrogen) hilft gegen Hirsutismus und hormonelle Akne. Die Therapie wird individuell nach Behandlungsziel (Symptomkontrolle, Zyklus, Kinderwunsch) geplant.",
         },
       ],
     },
@@ -2881,15 +2885,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum ist Schwangerschaft bei PCOS manchmal schwieriger?",
-          text: "PCOS verursacht anovulatorische Zyklen – die Eizellreifung wird durch Insulinresistenz und erhöhte Androgene gestört. Ohne Eisprung keine Befruchtung. Unregelmäßige oder ausbleibende Perioden machen das Timing des Eisprungs schwierig. Das bedeutet aber nicht Unfruchtbarkeit – viele PCOS-Patientinnen haben Zyklen mit sporadischem Eisprung.",
+          text: "PCOS verursacht anovulatorische Zyklen – Insulinresistenz und erhöhte Androgene stören die Eizellreifung, sodass Follikel wachsen aber nicht zur Ovulation reifen. Ohne Eisprung keine Befruchtung. Unregelmäßige oder ausbleibende Perioden machen das Timing des Eisprungs schwierig und die Empfängniswahrscheinlichkeit pro Zyklus geringer. Das bedeutet aber nicht Unfruchtbarkeit: Viele PCOS-Patientinnen haben Zyklen mit sporadischem Eisprung und werden ohne jede Behandlung schwanger – es dauert nur oft länger. PCOS ist zwar die häufigste Ursache ovulatorischer Unfruchtbarkeit (ca. 40 % aller Fälle), aber sie ist auch die am besten behandelbare. Mit der richtigen Therapie werden die meisten PCOS-Patientinnen mit Kinderwunsch innerhalb von 12–18 Monaten schwanger.",
         },
         {
           heading: "Natürliche Maßnahmen zur Verbesserung der Fruchtbarkeit",
-          text: "Gewichtsreduktion von 5–10 % bei Übergewicht kann Zyklen regularisieren und spontanen Eisprung auslösen. Myo-Inositol (4 g täglich) verbessert nachweislich die Eizellqualität und Ovulationsrate. Mediterrane Ernährung und regelmäßiger Sport verbessern die Insulinsensitivität. Chronischen Stress reduzieren – Cortisol hemmt GnRH und damit die Ovulation.",
+          text: "Natürliche Maßnahmen können die Ovulationsrate deutlich verbessern. Gewichtsreduktion von 5–10 % bei Übergewicht regularisiert Zyklen und kann spontanen Eisprung auslösen – selbst kleine Gewichtsabnahmen haben messbare hormonelle Effekte (sinkende Androgene, bessere Insulinsensitivität). Myo-Inositol (4 g täglich) verbessert nachweislich die Eizellqualität und Ovulationsrate – in Studien ähnlich wirksam wie niedrig dosiertes Metformin, aber ohne Nebenwirkungen. Mediterrane Ernährung mit niedrigem glykämischen Index und regelmäßiger Sport (Ausdauer + Kraft) verbessern die Insulinsensitivität, die der Kerndefekt bei den meisten PCOS-Phänotypen ist. Chronischen Stress konsequent reduzieren: Cortisol hemmt GnRH (den Hypothalamuspuls für die Ovulation) direkt und kann ovulatorische Zyklen supprimieren. Schilddrüse prüfen: Hypothyreose verschlechtert PCOS-Verläufe – TSH auf unter 2,5 mIU/L optimieren.",
         },
         {
           heading: "Medizinische Ovulationsauslösung",
-          text: "Letrozol (Aromatasehemmer, off-label) ist derzeit die erste Wahl zur Ovulationsauslösung bei PCOS – es ist Clomifen in Studien überlegen. Clomifen (Clomifen-Citrat) ist eine ältere Option, immer noch weit verbreitet. Bei Versagen dieser Optionen: Gonadotropin-Injektionen oder IVF als letzte Eskalationsstufe. Mit diesen Behandlungen werden 70–80 % der PCOS-Patientinnen innerhalb von 6 Zyklen schwanger.",
+          text: "Wenn natürliche Maßnahmen nicht ausreichen, ist eine medikamentöse Ovulationsauslösung der nächste Schritt. Letrozol (Aromatasehemmer, eigentlich ein Brustkrebs-Medikament, off-label bei PCOS) ist heute die erste Wahl: Es ist Clomifen in mehreren randomisierten Studien überlegen – höhere Lebendgeburtenrate, weniger Mehrlingsschwangerschaften. Clomifen (Clomifen-Citrat) ist eine ältere, gut etablierte Option und immer noch weit verbreitet. Beide Medikamente fördern die Follikelreifung durch Stimulation der FSH-Produktion. Bei Versagen dieser oralen Optionen nach 3–6 Zyklen: Gonadotropin-Injektionen (FSH-Präparate) zur direkten Ovarienstimulation oder IVF als letzte Eskalationsstufe. Mit diesen Behandlungsoptionen werden 70–80 % der PCOS-Patientinnen innerhalb von 6 Behandlungszyklen schwanger. Metformin kann die Wirksamkeit von Clomifen und Letrozol verbessern, wenn eine ausgeprägte Insulinresistenz vorliegt.",
         },
       ],
     },
@@ -2917,15 +2921,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Was ist Inositol und wie wirkt es bei PCOS?",
-          text: "Inositol ist ein vitaminähnlicher Stoff, der als Second-Messenger für Insulinsignale wirkt. Bei PCOS besteht oft ein Defizit an Myo-Inositol in den Ovarien und eine gestörte Umwandlung von Myo-Inositol zu D-Chiro-Inositol. Diese Störung beeinträchtigt die Insulinsignalübertragung in den Eierstöcken und fördert Androgenproduktion. Inositol-Supplementierung korrigiert diesen Defekt direkt.",
+          text: "Inositol ist ein vitaminähnlicher Stoff (oft als Vitamin B8 bezeichnet), der als Second-Messenger im Insulinsignalweg wirkt. Im Körper existiert Inositol in zwei Hauptformen: Myo-Inositol (MI) und D-Chiro-Inositol (DCI), die beide für verschiedene Aspekte der Insulinsignalübertragung zuständig sind. Bei Frauen mit PCOS besteht ein charakteristischer Inositol-Defekt: In den Ovarien ist zu wenig Myo-Inositol verfügbar und gleichzeitig ist die enzymatische Umwandlung von MI zu DCI gestört. Diese Störung beeinträchtigt die Insulinsignalübertragung in den Eierstöcken und fördert direkt die Androgenproduktion. Inositol-Supplementierung korrigiert diesen Defekt direkt an der Ursache – das erklärt die breite Wirksamkeit auf Insulinsensitivität, Androgenspiegel, Zyklusregularität und Eizellqualität gleichzeitig.",
         },
         {
           heading: "Welche Dosierung ist sinnvoll?",
-          text: "Am besten belegt: Myo-Inositol 4 g täglich allein oder in Kombination mit D-Chiro-Inositol im 40:1-Verhältnis (entspricht der physiologischen Ratio im Körper). Einige Studien zeigen die Kombination als überlegen. Dosierung aufteilen auf 2 g morgens + 2 g abends, immer mit dem Essen. Wirkung tritt frühestens nach 3 Monaten ein – Geduld ist wichtig.",
+          text: "Die am besten untersuchte und empfohlene Dosis ist Myo-Inositol 4 g täglich – allein oder in Kombination mit D-Chiro-Inositol im 40:1-Verhältnis. Das 40:1-Verhältnis entspricht der physiologischen Ratio im Körper und wurde von der Internationalen Gesellschaft für Gynäkologische Endokrinologie (ISGE) als optimale PCOS-Dosierung empfohlen. Einige Studien zeigen die 40:1-Kombination gegenüber reinem Myo-Inositol als überlegen, insbesondere bei Frauen mit ausgeprägter Insulinresistenz. Praktische Einnahme: Dosis auf 2 g morgens und 2 g abends aufteilen, immer zu den Mahlzeiten (verbessert Verträglichkeit). Wirkung tritt frühestens nach 3 Monaten ein – Geduld ist wichtig. Wer nach 3 Monaten keine Verbesserung sieht, sollte die Kombination MI + DCI versuchen oder ärztliche Beratung für Metformin suchen.",
         },
         {
           heading: "Was zeigen die Studien?",
-          text: "Eine 2020 veröffentlichte Meta-Analyse (30 RCTs, 3000+ Patientinnen) zeigte: Inositol verbessert signifikant Menstruationsfrequenz, Testosteron, LH/FSH-Quotient und Nüchterninsulin bei PCOS. Die Europäische Gesellschaft für Humane Reproduktion (ESHRE) erwähnt Inositol in ihren PCOS-Leitlinien als Option. Keine schwerwiegenden Nebenwirkungen bekannt.",
+          text: "Die Evidenzlage für Inositol bei PCOS ist inzwischen stark. Eine 2020 veröffentlichte Meta-Analyse (30 randomisierte kontrollierte Studien, über 3.000 Patientinnen) zeigte: Inositol verbessert signifikant Menstruationsfrequenz und Zyklusregularität, senkt Testosteron und LH/FSH-Quotienten, verbessert Nüchterninsulin und Insulinresistenzmarker und erhöht die Ovulationsrate. Die Europäische Gesellschaft für Humane Reproduktion (ESHRE) und die Internationale Gesellschaft für Gynäkologische Endokrinologie (ISGE) nennen Inositol in ihren PCOS-Leitlinien als evidenzbasierte Option. Keine schwerwiegenden Nebenwirkungen bekannt; gelegentliche leichte Magen-Darm-Beschwerden zu Beginn, die sich nach wenigen Wochen normalisieren. Inositol ist in Apotheken und Drogeriemärkten verfügbar und kostet deutlich weniger als Metformin-Behandlung.",
         },
       ],
     },
@@ -2953,15 +2957,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Frühe Perimenopause vs. vorzeitige Menopause",
-          text: "Frühe Perimenopause (Beginn mit 40–44 Jahren) ist ein normaler biologischer Prozess – am frühen Ende der Normalverteilung. Vorzeitige Menopause (POI = Premature Ovarian Insufficiency, vor 40 Jahren) ist medizinisch anders zu bewerten und erfordert besondere Behandlung. Wechseljahre mit 40 sind also häufig normale frühe Perimenopause, keine Erkrankung.",
+          text: "Frühe Perimenopause mit 40–44 Jahren betrifft etwa 10–15 % aller Frauen und ist ein normaler biologischer Prozess am frühen Ende der Normalverteilung – keine Fehlfunktion. Sie ist klar abzugrenzen von der vorzeitigen Ovarialinsuffizienz (POI = Premature Ovarian Insufficiency), die vor dem 40. Lebensjahr auftritt und etwa 1 % der Frauen betrifft. POI erfordert medizinisch besondere Aufmerksamkeit: erhöhtes Osteoporoserisiko, Herz-Kreislauf-Risiko und in der Regel eine frühere Hormontherapie-Entscheidung. Frühe Perimenopause kann familiär gehäuft auftreten – wenn Mutter oder Schwester früh in die Wechseljahre kamen, ist das eigene Risiko erhöht. Rauchen, ein niedriger AMH-Wert und bestimmte Autoimmunerkrankungen sind weitere Risikofaktoren. Eine frühzeitige Diagnose ist wichtig, um Knochen- und Herzschutz rechtzeitig einzuleiten.",
         },
         {
           heading: "Erste Symptome der Perimenopause mit 40",
-          text: "Erste Anzeichen sind oft: kürzere Zyklen (unter 25 Tage), veränderte Periodenblutungen, verstärkte PMS-Symptome, Schlafstörungen (besonders Einschlafprobleme), Stimmungsschwankungen und Angst, erste Hitzewallungen (seltener mit 40 als mit 50) und reduzierte Belastbarkeit. Viele Frauen wissen nicht, dass das Wechseljahressymptome sein können.",
+          text: "Die ersten Symptome einer Perimenopause mit 40 sind oft subtil und werden häufig falsch interpretiert. Der Zyklus wird kürzer (unter 25–26 Tage) oder variiert stärker als früher. PMS-Symptome nehmen in der zweiten Zyklushälfte zu – oft deutlich stärker als in den Zwanzigern: Blähungen, Brustspannen, Reizbarkeit. Schlafstörungen entstehen: besonders Einschlafprobleme nach Mitternacht oder frühes Aufwachen zwischen 3 und 5 Uhr – bedingt durch sinkende Progesteronwerte. Stimmungsschwankungen und Angst ohne klaren Auslöser werden oft als Depression fehlgedeutet. Erste Hitzewallungen sind mit 40 seltener als mit 50, aber möglich. Gedächtnisprobleme und Brain Fog betreffen viele Frauen in der frühen Perimenopause. Viele Frauen mit 40 führen diese Symptome auf Stress oder Burnout zurück – ohne zu wissen, dass sie die ersten Anzeichen der Perimenopause sind.",
         },
         {
           heading: "Was sollte ich mit 40 tun?",
-          text: "Gynäkologin aufsuchen, FSH und Östradiol messen lassen (am Tag 3–5 des Zyklus), Schilddrüse checken (TSH), Vitamin D bestimmen. Wenn Perimenopause bestätigt: frühzeitig über Hormonstrategie nachdenken – frühe HRT-Einleitung schützt Knochen, Herz und Gehirn langfristig am besten. Lebensstil: Krafttraining, ausreichend Protein, Alkohol reduzieren.",
+          text: "Mit 40 lohnt sich eine proaktive gynäkologische Abklärung, auch wenn Beschwerden noch mild sind. Sinnvolle Diagnostik: FSH und Östradiol am Zyklustag 3–5; AMH (Anti-Müller-Hormon) – stabilster Marker der Eierstockreserve, unabhängig vom Zyklustag; TSH messen (Hashimoto tritt bei Frauen in der Perimenopause besonders häufig auf); Vitamin D (Zielwert über 40 ng/ml) und Ferritin (Zielwert über 70 µg/l). Wenn Perimenopause bestätigt: Frühzeitig über eine Hormonstrategie nachdenken. Aktuelle Daten zeigen: HRT, die vor dem 60. Lebensjahr begonnen wird, hat ein günstiges Nutzen-Risiko-Verhältnis und schützt Knochen, Herz und Gehirn langfristig. Lebensstil ist fundamental: Krafttraining (2–3× wöchentlich) schützt Muskelmasse und Knochen; ausreichend Protein (1,6–2,0 g pro kg Körpergewicht); Alkohol reduzieren – er beschleunigt Knochenverlust und verschlechtert Hitzewallungen.",
         },
       ],
     },
@@ -2989,15 +2993,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Was verändert sich bei den Blutungen in der Perimenopause?",
-          text: "In der frühen Perimenopause werden Zyklen kürzer (24–26 Tage), Blutungen können stärker werden. Später werden Zyklen länger und unregelmäßiger – Abstände von 35, 60, 90+ Tagen. Blutungen können schwächer oder sehr stark werden. Gelegentliches Auslassen einer Periode ist normal. Diese Veränderungen sind durch anovulatorische Zyklen bedingt: ohne Eisprung kein Progesteron, ohne Progesteron kommt es zu übermäßigem Gebärmutterschleimhautaufbau.",
+          text: "Die Perimenopause verändert das Blutungsmuster auf vorhersehbare Weise, auch wenn jede Frau es individuell erlebt. In der frühen Perimenopause werden Zyklen zunächst kürzer (24–26 Tage statt 28), Blutungen können stärker und schmerzhafter werden – weil anovulatorische Zyklen (ohne Eisprung) kein Progesteron produzieren, was zu einem übermäßigen Aufbau der Gebärmutterschleimhaut führt, die dann stark abgestoßen wird. Später, in der mittleren und späten Perimenopause, werden Abstände länger: 35, 50, 60, 90+ Tage zwischen Blutungen sind typisch. Blutungen können nun schwächer oder weiterhin stark sein. Gelegentliches Auslassen einer oder mehrerer Perioden ist perimenopausenormal. Die Hauptursache dieser Veränderungen: anovulatorische Zyklen – Follikel wachsen, reifen aber nicht vollständig. Ohne Eisprung kein Gelbkörper, ohne Gelbkörper kein Progesteron, ohne Progesteron keine kontrollierte Schleimhaut-Regulierung.",
         },
         {
           heading: "Wann muss abgeklärt werden?",
-          text: "Immer abklären: Blutungen nach bestätigter Menopause (12 Monate ohne Periode), Zwischenblutungen (Blutungen zwischen den Perioden), Blutungen nach dem Sex, sehr starke Blutungen (Pad/Tampon stündlich wechseln). Diese Symptome können auf Polypen, Myome, Endometriose oder seltener Gebärmutterschleimhautveränderungen hinweisen – eine gynäkologische Abklärung ist dann dringend nötig.",
+          text: "Nicht alle Blutungsveränderungen in der Perimenopause sind normal. Sofortige ärztliche Abklärung ist nötig bei: Blutungen nach bestätigter Menopause (12 Monate ohne Periode) – ein Alarmzeichen, das immer ausgeschlossen werden muss; Zwischenblutungen (Schmierblutungen oder Blutungen zwischen den regulären Perioden); Blutungen nach dem Geschlechtsverkehr (Kontaktblutung); sehr starke Blutungen, die einen vollständig durchnässten Pad oder Tampon in einer Stunde oder weniger erfordern; Blutungen länger als 10 Tage pro Zyklus. Diese Symptome können auf gutartige Ursachen (Polypen, Myome, Endometriose, Endometriumhyperplasie) hinweisen, aber auch auf ein Endometriumkarzinom – was bei postmenopausalen Blutungen ausgeschlossen werden muss. Diagnose: Transvaginaler Ultraschall und ggf. Endometrium-Biopsie (Kürettage) klären ab.",
         },
         {
           heading: "Was hilft bei starken perimenopausalen Blutungen?",
-          text: "Progesterontherapie (Gestagen, Mirena IUD oder mikronisiertes Progesteron) ist oft die wirksamste Therapie – sie reguliert den Gebärmutterschleimhaut-Aufbau. Hormontherapie (HRT) mit Östrogen und Progesteron regularisiert Blutungen in vielen Fällen. Nicht-hormonell: Tranexamsäure bei akut starken Blutungen, NSAIDs (Ibuprofen) reduzieren Blutungsstärke.",
+          text: "Progesterontherapie (Gestagen, Mirena IUD oder mikronisiertes Progesteron) ist oft die wirksamste Therapie – sie reguliert den Gebärmutterschleimhaut-Aufbau. Hormontherapie (HRT) mit Östrogen und Progesteron regularisiert Blutungen in vielen Fällen. Nicht-hormonell: Tranexamsäure bei akut starken Blutungen, NSAIDs (Ibuprofen) reduzieren Blutungsstärke um bis zu 35 %. Operative Optionen bei anhaltend starken Blutungen: Endometriumablation oder, selten, Hysterektomie – nach eingehender gynäkologischer Beratung und Ausschluss maligner Ursachen.",
         },
       ],
     },
@@ -3025,15 +3029,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum verursachen Wechseljahre Herzrasen?",
-          text: "Östrogen wirkt regulierend auf das autonome Nervensystem, das Herzrate und Blutdruck kontrolliert. Wenn der Östrogenspiegel fällt oder stark schwankt, verliert das autonome Nervensystem diese Regulierung teilweise. Das Ergebnis: plötzliche Herzrasen-Episoden (Palpitationen), oft in Zusammenhang mit Hitzewallungen. Der Mechanismus ähnelt einer kurzen Aktivierung des sympathischen Nervensystems.",
+          text: "Östrogen wirkt direkt regulierend auf das autonome Nervensystem, das Herzrate und Blutdruck kontrolliert. Östrogenrezeptoren befinden sich im Hypothalamus und im kardialen Gewebe selbst – das erklärt, warum Herzrasen so eng mit dem Hormonstatus verknüpft ist. Wenn der Östrogenspiegel in der Perimenopause schwankt oder fällt, verliert das autonome Nervensystem diese Stabilisierung teilweise. Das Ergebnis: plötzliche Herzrasen-Episoden (Palpitationen), oft unmittelbar begleitend zu Hitzewallungen oder kurz danach. Das Herzrasen entsteht durch eine kurzfristige Aktivierung des sympathischen Nervensystems – ähnlich der Stressreaktion, aber ohne äußeren Auslöser. Typisch sind kurze Episoden von wenigen Sekunden bis Minuten. In der Perimenopause berichten bis zu 25 % der Frauen über Herzrasen-Episoden – ein häufig unterschätztes perimenopausales Symptom.",
         },
         {
           heading: "Schilddrüse immer ausschließen",
-          text: "Herzrasen ist auch ein klassisches Symptom der Schilddrüsenüberfunktion (Hyperthyreose). Bevor perimenopausales Herzrasen angenommen wird, sollte TSH, fT3 und fT4 gemessen werden. Eine Hyperthyreose ist häufig und gut behandelbar. Auch Schilddrüsenknoten mit autonomer Funktion (heiße Knoten) können Herzrasen verursachen.",
+          text: "Herzrasen ist auch ein Leitsymptom der Schilddrüsenüberfunktion (Hyperthyreose) – und damit ein Symptom, das differenzialdiagnostisch zwingend abgeklärt werden muss. Bevor perimenopausales Herzrasen angenommen wird, sollten TSH, fT3 und fT4 gemessen werden. Eine Hyperthyreose kann sich langsam entwickeln und zunächst nur durch Herzrasen, Wärmeintoleranz und Gewichtsverlust auffallen. Bei Hashimoto-Thyreoiditis kann es zu vorübergehenden hyperthyreoten Phasen kommen – durch Freisetzung gespeicherter Schilddrüsenhormone aus entzündetem Gewebe. Schilddrüsenknoten mit autonomer Funktion produzieren unabhängig von TSH Schilddrüsenhormone und können so Herzrasen auslösen. Eine Schilddrüsensonografie ergänzt die Blutdiagnostik.",
         },
         {
           heading: "Wann ist Herzrasen gefährlich?",
-          text: "Gelegentliches Herzrasen bei Hitzewallungen ist meist harmlos. Abklärung nötig bei: Herzrasen über 30 Minuten, Herzrasen mit Schwindel oder Ohnmacht, unregelmäßigem Herzschlag (Vorhofflimmern), Brustschmerzen, Atemnot oder bekannter Herzerkrankung. EKG und Langzeit-EKG können harmlose Palpitationen von behandlungsbedürftigen Rhythmusstörungen unterscheiden.",
+          text: "Gelegentliches, kurzes Herzrasen bei Hitzewallungen oder in Ruhephasen ist bei Perimenopause-Frauen meist harmlos – unangenehm, aber medizinisch nicht gefährlich. Klare Zeichen, dass eine kardiologische Abklärung nötig ist: Herzrasen-Episoden über 30 Minuten Dauer; Herzrasen begleitet von Schwindel, Bewusstseinsverlust oder Ohnmacht; spürbar unregelmäßiger Herzschlag (mögliches Vorhofflimmern – ein nach der Menopause häufigeres Problem); Brustschmerzen oder Druck in der Brust gleichzeitig mit Herzrasen; Atemnot; Herzrasen in Ruhe ohne erkennbaren Auslöser; bekannte Herzerkrankung in der Vorgeschichte. EKG und Langzeit-EKG (24-Stunden-Holter oder Event-Recorder) unterscheiden harmlose Palpitationen zuverlässig von behandlungsbedürftigen Rhythmusstörungen wie Vorhofflimmern oder supraventrikulärer Tachykardie.",
         },
       ],
     },
@@ -3061,11 +3065,11 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum ist Magnesium in den Wechseljahren wichtig?",
-          text: "Östrogen fördert die Magnesiumaufnahme in die Zellen. Wenn Östrogen fällt, verändert sich der Magnesiumstoffwechsel: Magnesium verschiebt sich aus dem intrazellulären in den extrazellulären Raum und wird stärker ausgeschieden. Gleichzeitig ist Magnesium an über 300 Enzymreaktionen beteiligt – darunter Stresshormon-Regulierung, Schlaf-Neurotransmitter (GABA) und Knochen-Mineralisierung. In der Menopause steigt der Bedarf, während die Versorgung oft schlechter wird.",
+          text: "Östrogen fördert aktiv die Magnesiumaufnahme in die Körperzellen – wenn Östrogen in der Perimenopause fällt, verändert sich der Magnesiumstoffwechsel grundlegend. Magnesium verschiebt sich aus dem intrazellulären (wo es wirkt) in den extrazellulären Raum und wird vermehrt über die Nieren ausgeschieden. Gleichzeitig steigt der Bedarf: Magnesium ist Cofaktor für über 300 Enzymreaktionen – darunter die Regulierung von Cortisol und Adrenalin (Stresshormone), die Aktivierung von GABA-Rezeptoren (der wichtigste beruhigende Neurotransmitter, essenziell für Schlaf) und die Melatonin-Synthese (Schlafhormon). Cortisol, das in der Perimenopause häufiger erhöht ist, fördert die Magnesium-Ausscheidung über die Nieren – ein sich selbst verstärkender Zyklus. In der Menopause sind bis zu 60 % der Frauen suboptimal mit Magnesium versorgt – ein Mangel, der viele perimenopausale Symptome verschlimmert oder überhaupt erst verursacht.",
         },
         {
           heading: "Für welche Wechseljahres-Symptome hilft Magnesium?",
-          text: "Schlaf: Magnesium aktiviert GABA-Rezeptoren und unterstützt Melatonin-Synthese – bei Einschlafproblemen gut belegt. Herzrasen: Magnesium stabilisiert die elektrische Herzaktivität. Stimmung/Angst: Magnesium wirkt anxiolytisch über GABA und NMDA-Glutamat. Knochen: Magnesium ist essenziell für Kalzium-Einbau in Knochen. Hitzewallungen: eine kleine Studie zeigte Reduktion der Hitzewallung-Frequenz mit Magnesiumoxid.",
+          text: "Magnesium adressiert mehrere typische Wechseljahresbeschwerden gleichzeitig. Schlaf: Magnesium aktiviert GABA-Rezeptoren und unterstützt die Melatonin-Synthese – bei Einschlafproblemen und nächtlichem Aufwachen das am besten belegte nicht-pharmakologische Supplement; randomisierte Studien zeigen signifikante Verbesserung der Schlafqualität. Herzrasen und Palpitationen: Magnesium stabilisiert die elektrische Herzaktivität als natürlicher Kalzium-Antagonist der Herzmuskelzellen – besonders bei nächtlichen Herzrasen-Episoden. Stimmung und Angst: Magnesium wirkt anxiolytisch über GABA-Aktivierung und NMDA-Glutamat-Hemmung – ähnliche Mechanismen wie manche Angstmittel, aber ohne Abhängigkeitspotenzial. Knochen: Magnesium ist neben Kalzium und Vitamin D der drittwichtigste Mineralstoff für den Knochenaufbau; es fördert die Kalzium-Einlagerung in die Knochenmatrix und aktiviert Vitamin D. Hitzewallungen: Kleinere Studien zeigen eine moderate Reduktion der Hitzewallung-Frequenz um 20–30 % – als Ergänzung zu anderen Maßnahmen sinnvoll.",
         },
         {
           heading: "Welche Form und Dosierung?",
@@ -3097,15 +3101,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Levothyroxin: Die Standardbehandlung",
-          text: "Levothyroxin (T4, z.B. Euthyrox, L-Thyroxin) ist das am häufigsten verschriebene Medikament in Deutschland. Es wird täglich morgens auf nüchternen Magen eingenommen – 30–60 Minuten vor dem Frühstück, da Nahrung die Aufnahme stark reduziert. Auch Kalzium, Eisen und Kaffee blockieren die Aufnahme. Die Anfangsdosis ist niedrig (25–50 µg) und wird alle 6–8 Wochen angepasst, bis TSH im Zielbereich liegt.",
+          text: "Levothyroxin (T4, z.B. Euthyrox, L-Thyroxin Henning, Thyronajod) ist das am häufigsten verschriebene Medikament in Deutschland und die Standardtherapie der Schilddrüsenunterfunktion. Es ist synthetisches T4, das im Körper durch Deiodinase-Enzyme zu aktivem T3 umgewandelt wird. Einnahme: täglich morgens auf nüchternem Magen, 30–60 Minuten vor dem Frühstück – Nahrung, besonders Ballaststoffe und Kalzium, reduziert die Aufnahme erheblich. Kaffee (auch entkoffeinierter) blockiert die Aufnahme; mindestens 60 Minuten Abstand. Auch Eisen, Kalzium, Magnesium, Antazida und Sojaprodukte hemmen die Absorption – immer 4 Stunden Abstand. Die Anfangsdosis ist niedrig (25–50 µg) und wird alle 6–8 Wochen angepasst, bis TSH im Zielbereich liegt. Markenwechsel vermeiden: Verschiedene Levothyroxin-Präparate können unterschiedliche Bioverfügbarkeit haben – bei Wechsel TSH neu kontrollieren.",
         },
         {
           heading: "Was ist der optimale TSH-Zielwert?",
-          text: "Der Laborreferenzbereich für TSH liegt bei 0,4–4,0 mIU/l. Für symptomatische Patientinnen ist das oft zu breit: Viele fühlen sich erst bei TSH 0,5–2,0 wirklich gut. Bei Hashimoto-Patientinnen empfehlen manche Endokrinologen einen TSH-Zielwert von 0,5–1,5. Auch fT3 sollte geprüft werden – manche Frauen konvertieren T4 schlecht zu T3 und benötigen eine Kombinationstherapie.",
+          text: "Der Laborreferenzbereich für TSH (0,4–4,0 mIU/l) umfasst alle gesunden Menschen – er ist bewusst weit gesetzt. Für symptomatische Patientinnen ist dieser Bereich oft zu breit: Viele fühlen sich bei TSH unter 2 mIU/l deutlich besser als bei TSH 3–4 mIU/l, auch wenn beide Werte offiziell im Normbereich liegen. Der funktionelle Optimum-Bereich liegt erfahrungsgemäß bei 0,5–2,0 mIU/l. Bei Hashimoto-Patientinnen empfehlen viele Endokrinologen einen engeren Zielwert von 0,5–1,5 mIU/l, um die Autoimmunreaktion weniger anzutreiben. Außerdem sollte fT3 geprüft werden: Etwa 10–15 % der Hypothyreose-Patientinnen konvertieren T4 unzureichend zu T3 – durch genetische Varianten der Deiodinase oder Selenmangel. Bei diesen Frauen ist TSH gut eingestellt, aber fT3 zu niedrig – sie profitieren von einer T4+T3-Kombinationstherapie.",
         },
         {
           heading: "T4+T3-Kombinationstherapie",
-          text: "Etwa 10–15 % der Hypothyreose-Patientinnen fühlen sich trotz gut eingestelltem TSH nicht gut – Fatigue, Brain Fog, Depression bleiben. Bei diesen Frauen kann eine Kombination aus T4 (Levothyroxin) und T3 (Liothyronin) oder die Verwendung von natürlichem Schilddrüsenextrakt (NDT, z.B. Armour Thyroid) hilfreich sein. In Deutschland ist T3 verschreibungspflichtig; Gespräch mit Endokrinologin sinnvoll.",
+          text: "Etwa 10–15 % der Hypothyreose-Patientinnen fühlen sich trotz normal eingestelltem TSH nicht gut – anhaltende Fatigue, Brain Fog, Depression und Gewichtsprobleme bleiben bestehen. Diese Patientinnen sind schlechte T4-zu-T3-Konvertierer: Ihr fT3 ist niedrig-normal, auch wenn TSH perfekt ist. Bei diesen Frauen kann eine T4+T3-Kombinationstherapie helfen: Levothyroxin in reduzierter Dosis plus Liothyronin (synthetisches T3), typischerweise 5–20 µg T3 täglich. T3 wirkt schneller und kürzer als T4; Dosierung ist komplexer – mit Endokrinologin abstimmen. Alternativ: Natürliches Schilddrüsenextrakt (NDT = Natural Desiccated Thyroid, z.B. Armour Thyroid, Erfa Thyroid) enthält T4 und T3 im Verhältnis wie in der menschlichen Schilddrüse (ca. 4:1). In Deutschland ist NDT nicht zugelassen, kann aber als Importpräparat verschrieben werden. In Deutschland ist T3 verschreibungspflichtig – ärztliche Begleitung ist erforderlich.",
         },
       ],
     },
@@ -3133,15 +3137,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Progesteron: Das erste Hormon, das fällt",
-          text: "Progesteron ist oft das erste Hormon, das ab 40 merklich sinkt. Es fällt, weil anovulatorische Zyklen (Zyklen ohne Eisprung) häufiger werden – und ohne Eisprung kein Progesteron. Die Konsequenz: Schlafstörungen (Progesteron wirkt sedierend), Stimmungsschwankungen, Angst, PMS wird schlimmer, Zyklen werden kürzer oder unregelmäßig. All das kann auftreten, bevor auch nur ein Östrogenwert abweicht.",
+          text: "Progesteron ist oft das erste Hormon, das ab 40 merklich sinkt – und das ist vielen Frauen und sogar vielen Ärzten nicht bekannt. Es fällt, weil anovulatorische Zyklen (Zyklen ohne Eisprung) häufiger werden: Mit 40–45 Jahren ist jeder vierte bis fünfte Zyklus bereits anovulatorisch. Ohne Eisprung kein Gelbkörper (Corpus luteum), ohne Gelbkörper kein Progesteron. Die Konsequenzen sind weitreichend: Schlafstörungen (Progesteron aktiviert GABA-Rezeptoren und fördert Tiefschlaf), Stimmungsschwankungen und Angst (Progesteron hat anxiolytische Wirkung), PMS-Verschlimmerung, kürzere Zyklen (unter 25 Tage) und Veränderungen der Blutungsstärke. All das kann auftreten, bevor auch nur ein Östrogenwert vom Normbereich abweicht – weshalb viele Frauen mit perimenopausalen Symptomen zu Hause oder beim Arzt als normal abgetan werden.",
         },
         {
           heading: "Östrogen: Schwankungen vor dem Abfall",
-          text: "Östrogen sinkt in der Perimenopause nicht linear – es schwankt zunächst stark, mit Phasen sehr hoher und sehr niedriger Werte. Das erklärt viele perimenopausale Symptome: Starke Blutungen (hohes Östrogen), Hitzewallungen (plötzlicher Abfall), PMS-Verschlimmerung und Brustzartheit. Erst in der späten Perimenopause und nach der Menopause fällt Östrogen dauerhaft ab.",
+          text: "Östrogen sinkt in der Perimenopause nicht linear und vorhersehbar, sondern schwankt zunächst stark und unregelmäßig – mit Phasen sehr hoher und sehr niedriger Werte, manchmal innerhalb desselben Zyklus. Östradiol-Werte können in der frühen Perimenopause höher sein als in den Dreißigern, bevor sie langfristig fallen. Diese Schwankungen erklären viele perimenopausale Beschwerden: Phasen sehr hoher Östrogenspiegel verursachen starke Blutungen, Brustspannen und Wassereinlagerungen; plötzliche Östrogen-Abstürze verursachen Hitzewallungen und Nachtschweiß; das unberechenbare Auf und Ab verursacht Stimmungsschwankungen und PMS-Verschlimmerung. Erst in der späten Perimenopause (letzten 1–2 Jahre vor der Menopause) beginnt Östrogen dauerhaft zu sinken. Nach der Menopause liegt Östradiol dann dauerhaft unter 20–30 pg/ml.",
         },
         {
           heading: "Cortisol, Testosteron und Schilddrüse ab 40",
-          text: "Cortisol wird ab 40 schlechter reguliert: Die Fähigkeit, nach Stresssituationen schnell herunterzuregulieren, nimmt ab. Testosteron sinkt langsam (von Peak mit ca. 25 Jahren) und beeinflusst Libido, Energie und Muskelkraft. Die Schilddrüse bleibt meist stabil – aber da Hashimoto-Erstdiagnosen häufig in der Perimenopause fallen (und umgekehrt), lohnt sich TSH-Kontrolle. AMH (Anti-Müller-Hormon) fällt stetig und ist ein stabiler Marker der Eierstockreserve.",
+          text: "Cortisol: Die Stressachse (HPA-Achse) wird ab 40 weniger effizient reguliert. Die Fähigkeit, nach akuten Stresssituationen schnell herunterzuregulieren, nimmt ab – chronisch erhöhte Cortisol-Werte werden häufiger. Cortisol hemmt die Progesteronproduktion direkt (Pregnenolon-Steal) und begünstigt so die perimenopausale Progesteron-Dominanz-Verschiebung. Testosteron sinkt bei Frauen langsam, aber stetig ab dem Peak mit ca. 25 Jahren. Ab 40 ist der Testosteronspiegel oft halb so hoch wie mit 25. Das beeinflusst Libido, Energie, Antrieb und Muskelkraft deutlich. Schilddrüse: Die Schilddrüsenfunktion selbst bleibt meist stabil – aber Hashimoto wird bei Frauen zwischen 40 und 55 am häufigsten erstdiagnostiziert. Da Hashimoto und Perimenopause ähnliche Symptome verursachen, ist eine TSH-Kontrolle ab 40 dringend empfehlenswert. AMH (Anti-Müller-Hormon) fällt stetig und ist ein stabiler Marker der Eierstockreserve und des Perimenopause-Stadiums.",
         },
       ],
     },
@@ -3169,15 +3173,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Die wichtigsten Östrogen-Laborwerte",
-          text: "Östradiol (E2): das wichtigste Östrogen im reproduktiven Alter. Werte stark zyklus- und phasenabhängig: Follikelphase (Tag 3–5): 20–150 pg/ml, Ovulation: 150–750 pg/ml, Postmenopause: unter 20 pg/ml. FSH (follikelstimulierend): steigt an, wenn Eierstöcke weniger Östrogen produzieren. FSH über 25 IU/L am Tag 3–5 kann Perimenopause anzeigen – aber schwankt stark. AMH (Anti-Müller-Hormon): stabiler Marker der Eierstockreserve, unabhängig vom Zyklustag messbar.",
+          text: "Östradiol (E2) ist das wichtigste Östrogen im reproduktiven Alter und der direkte Marker für die Östrogenversorgung. Die Werte sind stark zyklus- und phasenabhängig: In der frühen Follikelphase (Tag 3–5) liegen Normalwerte bei 20–150 pg/ml; um den Eisprung (Zyklusmitte) steigen sie auf 150–750 pg/ml; in der Lutealphase fallen sie auf 30–300 pg/ml; in der Postmenopause liegen sie dauerhaft unter 20 pg/ml. In der Perimenopause schwanken die Werte von Zyklus zu Zyklus extrem – ein einzelner Wert kann irreführend sein. FSH (follikelstimulierendes Hormon): steigt an, wenn die Eierstöcke nachlassen und mehr Stimulation benötigen. FSH über 25 IU/L am Tag 3–5 deutet auf Perimenopause hin – aber FSH schwankt in der Perimenopause stark, sodass ein einzelner Normalwert die Perimenopause nicht ausschließt. AMH (Anti-Müller-Hormon): der stabilste Marker der Eierstockreserve, fast unabhängig vom Zyklustag und kaum schwankend – ideal für Perimenopause-Screening.",
         },
         {
           heading: "Wann und wie messen lassen?",
-          text: "Für Basis-Screening: FSH + Östradiol am Tag 3–5 des Zyklus (Follikelphase). AMH kann zu jedem Zeitpunkt gemessen werden – wichtig für Perimenopause-Abklärung. In der Perimenopause: Werte variieren stark von Zyklus zu Zyklus – ein einzelner Wert sagt wenig. Mehrere Messungen im Abstand von Wochen geben ein besseres Bild. Bei ausbleibender Periode: Messung zu beliebiger Zeit.",
+          text: "Das Timing der Blutabnahme ist für Sexualhormone entscheidend. Für Basis-Screening: FSH und Östradiol am Zyklustag 3–5 (frühe Follikelphase, 2–5 Tage nach Blutungsbeginn) – in dieser Phase sind die Referenzwerte am validesten. AMH kann zu jedem Zeitpunkt gemessen werden – das ist sein großer Vorteil gegenüber FSH und Östradiol. In der Perimenopause schwanken FSH und Östradiol von Zyklus zu Zyklus extrem – ein einmaliger Normalwert schließt eine beginnende Perimenopause nicht aus. Mehrere Messungen im Abstand von 4–8 Wochen geben ein realistischeres Bild. Bei ausbleibender Periode: Messung zu beliebiger Zeit möglich; immer hCG zum Schwangerschaftsausschluss messen. Für eine vollständige Abklärung: FSH + Östradiol + AMH + TSH + Prolaktin (erhöhtes Prolaktin kann Menstruationsstörungen verursachen).",
         },
         {
           heading: "Grenzen der Labordiagnostik",
-          text: "Normale Laborwerte schließen Östrogenmangel-Symptome nicht aus: In der Perimenopause können Östrogenwerte normal erscheinen, aber stark schwanken – das Symptommuster ist oft aussagekräftiger als ein einzelner Wert. Speichelhormon- oder Heimbluttests (Cerascreen, imaware) sind weniger standardisiert als Labortests und sollten ärztlich ausgewertet werden.",
+          text: "Ein normaler einzelner Östradiol-Laborbefund schließt Östrogenmangel-Symptome nicht aus – das ist eine wichtige Botschaft für Frauen in der Perimenopause. In der Perimenopause kann Östradiol an einem Tag bei 100 pg/ml (normal) und drei Tage später bei 20 pg/ml liegen – das Symptommuster über Wochen ist aussagekräftiger als ein Einzelmesswert. Wenn alle Laborwerte normal sind, aber Symptome bestehen: Symptomtagebuch über 2–3 Monate führen, ob Beschwerden zyklisch auftreten. Speichelhormon- und Heimbluttests (z.B. Cerascreen Wechseljahre, imaware) messen Östradiol, Progesteron und FSH und geben erste Hinweise. Sie sind weniger standardisiert als venöse Bluttests und für diagnostische Entscheidungen allein nicht ausreichend – sollten immer ärztlich ausgewertet werden. Der Symptomkontext ist bei Perimenopause-Abklärung oft wichtiger als einzelne Laborwerte.",
         },
       ],
     },
@@ -3205,15 +3209,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Die wichtigsten Nährstoffe für die Schilddrüse",
-          text: "Jod: Grundbaustein der Schilddrüsenhormone T3 und T4. Quelle: Seefisch (2× wöchentlich), Meeresfrüchte, jodiertes Speisesalz. Tagesbedarf: 150–200 µg. Achtung bei Hashimoto: hohe Joddosen können den Autoimmunprozess verstärken – moderate Jodzufuhr aus natürlichen Quellen ist aber unbedenklich. Selen: essenziell für Schilddrüsenperoxidase und T4-zu-T3-Konversion. Tagesbedarf: 60–70 µg, therapeutisch bei Hashimoto: 100–200 µg täglich. 2 Paranüsse täglich liefern ca. 100 µg. Zink (Nüsse, Hülsenfrüchte, Fleisch): aktiviert Schilddrüsenhormone und unterstützt T3-Rezeptoren.",
+          text: "Jod: Grundbaustein der Schilddrüsenhormone T3 und T4 – ohne ausreichend Jod kann die Schilddrüse keine Hormone synthetisieren. Natürliche Quellen: Seefisch 2× wöchentlich (Kabeljau, Lachs, Hering), Meeresfrüchte und jodiertes Speisesalz. Tagesbedarf: 150–200 µg. Wichtig bei Hashimoto: Moderate Jodzufuhr aus natürlichen Quellen ist unbedenklich – hochdosierte Jodsupplemente (über 300–500 µg täglich) und Algenprodukte (Kelp, Spirulina) können den Autoimmunprozess verstärken. Selen: Das wichtigste Mineral für die Schilddrüsenfunktion – essenziell für die Schilddrüsenperoxidase (TPO) und die T4-zu-T3-Konversion durch Deiodinase. Tagesbedarf: 60–70 µg; therapeutisch bei Hashimoto: 100–200 µg täglich. 2 Paranüsse täglich liefern ca. 100–150 µg. Zink: aktiviert Schilddrüsenhormone und unterstützt T3-Rezeptoren in den Körperzellen. Quellen: Fleisch, Nüsse, Hülsenfrüchte, Eier. Eisen: essenziell für die TPO-Funktion – Eisenmangel verlangsamt die Schilddrüsenhormonsynthese direkt.",
         },
         {
           heading: "Schilddrüsenbremser: Was reduzieren?",
-          text: "Goitrogene Lebensmittel (Brokkoli, Grünkohl, Rotkohl, Soja): in rohem Zustand hemmen sie die Jodaufnahme in die Schilddrüse. Durch Kochen wird der goitrogene Effekt deutlich reduziert. Bei normaler Schilddrüsenfunktion kein Problem. Bei Hypothyreose: große Mengen roher Kreuzblütler oder Soja morgens (zur gleichen Zeit wie Medikament) vermeiden. Soja: hemmt direkt die Levothyroxin-Absorption – mindestens 4 Stunden Abstand zum Schilddrüsenmedikament.",
+          text: "Goitrogene Substanzen hemmen die Jodaufnahme in die Schilddrüse oder stören die Hormonsynthese. Kreuzblütergemüse (Brokkoli, Grünkohl, Rotkohl, Rosenkohl, Blumenkohl, Rucola): enthalten Glucosinolate, die in rohem Zustand goitrogen wirken können. Durch Kochen oder Dämpfen wird der goitrogene Effekt um ca. 50–70 % reduziert. Bei normaler Schilddrüsenfunktion sind gekochte Kreuzblütler kein Problem. Bei Hypothyreose: sehr große Mengen roher Kreuzblütler täglich vermeiden; gelegentlich gegessen – kein Problem. Soja (Sojadrink, Tofu, Edamame): hemmt direkt die Levothyroxin-Absorption im Darm – daher mindestens 4 Stunden Abstand zwischen Schilddrüsenmedikament und Sojakonsum einhalten. Kaffee, Kalzium, Eisenpräparate und Antazida hemmen ebenfalls die Levothyroxin-Aufnahme. Hirse (Sorghum): enthält goitrogene Verbindungen – bei großen täglichen Mengen problematisch.",
         },
         {
           heading: "Ernährung bei Hashimoto",
-          text: "Glutenfreie Ernährung: kein Pflichtprogramm ohne Zöliakie-Diagnose, aber viele Hashimoto-Patientinnen berichten über deutliche Verbesserung bei glutenfreier Kost. Ein 3-monatiger Auslassversuch ist sinnvoll. Milchfreie Ernährung: ähnliche Datenlage – probieren, ob Symptome sich bessern. Entzündungshemmende Ernährung (Omega-3, Gemüse, Olivenöl, wenig verarbeitete Lebensmittel) unterstützt die Autoimmunregulierung allgemein.",
+          text: "Für Hashimoto-Patientinnen empfehlen sich spezifische Ernährungsanpassungen. Glutenfreie Ernährung: Zöliakie tritt bei Hashimoto 10-mal häufiger auf als in der Normalbevölkerung – ein Screening mit Anti-tTG-Antikörpern ist sinnvoll. Bei bestätigter Zöliakie ist konsequente Glutenfreiheit essenziell. Ohne Zöliakie-Diagnose: Die Evidenz ist begrenzt, aber ein 3-monatiger Auslassversuch kann aufklären, ob persönlich eine Glutensensitivität vorliegt. Milchfreie Ernährung: ähnliche Datenlage – einige Patientinnen profitieren (Kasein-Intoleranz kommt bei Hashimoto häufiger vor). Entzündungshemmende Ernährung als Grundprinzip: Omega-3-Fettsäuren (Seefisch, Leinsamen, Walnüsse) hemmen Entzündungswege; Gemüse, Olivenöl, Beeren und wenig verarbeitete Lebensmittel reduzieren systemische Entzündungsmarker. Diese Ernährungsweise unterstützt das Immungleichgewicht, das bei Hashimoto gestört ist.",
         },
       ],
     },
@@ -3241,15 +3245,15 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
       sections: [
         {
           heading: "Warum ist Eisen für Hormone so wichtig?",
-          text: "Eisen ist nicht nur für rote Blutkörperchen wichtig, sondern direkt an der Hormonproduktion beteiligt: Eisen ist Cofaktor der Schilddrüsenperoxidase (TPO) – dem Enzym, das T4 aus Jod und Tyrosin synthetisiert. Eisenmangel verlangsamt die Schilddrüsenhormonsynthese und kann eine Schilddrüsenunterfunktion verursachen oder verschlimmern – selbst wenn die Schilddrüse strukturell gesund ist.",
+          text: "Eisen ist weit mehr als der Baustein roter Blutkörperchen – es ist ein zentraler Cofaktor mehrerer hormonrelevanter Enzyme. Schilddrüse: Eisen ist essenziell für die Schilddrüsenperoxidase (TPO), das Enzym, das T4 und T3 aus Jod und Tyrosin synthetisiert. Eisenmangel verlangsamt die Schilddrüsenhormonsynthese messbar – unabhängig davon, ob Hashimoto vorliegt. Studien zeigen, dass Eisenmangel eine bestehende Hypothyreose verschlechtert und die Ansprechrate auf Levothyroxin reduziert. Neurotransmitter: Eisen ist Cofaktor für die Synthese von Dopamin und Serotonin – beide sind für Antrieb, Motivation und emotionale Stabilität unerlässlich. Ferritinmangel erklärt daher neben Müdigkeit auch Antriebslosigkeit und depressive Verstimmung. Energiestoffwechsel: Eisen ist Teil der mitochondrialen Atmungskette (Zytochrome) – bei Eisenmangel produzieren Zellen weniger ATP, was sich als Erschöpfung äußert, noch bevor das Hämoglobin absinkt.",
         },
         {
           heading: "Das Problem mit 'normalen' Ferritin-Werten",
-          text: "Die meisten Labore markieren Ferritin ab 12–15 µg/l als 'normal' – das entspricht dem Mindestlevel, um keine schwere Anämie zu haben. Für Schilddrüsenfunktion, Haarwachstum und Energiestoffwechsel sind jedoch Werte von 70–100 µg/l nötig. Frauen mit Ferritin 30–40 µg/l sind nach Laborsicht 'normal', haben aber faktisch einen funktionellen Eisenmangel mit realen Symptomen: Haarausfall, Müdigkeit, Konzentrationsprobleme.",
+          text: "Die meisten Labore markieren Ferritin ab 12–15 µg/l als normal – dieser Schwellenwert entspricht dem Mindestlevel, ab dem keine schwere Anämie mehr vorliegt. Für optimale physiologische Funktionen liegen die Bedarfswerte deutlich höher: Für gesundes Haarwachstum sollte Ferritin über 70 µg/l liegen – unter diesem Wert ist diffuser Haarausfall häufig. Für optimale Schilddrüsenfunktion und fT3-Produktion sind Werte über 80–100 µg/l nötig. Für volle kognitive Leistungsfähigkeit und Energiestoffwechsel: über 50–70 µg/l. Viele Frauen haben Ferritin zwischen 20 und 50 µg/l – nach Labornorm ausreichend, aber funktionell unzureichend. Dieser Zustand heißt latenter Eisenmangel oder Eisenmangel ohne Anämie und ist klinisch oft unerkannt, da Hämoglobin und Erythrozyten noch normal sind. Wichtig: Ferritin immer explizit im Labor anfordern – viele Routinelabors messen nur Serumeisen oder Blutbild, aber nicht den Eisenspeicher.",
         },
         {
           heading: "Hormoneller Kreislauf bei Eisenmangel",
-          text: "Östrogenüberschuss (Östrogendominanz) führt zu starken, langen Periodenblutungen → viel Blutverlust → Eisenmangel → verlangsamte Schilddrüsenhormonproduktion → verlangsamter Stoffwechsel, mehr Gewichtszunahme → mehr Östrogendominanz (Fettgewebe produziert Östrogen). Dieser Kreislauf erklärt, warum viele Frauen mit Östrogendominanz gleichzeitig Eisenmangel und Schilddrüsenprobleme haben.",
+          text: "Der Zusammenhang zwischen Eisen, Hormonen und Schilddrüse zeigt sich besonders deutlich in einem typischen Teufelskreis: Östrogendominanz führt zu starken, langen Menstruationsblutungen – und damit erheblichem Eisenverlust. Dieser Eisenmangel verlangsamt die Schilddrüsenhormonproduktion und die T4-zu-T3-Konversion. Weniger aktives T3 verlangsamt den Stoffwechsel: Die Frau nimmt leichter zu und hat mehr Körperfett. Fettgewebe produziert durch Aromatase-Aktivität selbst Östrogen – was die Östrogendominanz verstärkt und starke Blutungen weiter fördert. Dieser Kreislauf erklärt, warum Frauen mit Östrogendominanz gleichzeitig Eisenmangel und Schilddrüsenprobleme entwickeln. Behandlungsansatz: Alle drei Probleme gleichzeitig adressieren: Eisenauffüllung (Eisenbisglycnat 80–200 mg täglich, besser verträglich als Eisensulfat; Eiseninfusion bei starkem Mangel), Östrogendominanz behandeln (Progesteron, Gewichtsreduktion, Stressreduktion) und Schilddrüsenfunktion optimieren.",
         },
       ],
     },
