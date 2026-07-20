@@ -7,7 +7,7 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/themen/glp1-pcos-wechseljahre`;
 
 export const metadata: Metadata = {
-  title: "GLP-1 bei PCOS und Wechseljahren: Was die Forschung 2026 sagt",
+  title: { absolute: "GLP-1 bei PCOS und Wechseljahren: Was die Forschung 2026 sagt" },
   description:
     "Ozempic, Semaglutid & Co. bei PCOS und Wechseljahren: Wie GLP-1-Agonisten mit weiblichen Hormonen interagieren, was die Forschung zeigt – und wichtige Einschränkungen.",
   alternates: { canonical: "/themen/glp1-pcos-wechseljahre" },

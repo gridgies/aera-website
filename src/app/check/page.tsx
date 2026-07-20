@@ -1,7 +1,7 @@
 import { QuizContainer } from "@/components/quiz/QuizContainer";
 
 export const metadata = {
-  title: "Kostenloser Symptom-Check: Wechseljahre, Hashimoto oder Hormone?",
+  title: { absolute: "Kostenloser Symptom-Check: Wechseljahre, Hashimoto oder Hormone?" },
   description: "Beantworte 10 Fragen und erhalte eine erste Einschätzung: Wechseljahre, Hashimoto oder hormonelle Dysbalance?",
 };
 

@@ -7,7 +7,7 @@ import { ogUrl } from "@/lib/og";
 const BASE_URL = "https://www.aerahealth.de";
 
 export const metadata: Metadata = {
-  title: "Blog – Monatliche Einblicke in die Frauengesundheit",
+  title: { absolute: "Blog – Monatliche Einblicke in die Frauengesundheit" },
   description:
     "Aktuelle Forschung, Trends und Einordnungen zu Hormonen, Menopause, Femtech und hormoneller Gesundheit – jeden Monat von der Aera Health Redaktion.",
   alternates: { canonical: "/blog" },

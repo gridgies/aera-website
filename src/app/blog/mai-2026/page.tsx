@@ -8,7 +8,7 @@ const PAGE_URL = `${BASE_URL}/blog/mai-2026`;
 const DATE_PUBLISHED = "2026-05-05";
 
 export const metadata: Metadata = {
-  title: "Was sich gerade in der Frauengesundheit verändert – Mai 2026",
+  title: { absolute: "Was sich gerade in der Frauengesundheit verändert – Mai 2026" },
   description:
     "HRT-Revolution, Menstruationsgesundheits-Monat, Femtech-Boom und Menopause als Gehirnfrage: Der Aera Health Newsletter für Mai 2026.",
   alternates: { canonical: "/blog/mai-2026" },

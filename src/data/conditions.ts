@@ -18,7 +18,7 @@ export const CONDITIONS_DATA: Record<string, Condition> = {
     name: "Menopause",
     nameLong: "Menopause & Perimenopause",
     topicName: "Menopause",
-    metaTitle: "Wechseljahre Symptome: 34 Anzeichen erkennen & was wirklich hilft (2026)",
+    metaTitle: "Wechseljahre Symptome: 34 Anzeichen erkennen (2026)",
     ctaQuestion: "Leidest du unter Menopause-Symptomen?",
     aliases: ["Wechseljahre", "Klimakterium", "Perimenopause", "Postmenopause"],
     description:
@@ -63,7 +63,7 @@ export const CONDITIONS_DATA: Record<string, Condition> = {
     aliases: ["Hashimoto-Thyreoiditis", "Hashimoto's Thyreoiditis", "autoimmune Thyreoiditis"],
     description:
       "Hashimoto Thyreoiditis ist eine Autoimmunerkrankung, bei der das Immunsystem die Schilddrüse angreift, was zu einer chronischen Entzündung und häufig zu einer Schilddrüsenunterfunktion führt.",
-    metaTitle: "Hashimoto bei Frauen: Symptome, Diagnose & was wirklich hilft",
+    metaTitle: "Hashimoto bei Frauen: Symptome, Diagnose & Hilfe",
     metaDescription:
       "Hashimoto Thyreoiditis: Symptome erkennen, Diagnose verstehen, Behandlung und Ernährung. Umfassender Ratgeber für Frauen mit Hashimoto in Deutschland.",
     symptoms: [
@@ -97,8 +97,8 @@ export const CONDITIONS_DATA: Record<string, Condition> = {
     slug: "schilddruese",
     name: "Schilddrüse",
     nameLong: "Schilddrüsenerkrankungen",
-    topicName: "Schilddrüsenerkrankungen",
-    metaTitle: "Schilddrüse: Unterfunktion, Werte verstehen & Beschwerden behandeln",
+    topicName: "Schilddrüse",
+    metaTitle: "Schilddrüse: Unterfunktion, Werte & Beschwerden",
     ctaQuestion: "Hast du Beschwerden mit deiner Schilddrüse?",
     aliases: [
       "Schilddrüsenunterfunktion",
@@ -137,7 +137,7 @@ export const CONDITIONS_DATA: Record<string, Condition> = {
     name: "Hormone",
     nameLong: "Hormonelle Balance bei Frauen",
     topicName: "Hormonstörungen",
-    metaTitle: "Weibliche Hormone: Dysbalancen erkennen, testen & ins Gleichgewicht bringen",
+    metaTitle: "Weibliche Hormone: Dysbalancen erkennen & testen",
     ctaQuestion: "Leidest du unter hormonellen Beschwerden?",
     aliases: [
       "Hormonstörung",
@@ -181,7 +181,7 @@ export const CONDITIONS_DATA: Record<string, Condition> = {
     name: "PCOS",
     nameLong: "Polyzystisches Ovarialsyndrom (PCOS)",
     topicName: "PCOS",
-    metaTitle: "PCOS Symptome: Polyzystisches Ovarialsyndrom erkennen & behandeln (2026)",
+    metaTitle: "PCOS Symptome erkennen & behandeln (2026)",
     ctaQuestion: "Leidest du unter PCOS-Symptomen?",
     aliases: [
       "Polyzystisches Ovarialsyndrom",

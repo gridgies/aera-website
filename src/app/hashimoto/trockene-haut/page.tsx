@@ -7,22 +7,22 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/hashimoto/trockene-haut`;
 
 export const metadata: Metadata = {
-  title: "Trockene Haut bei Hashimoto: Ursachen & was wirklich hilft",
+  title: { absolute: "Trockene Ellenbogen & Haut (Hashimoto): Ursachen & Hilfe" },
   description:
-    "Trockene Haut durch Hashimoto: Warum die Schilddrüse Ellenbogen, Schienbeine & Fersen austrocknet – und welche Maßnahmen wirklich helfen.",
+    "Trockene, schuppige Ellenbogen durch Schilddrüsenunterfunktion oder Hashimoto: Warum T3-Mangel die Haut austrocknet und was bei rissigen Ellenbogen & Schienbein wirklich hilft.",
   alternates: { canonical: "/hashimoto/trockene-haut" },
   openGraph: {
-    title: "Trockene Haut bei Hashimoto: Ursachen & was hilft",
+    title: "Trockene Ellenbogen & Haut durch Schilddrüse (Hashimoto): Ursachen & Hilfe",
     description:
-      "Rissige Ellenbogen, schuppige Schienbeine und raue Fersen: So verursacht Hashimoto Hauttrockenheit – und das können Sie dagegen tun.",
+      "Trockene, schuppige Ellenbogen durch Schilddrüsenunterfunktion oder Hashimoto: Warum T3-Mangel die Haut austrocknet und was wirklich hilft.",
     url: PAGE_URL,
-    images: [{ url: ogUrl("Trockene Haut bei Hashimoto: Ursachen & was hilft", "Rissige Ellenbogen, schuppige Schienbeine: So verursacht Hashimoto Hauttrockenheit – und das können Sie dagegen tun."), width: 1200, height: 630 }],
+    images: [{ url: ogUrl("Trockene Ellenbogen & Haut durch Hashimoto", "Trockene Ellenbogen durch Schilddrüsenunterfunktion oder Hashimoto: Ursachen & was hilft."), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Trockene Haut bei Hashimoto: Ursachen & was hilft",
-    description: "Rissige Ellenbogen, schuppige Schienbeine und raue Fersen: So verursacht Hashimoto Hauttrockenheit – und das können Sie dagegen tun.",
-    images: [ogUrl("Trockene Haut bei Hashimoto: Ursachen & was hilft", "Rissige Ellenbogen, schuppige Schienbeine: So verursacht Hashimoto Hauttrockenheit – und das können Sie dagegen tun.")],
+    title: "Trockene Ellenbogen & Haut durch Schilddrüse (Hashimoto): Ursachen & Hilfe",
+    description: "Trockene, schuppige Ellenbogen durch Schilddrüsenunterfunktion oder Hashimoto: Warum T3-Mangel die Haut austrocknet und was wirklich hilft.",
+    images: [ogUrl("Trockene Ellenbogen & Haut durch Hashimoto", "Trockene Ellenbogen durch Schilddrüsenunterfunktion oder Hashimoto: Ursachen & was hilft.")],
   },
 };
 

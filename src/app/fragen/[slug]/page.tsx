@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ogImage = `/og?title=${encodeURIComponent(frage.question.slice(0, 70))}&subtitle=${encodeURIComponent(frage.metaDescription.slice(0, 120))}`;
 
   return {
-    title: frage.metaTitle,
+    title: { absolute: frage.metaTitle },
     description: frage.metaDescription,
     alternates: { canonical: `/fragen/${slug}` },
     openGraph: {

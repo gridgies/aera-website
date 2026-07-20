@@ -7,7 +7,7 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/hashimoto/ernaehrung`;
 
 export const metadata: Metadata = {
-  title: "Hashimoto Ernährung: Was essen, was meiden – evidenzbasiert",
+  title: { absolute: "Hashimoto Ernährung: Was essen, was meiden – evidenzbasiert" },
   description:
     "Hashimoto Ernährung: Welche Lebensmittel helfen, welche schaden. Gluten, Jod, Selen, Entzündungshemmer – was die Forschung wirklich sagt.",
   alternates: { canonical: "/hashimoto/ernaehrung" },

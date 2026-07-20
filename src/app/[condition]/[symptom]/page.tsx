@@ -14,6 +14,22 @@ interface Props {
   params: Promise<{ condition: string; symptom: string }>;
 }
 
+/** Keyword patterns used to pick the cause most relevant to the specific condition on this page,
+ *  so the "Auf einen Blick" summary isn't identical across every condition sharing a symptom. */
+const CONDITION_CAUSE_PATTERNS: Record<string, RegExp> = {
+  menopause: /perimenopause|menopause|wechseljahre|klimakterium|östrogenabfall|östrogen/i,
+  hashimoto: /hashimoto|schilddrüse|thyreoiditis|tpo-antikörper|hypothyreose/i,
+  schilddruese: /schilddrüse|hashimoto|thyreoiditis|tsh|hypothyreose/i,
+  hormone: /hormon|progesteron|testosteron|cortisol-dysregulation|hpa-achse/i,
+  pcos: /pcos|insulin|ovarialsyndrom|androgen/i,
+};
+
+function getConditionSpecificCause(symptom: { causes: string[] }, conditionSlug: string): string {
+  const pattern = CONDITION_CAUSE_PATTERNS[conditionSlug];
+  const match = pattern ? symptom.causes.find((c) => pattern.test(c)) : undefined;
+  return match ?? symptom.causes[0] ?? "Hormonelle Veränderungen spielen eine zentrale Rolle";
+}
+
 export async function generateStaticParams() {
   const paths: { condition: string; symptom: string }[] = [];
   for (const condition of Object.values(CONDITIONS_DATA)) {
@@ -38,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ogImage = `/og?title=${encodeURIComponent(`${symptom.name} bei ${condition.topicName}`)}&subtitle=${encodeURIComponent(symptom.metaDescription.slice(0, 120))}`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -65,6 +81,7 @@ export default async function ConditionSymptomPage({ params }: Props) {
 
   const pageUrl = `${BASE_URL}/${conditionSlug}/${symptomSlug}`;
   const today = new Date().toISOString().split("T")[0];
+  const conditionSpecificCause = getConditionSpecificCause(symptom, condition.slug);
 
   const breadcrumbs = [
     { name: "Startseite", url: BASE_URL },
@@ -140,7 +157,7 @@ export default async function ConditionSymptomPage({ params }: Props) {
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
-              Hormonelle Veränderungen spielen eine zentrale Rolle
+              {conditionSpecificCause}
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>

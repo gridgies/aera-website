@@ -10,7 +10,7 @@ import { ogUrl } from "@/lib/og";
 const BASE_URL = "https://www.aerahealth.de";
 
 export const metadata: Metadata = {
-  title: "Gesundheitsthemen – Menopause, Hashimoto & Hormone | Aera Health",
+  title: { absolute: "Gesundheitsthemen – Menopause, Hashimoto & Hormone | Aera Health" },
   description:
     "Alle Themen zu weiblicher Hormongesundheit: Menopause, Hashimoto, Schilddrüse und Hormone. Ratgeber, Symptome und Antworten auf häufige Fragen.",
   alternates: { canonical: "/themen" },

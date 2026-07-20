@@ -43,7 +43,7 @@ export const SYMPTOMS_DATA: Record<string, Symptom> = {
     description:
       "Hitzewallungen sind plötzliche Wärmegefühle, meist in Brust, Hals und Gesicht, die oft mit Schweißausbrüchen und Herzrasen verbunden sind.",
     metaDescription:
-      "Hitzewallungen: Ursachen, Dauer und was wirklich hilft. Alles über Hitzewallungen bei Wechseljahren und anderen hormonellen Ursachen.",
+      "Warum kommen Hitzewallungen, wie lange dauern sie und was hilft wirklich? Ursachen, Häufigkeit & bewährte Mittel – hormonell, medizinisch und natürlich erklärt.",
     causes: [
       "Östrogenabfall in den Wechseljahren destabilisiert den Thermoregulationsmechanismus im Hypothalamus",
       "Hormonschwankungen in der Perimenopause",
@@ -104,7 +104,7 @@ export const SYMPTOMS_DATA: Record<string, Symptom> = {
     description:
       "Schlafstörungen bei Frauen mit hormonellen Veränderungen äußern sich oft als Ein- oder Durchschlafprobleme, häufiges Aufwachen oder nicht erholsamer Schlaf.",
     metaDescription:
-      "Schlafstörungen bei Frauen: Hormonelle Ursachen, Wechseljahre, Hashimoto und was wirklich hilft. Medizinisch fundierte Tipps für besseren Schlaf.",
+      "Warum hormonelle Veränderungen den Schlaf stören – Progesteron, Östrogen, Nachtschweiß & Cortisol als Ursachen. Medizinisch fundierte Tipps für besseren Schlaf.",
     causes: [
       "Progesteronabfall – Progesteron wirkt über GABA-Rezeptoren direkt schlaffördernd",
       "Östrogenabfall in der Perimenopause stört Melatonin und Schlafarchitektur",
@@ -165,7 +165,7 @@ export const SYMPTOMS_DATA: Record<string, Symptom> = {
     description:
       "Anhaltende Müdigkeit und Erschöpfung sind häufige Symptome hormoneller Dysbalancen und können die Lebensqualität stark einschränken.",
     metaDescription:
-      "Chronische Müdigkeit bei Frauen: Hormonelle Ursachen (Wechseljahre, Hashimoto, Schilddrüse), Diagnose und was wirklich hilft.",
+      "Anhaltende Erschöpfung trotz ausreichend Schlaf? Hormonelle Ursachen (Ferritinmangel, Hashimoto, Perimenopause), Diagnose-Blutwerte & was Ärzte häufig übersehen.",
     causes: [
       "Schilddrüsenunterfunktion (Hashimoto) – verlangsamt alle Zellstoffwechselprozesse",
       "Östrogenabfall in der Perimenopause – beeinträchtigt Schlafqualität und Energiestoffwechsel",

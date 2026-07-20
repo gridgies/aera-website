@@ -174,7 +174,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "kann-hashimoto-geheilt-werden": {
     slug: "kann-hashimoto-geheilt-werden",
     question: "Kann Hashimoto geheilt werden?",
-    metaTitle: "Kann Hashimoto geheilt werden? Was die Wissenschaft sagt (2026)",
+    metaTitle: "Kann Hashimoto geheilt werden? (2026)",
     metaDescription:
       "Kann Hashimoto geheilt werden? Aktuelle Erkenntnisse zu Remission, Behandlung und dem Leben mit Hashimoto.",
     answer:
@@ -294,9 +294,9 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "welche-blutwerte-bei-muedigkeit": {
     slug: "welche-blutwerte-bei-muedigkeit",
     question: "Welche Blutwerte bei Müdigkeit testen lassen?",
-    metaTitle: "Welche Blutwerte bei Müdigkeit prüfen? Diagnose (2026)",
+    metaTitle: "Welche Blutwerte bei Müdigkeit & Erschöpfung testen?",
     metaDescription:
-      "Chronische Müdigkeit: Welche Blutwerte testen lassen? Komplette Übersicht über sinnvolle Laborwerte bei anhaltender Erschöpfung.",
+      "Chronische Müdigkeit oder Erschöpfung: Welche Laborwerte wirklich wichtig sind – TSH, fT3, Ferritin, Vitamin D, Cortisol & mehr. Komplette Übersicht für Frauen.",
     answer:
       "Bei chronischer Müdigkeit sollten mindestens getestet werden: TSH, fT3, fT4, TPO-Antikörper, Ferritin, Vitamin D, Vitamin B12, Hämoglobin, HbA1c (Blutzucker) und Cortisol. Ein vollständiges Blutbild rundet die Diagnostik ab.",
     content: {
@@ -378,9 +378,9 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "oestrogendominanz-symptome": {
     slug: "oestrogendominanz-symptome",
     question: "Östrogendominanz Symptome: Woran erkennt man zu viel Östrogen?",
-    metaTitle: "Östrogendominanz Symptome 2026: Erkennen, Ursachen & Behandlung",
+    metaTitle: "Östrogendominanz Symptome: 11 Anzeichen & Diagnose",
     metaDescription:
-      "Östrogendominanz Symptome: Gewichtszunahme, Stimmungsschwankungen, starke Periode und Brustschmerzen. Ursachen, Diagnose und natürliche Behandlung erklärt.",
+      "Östrogendominanz erkennen: starke Perioden, Brustschmerzen, PMS, Gewichtszunahme an Hüften & Bauch. Ursachen (Stress, Übergewicht, Xenoöstrogene), Diagnose via Östradiol/Progesteron-Ratio & was hilft.",
     answer:
       "Östrogendominanz entsteht, wenn Östrogen relativ zu Progesteron erhöht ist – entweder durch zu viel Östrogen oder zu wenig Progesteron. Typische Symptome: starke, schmerzhafte Perioden, Brustschmerzen, Gewichtszunahme (besonders Hüfte/Bauch), Wassereinlagerungen, PMS, Stimmungsschwankungen und Schlafprobleme.",
     content: {
@@ -435,9 +435,9 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "progesteronmangel-symptome": {
     slug: "progesteronmangel-symptome",
     question: "Progesteronmangel Symptome: Anzeichen erkennen und was hilft",
-    metaTitle: "Progesteronmangel Symptome 2026: Erkennen & Behandlung",
+    metaTitle: "Progesteronmangel Symptome: Ursachen & was hilft",
     metaDescription:
-      "Progesteronmangel Symptome bei Frauen: Schlafprobleme, Zyklusstörungen, Angst und PMS. Ursachen, Diagnose und wann Progesteron sinnvoll ist.",
+      "Progesteronmangel bei Frauen erkennen: Schlafstörungen, Angst, Zyklusverkürzung, Brustspannung & starkes PMS. Ursachen (Stress, Perimenopause), Diagnose & wann Progesteron sinnvoll ist.",
     answer:
       "Progesteronmangel zeigt sich durch: Schlafprobleme (Progesteron hat sedierende Wirkung), starkes PMS, Zyklusverkürzung oder Schmierblutungen, Angst und innere Unruhe, Wassereinlagerungen und Brustspannung. Häufigste Ursachen: Stress, anovulatorische Zyklen und Perimenopause.",
     content: {
@@ -530,7 +530,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "brain-fog-frauen": {
     slug: "brain-fog-frauen",
     question: "Brain Fog bei Frauen: Ursachen und was hilft",
-    metaTitle: "Brain Fog bei Frauen: Hormonelle Ursachen und Behandlung (2026)",
+    metaTitle: "Brain Fog bei Frauen: Ursachen & Behandlung (2026)",
     metaDescription:
       "Brain Fog bei Frauen: Warum hormonelle Veränderungen (Wechseljahre, Hashimoto) zu geistiger Unklarheit führen und was wirklich hilft.",
     answer:
@@ -569,7 +569,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "wechseljahre-test-zuhause": {
     slug: "wechseljahre-test-zuhause",
     question: "Wechseljahre Test zuhause: Was gibt es und wie zuverlässig ist er?",
-    metaTitle: "Wechseljahre Test zuhause: FSH-Test, Speicheltest & Co. (2026)",
+    metaTitle: "Wechseljahre Test zuhause: FSH- & Speicheltest (2026)",
     metaDescription:
       "Wechseljahre Test zuhause: Welche Tests gibt es, wie zuverlässig sind sie und was zeigen sie wirklich?",
     answer:
@@ -607,7 +607,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "perimenopause-dauer": {
     slug: "perimenopause-dauer",
     question: "Wie lange dauert die Perimenopause?",
-    metaTitle: "Wie lange dauert die Perimenopause? Phasen und Zeiträume (2026)",
+    metaTitle: "Wie lange dauert die Perimenopause? (2026)",
     metaDescription:
       "Perimenopause Dauer: Von 2 bis 10 Jahren – was beeinflusst die Länge? Phasen der Perimenopause erklärt.",
     answer:
@@ -684,7 +684,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "wechseljahre-gewichtszunahme-vermeiden": {
     slug: "wechseljahre-gewichtszunahme-vermeiden",
     question: "Wie vermeide ich Gewichtszunahme in den Wechseljahren?",
-    metaTitle: "Wechseljahre Gewichtszunahme vermeiden: Was wirklich hilft (2026)",
+    metaTitle: "Wechseljahre Gewichtszunahme vermeiden (2026)",
     metaDescription:
       "Gewichtszunahme in den Wechseljahren verhindern: Warum Kalorien allein nicht helfen und welche Strategien wirklich funktionieren.",
     answer:
@@ -852,7 +852,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "tsh-wert-normal-trotzdem-symptome": {
     slug: "tsh-wert-normal-trotzdem-symptome",
     question: "TSH normal, aber trotzdem Symptome – wie kann das sein?",
-    metaTitle: "TSH normal aber trotzdem Symptome: Was steckt dahinter? (2026)",
+    metaTitle: "TSH normal, trotzdem Symptome? (2026)",
     metaDescription:
       "TSH im Normbereich, aber Müdigkeit, Haarausfall, Gewichtszunahme? Diese Gründe erklären, warum TSH allein nicht reicht.",
     answer:
@@ -895,7 +895,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "vitamin-d-mangel-symptome-frau": {
     slug: "vitamin-d-mangel-symptome-frau",
     question: "Vitamin-D-Mangel bei Frauen: Welche Symptome?",
-    metaTitle: "Vitamin-D-Mangel Symptome bei Frauen: Erkennen und beheben (2026)",
+    metaTitle: "Vitamin-D-Mangel Symptome bei Frauen (2026)",
     metaDescription:
       "Vitamin-D-Mangel Symptome bei Frauen: Müdigkeit, Muskelschwäche, Stimmungstiefs und mehr. Optimaler Wert und wie man Mangel behebt.",
     answer:
@@ -1113,7 +1113,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "perimenopause-angst-panikattacken": {
     slug: "perimenopause-angst-panikattacken",
     question: "Perimenopause und Angst: Warum hormonelle Veränderungen Panik auslösen",
-    metaTitle: "Perimenopause Angst und Panikattacken: Hormonelle Ursachen (2026)",
+    metaTitle: "Perimenopause Angst und Panikattacken (2026)",
     metaDescription:
       "Angst und Panikattacken in der Perimenopause: Warum Hormonschwankungen das Nervensystem beeinflussen und was wirklich hilft.",
     answer:
@@ -1152,7 +1152,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "haarausfall-frau-hormone": {
     slug: "haarausfall-frau-hormone",
     question: "Haarausfall bei Frauen durch Hormone: Ursachen & Hilfe",
-    metaTitle: "Haarausfall Frau Hormone: Ursachen, Tests & Behandlung (2026)",
+    metaTitle: "Haarausfall Frau Hormone: Ursachen & Behandlung (2026)",
     metaDescription:
       "Haarausfall bei Frauen ist oft hormonell bedingt. Welche Hormone Haarausfall verursachen, welche Tests helfen und was wirklich wirkt.",
     answer:
@@ -1411,7 +1411,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "ferritin-mangel-symptome": {
     slug: "ferritin-mangel-symptome",
     question: "Ferritinmangel bei Frauen: Symptome, Grenzwerte & Behandlung",
-    metaTitle: "Ferritinmangel Symptome Frau: Werte, Ursachen & was hilft (2026)",
+    metaTitle: "Ferritinmangel Symptome Frau: Werte & Ursachen (2026)",
     metaDescription:
       "Ferritinmangel ist bei Frauen häufig und führt zu Erschöpfung, Haarausfall und Konzentrationsproblemen – auch bei normalem Blutbild. Welche Werte wirklich zählen.",
     answer:
@@ -1660,7 +1660,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "besser-schlafen-wechseljahre": {
     slug: "besser-schlafen-wechseljahre",
     question: "Besser schlafen in den Wechseljahren: Was hilft wirklich?",
-    metaTitle: "Schlafen in den Wechseljahren: Bewährte Tipps gegen Schlafstörungen",
+    metaTitle: "Schlafen in den Wechseljahren: Tipps gegen Schlafstörungen",
     metaDescription:
       "Schlafstörungen in den Wechseljahren: Was hilft wirklich? Evidenzbasierte Strategien gegen Hitzewallungen, Ein- und Durchschlafprobleme.",
     answer:
@@ -1703,7 +1703,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hashimoto-was-essen": {
     slug: "hashimoto-was-essen",
     question: "Hashimoto Ernährung: Was wirklich hilft (und was schadet)",
-    metaTitle: "Hashimoto Ernährung: Was essen, was meiden – evidenzbasierter Ratgeber",
+    metaTitle: "Hashimoto Ernährung: Was essen, was meiden",
     metaDescription:
       "Hashimoto Ernährung: Glutenfrei, Selen, Jod und entzündungshemmende Kost – was hat Evidenz, was ist Mythos? Praktische Ernährungstipps für Hashimoto-Patientinnen.",
     answer:
@@ -1760,7 +1760,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hormontest-kosten": {
     slug: "hormontest-kosten",
     question: "Hormontest für Frauen: Was kostet er und was zahlt die Kasse?",
-    metaTitle: "Hormontest Frau Kosten: Was zahlt die Kasse, was kostet ein Privattest?",
+    metaTitle: "Hormontest Frau Kosten: Kasse vs. Privattest",
     metaDescription:
       "Hormontest Kosten für Frauen: Was zahlt die gesetzliche Krankenkasse, was kostet ein vollständiges Privatpanel? Mit Übersicht der wichtigsten Hormone.",
     answer:
@@ -1808,7 +1808,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "wechseljahre-beschwerden-lindern": {
     slug: "wechseljahre-beschwerden-lindern",
     question: "Wechseljahre Beschwerden lindern: Was wirklich hilft (evidenzbasiert)",
-    metaTitle: "Wechseljahre Beschwerden lindern: Evidenzbasierte Maßnahmen im Überblick",
+    metaTitle: "Wechseljahre Beschwerden lindern: Was wirklich hilft",
     metaDescription:
       "Wechseljahre Beschwerden lindern: Hormontherapie, pflanzliche Mittel und Lebensstiländerungen – was hat echte Evidenz? Praxisnaher Ratgeber.",
     answer:
@@ -1856,7 +1856,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hashimoto-blutwerte-verstehen": {
     slug: "hashimoto-blutwerte-verstehen",
     question: "Hashimoto Blutwerte: TSH, fT3, fT4 und Anti-TPO richtig lesen",
-    metaTitle: "Hashimoto Blutwerte: TSH, fT3, fT4 und Anti-TPO einfach erklärt",
+    metaTitle: "Hashimoto Blutwerte: TSH, fT3, fT4 & Anti-TPO",
     metaDescription:
       "Hashimoto Blutwerte verstehen: Was bedeuten TSH, fT3, fT4 und Anti-TPO? Welche Werte sind optimal, nicht nur 'normal'? Ratgeber für Hashimoto-Patientinnen.",
     answer:
@@ -1904,7 +1904,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "tsh-wert-tabelle": {
     slug: "tsh-wert-tabelle",
     question: "TSH Wert Tabelle: Normalwerte, Referenzbereiche & was sie bedeuten",
-    metaTitle: "TSH Wert Tabelle: Normalwerte nach Alter, Schwangerschaft & bei Hashimoto",
+    metaTitle: "TSH-Wert Tabelle: Normalwerte nach Alter & Hashimoto",
     metaDescription:
       "TSH Normalwerte als Tabelle: Referenzbereiche nach Alter, in der Schwangerschaft und bei Schilddrüsenerkrankungen. Was bedeutet ein erhöhter oder niedriger TSH?",
     answer:
@@ -1952,7 +1952,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hashimoto-ursachen": {
     slug: "hashimoto-ursachen",
     question: "Hashimoto Ursachen: Warum greift das Immunsystem die Schilddrüse an?",
-    metaTitle: "Hashimoto Ursachen: Warum das Immunsystem die Schilddrüse angreift",
+    metaTitle: "Hashimoto Ursachen: Warum das Immunsystem angreift",
     metaDescription:
       "Was sind die Ursachen von Hashimoto? Genetik, Trigger und Risikofaktoren erklärt – warum Frauen häufiger betroffen sind und was die Erkrankung auslöst.",
     answer:
@@ -2014,7 +2014,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "cortisol-zu-hoch-symptome": {
     slug: "cortisol-zu-hoch-symptome",
     question: "Cortisol zu hoch: Symptome, Ursachen und wie man es senkt",
-    metaTitle: "Cortisol zu hoch Symptome: Erkennen, Ursachen & natürlich senken",
+    metaTitle: "Cortisol zu hoch: Symptome erkennen & senken",
     metaDescription:
       "Cortisol zu hoch Symptome: Gewichtszunahme am Bauch, Schlafprobleme, Erschöpfung und Hormonstörungen. Ursachen, Diagnose und evidenzbasierte Maßnahmen.",
     answer:
@@ -2075,7 +2075,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hashimoto-schwangerschaft": {
     slug: "hashimoto-schwangerschaft",
     question: "Hashimoto und Schwangerschaft: Was muss ich beachten?",
-    metaTitle: "Hashimoto und Schwangerschaft: TSH-Werte, Risiken & was wirklich wichtig ist",
+    metaTitle: "Hashimoto und Schwangerschaft: TSH-Werte & Risiken",
     metaDescription:
       "Hashimoto und Schwangerschaft: Risiken, optimale TSH-Werte, Selen und was Ärzte oft nicht sagen. Medizinisch fundierte Antworten.",
     answer:
@@ -2132,7 +2132,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "oestrogen-mangel-symptome": {
     slug: "oestrogen-mangel-symptome",
     question: "Östrogenmangel Symptome: Woran erkenne ich einen zu niedrigen Östrogenspiegel?",
-    metaTitle: "Östrogenmangel Symptome: Ursachen, Blutwerte & was wirklich hilft",
+    metaTitle: "Östrogenmangel Symptome: Ursachen & was hilft",
     metaDescription:
       "Östrogenmangel Symptome erkennen: Hitzewallungen, Scheidentrockenheit, Stimmungsschwankungen und mehr. Ursachen, Diagnose und was wirklich hilft.",
     answer:
@@ -2189,7 +2189,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "insulin-resistenz-symptome": {
     slug: "insulin-resistenz-symptome",
     question: "Insulinresistenz Symptome bei Frauen: Erkennen, bevor es zu Diabetes wird",
-    metaTitle: "Insulinresistenz Symptome bei Frauen: Diagnose, Ursachen & was hilft",
+    metaTitle: "Insulinresistenz Symptome bei Frauen: Ursachen & Hilfe",
     metaDescription:
       "Insulinresistenz Symptome: Bauchfett trotz Diät, Heißhunger, Erschöpfung nach Mahlzeiten und mehr. Ursachen, Diagnose und was wirklich hilft.",
     answer:
@@ -2246,7 +2246,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "gelenkschmerzen-wechseljahre": {
     slug: "gelenkschmerzen-wechseljahre",
     question: "Gelenkschmerzen in den Wechseljahren: Warum Östrogen Ihre Gelenke schützt",
-    metaTitle: "Gelenkschmerzen in den Wechseljahren: Ursachen, Östrogen & was hilft",
+    metaTitle: "Gelenkschmerzen in den Wechseljahren: Ursachen & Hilfe",
     metaDescription:
       "Gelenkschmerzen in den Wechseljahren: Ursachen, hormoneller Zusammenhang und was wirklich hilft. Warum Östrogen die Gelenke schützt.",
     answer:
@@ -2303,7 +2303,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "menopause-depression": {
     slug: "menopause-depression",
     question: "Depression in den Wechseljahren: Hormonell oder psychisch?",
-    metaTitle: "Depression in den Wechseljahren: Ursachen, Behandlung & wann zum Arzt",
+    metaTitle: "Depression in den Wechseljahren: Ursachen & Hilfe",
     metaDescription:
       "Depressive Verstimmung in den Wechseljahren: Wann ist es Östrogenmangel, wann echte Depression? Symptome, Ursachen und Behandlung.",
     answer:
@@ -2361,7 +2361,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hashimoto-ernaehrung-was-vermeiden": {
     slug: "hashimoto-ernaehrung-was-vermeiden",
     question: "Was sollte man bei Hashimoto nicht essen?",
-    metaTitle: "Hashimoto Ernährung: Was vermeiden? Die wichtigsten Regeln (2026)",
+    metaTitle: "Hashimoto Ernährung: Was vermeiden? (2026)",
     metaDescription:
       "Hashimoto und Ernährung: Gluten, Soja, Jod, Milch – was wirklich vermieden werden sollte und was Mythos ist. Evidenzbasierte Ernährungsempfehlungen bei Hashimoto.",
     answer:
@@ -2422,7 +2422,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "perimenopause-ab-welchem-alter": {
     slug: "perimenopause-ab-welchem-alter",
     question: "Ab welchem Alter beginnt die Perimenopause?",
-    metaTitle: "Ab welchem Alter beginnt die Perimenopause? Erste Anzeichen & Diagnose",
+    metaTitle: "Ab welchem Alter beginnt die Perimenopause?",
     metaDescription:
       "Perimenopause mit 40, 45 oder früher? Wann beginnen die Wechseljahre wirklich und welche ersten Anzeichen sind typisch? Mit Erklärvideo zu FSH-Werten.",
     answer:
@@ -2546,7 +2546,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "pcos-symptome-erkennen": {
     slug: "pcos-symptome-erkennen",
     question: "Woran erkenne ich PCOS? Die 5 häufigsten Symptome",
-    metaTitle: "PCOS Symptome erkennen: Polyzystisches Ovarialsyndrom – Anzeichen & Diagnose",
+    metaTitle: "PCOS Symptome erkennen: Anzeichen & Diagnose",
     metaDescription: "PCOS erkennen: Unregelmäßiger Zyklus, Akne, Haarausfall, Gewichtszunahme und erhöhte Androgene – die 5 Hauptsymptome und wie die Diagnose gestellt wird.",
     answer: "PCOS wird über die Rotterdam-Kriterien diagnostiziert: mindestens 2 von 3 Merkmalen müssen zutreffen – unregelmäßiger Zyklus, erhöhte Androgene (Blut oder klinisch) und polyzystische Ovarien im Ultraschall.",
     content: {
@@ -2590,7 +2590,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "pcos-ernaehrung-tipps": {
     slug: "pcos-ernaehrung-tipps",
     question: "Welche Ernährung hilft bei PCOS?",
-    metaTitle: "PCOS Ernährung: Was essen & meiden bei Polyzystischem Ovarialsyndrom",
+    metaTitle: "PCOS Ernährung: Was essen & was meiden",
     metaDescription: "PCOS Ernährung: Low-GI-Kost, Inositol und entzündungshemmende Lebensmittel helfen gegen Insulinresistenz. Was bei PCOS wirklich funktioniert.",
     answer: "Bei PCOS ist eine Low-GI-Ernährung (niedriger glykämischer Index) am wirkungsvollsten: Sie senkt den Insulinspiegel, reduziert Androgene und kann den Zyklus regulieren.",
     content: {
@@ -2626,7 +2626,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "zyklusunregelmaessigkeiten-ursachen": {
     slug: "zyklusunregelmaessigkeiten-ursachen",
     question: "Ursachen für unregelmäßigen Zyklus bei Frauen",
-    metaTitle: "Unregelmäßiger Zyklus: Ursachen, Hormonstörungen & wann zum Arzt",
+    metaTitle: "Unregelmäßiger Zyklus: Ursachen & wann zum Arzt",
     metaDescription: "Zyklusunregelmäßigkeiten: PCOS, Perimenopause, Stress und Schilddrüse als häufigste Ursachen. Welche Blutwerte helfen und wann ein Arztbesuch nötig ist.",
     answer: "Ein unregelmäßiger Zyklus (kürzer als 21 oder länger als 35 Tage) kann auf PCOS, Perimenopause, Schilddrüsenstörungen, Stress oder Untergewicht hinweisen.",
     content: {
@@ -2698,7 +2698,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hashimoto-remission-moeglich": {
     slug: "hashimoto-remission-moeglich",
     question: "Kann Hashimoto in Remission gehen?",
-    metaTitle: "Hashimoto Remission: Ist eine Heilung möglich? Was die Forschung sagt",
+    metaTitle: "Hashimoto Remission: Ist eine Heilung möglich?",
     metaDescription: "Hashimoto Remission: Antikörper können sinken, Schilddrüsenfunktion sich stabilisieren. Was dafür nötig ist und was 'Heilung' bei Hashimoto wirklich bedeutet.",
     answer: "Hashimoto kann nicht geheilt werden, aber eine Remission ist möglich: Antikörper (Anti-TPO) können auf normale Werte sinken und die Schilddrüsenfunktion sich stabilisieren. Ernährung, Selen und Stressreduktion spielen eine nachgewiesene Rolle.",
     content: {
@@ -2734,7 +2734,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "schilddruese-schwangerschaft": {
     slug: "schilddruese-schwangerschaft",
     question: "Schilddrüse und Schwangerschaft: Was Frauen wissen müssen",
-    metaTitle: "Schilddrüse in der Schwangerschaft: Werte, Hashimoto & Risiken",
+    metaTitle: "Schilddrüse in der Schwangerschaft: Werte & Risiken",
     metaDescription: "Schilddrüsenwerte in der Schwangerschaft: TSH-Zielwert, Hashimoto-Risiken und warum Levothyroxin-Dosierung angepasst werden muss.",
     answer: "In der Schwangerschaft steigt der Schilddrüsenhormonbedarf um 30–50 %. TSH-Zielwert ist <2,5 mIU/L im ersten Trimester. Frauen mit Hashimoto haben ein erhöhtes Fehlgeburtsrisiko – ärztliche Kontrolle ist essenziell.",
     content: {
@@ -2842,7 +2842,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "pcos-behandlung-optionen": {
     slug: "pcos-behandlung-optionen",
     question: "Welche Behandlungsmöglichkeiten gibt es bei PCOS?",
-    metaTitle: "PCOS Behandlung: Was wirklich hilft bei Polyzystischem Ovarialsyndrom",
+    metaTitle: "PCOS Behandlung: Was wirklich hilft",
     metaDescription: "PCOS behandeln: Von Ernährung und Sport über Inositol bis Metformin und Pille – welche Behandlungsoptionen bei PCOS wissenschaftlich belegt sind.",
     answer: "PCOS-Behandlung zielt auf Insulinresistenz, Androgen-Überschuss und Zyklusregulierung. Effektive Ansätze: Ernährungsumstellung (kohlenhydratarm/mediterran), regelmäßiger Sport, Inositol-Supplementierung, Metformin, und bei Kinderwunsch Ovulationsauslösung. Die Therapie wird individuell angepasst.",
     content: {
@@ -2878,7 +2878,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "pcos-schwangerschaft": {
     slug: "pcos-schwangerschaft",
     question: "Kann man mit PCOS schwanger werden?",
-    metaTitle: "PCOS und Schwangerschaft: Können Frauen mit PCOS schwanger werden?",
+    metaTitle: "PCOS und Schwangerschaft: Schwanger werden mit PCOS",
     metaDescription: "PCOS und Kinderwunsch: Ja, Frauen mit PCOS können schwanger werden. Welche Behandlungen helfen und worauf beim PCOS-Kinderwunsch geachtet werden sollte.",
     answer: "Ja – die meisten Frauen mit PCOS können schwanger werden, brauchen aber manchmal Unterstützung. PCOS ist die häufigste, aber auch gut behandelbare Ursache von Unfruchtbarkeit durch fehlende Ovulation. Mit Lebensstiländerungen, Inositol oder medikamentöser Ovulationsauslösung (Letrozol, Clomifen) werden Schwangerschaften bei PCOS häufig möglich.",
     content: {
@@ -2914,7 +2914,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "pcos-inositol": {
     slug: "pcos-inositol",
     question: "Hilft Inositol bei PCOS?",
-    metaTitle: "Inositol bei PCOS: Dosierung, Wirkung und was die Studien zeigen",
+    metaTitle: "Inositol bei PCOS: Dosierung & Wirkung",
     metaDescription: "Inositol bei PCOS: Wie Myo-Inositol und D-Chiro-Inositol bei PCOS wirken, welche Dosierung sinnvoll ist und was klinische Studien zeigen.",
     answer: "Ja – Myo-Inositol (4 g täglich) ist die am besten belegte natürliche Behandlung bei PCOS. Mehrere Meta-Analysen zeigen: Inositol verbessert Insulinsensitivität, senkt Androgene, regularisiert den Zyklus und verbessert die Eizellqualität. Es ist eine effektive und gut verträgliche Option für Frauen mit PCOS.",
     content: {
@@ -2950,7 +2950,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "wechseljahre-mit-40": {
     slug: "wechseljahre-mit-40",
     question: "Wechseljahre mit 40: Was passiert und was tun?",
-    metaTitle: "Wechseljahre mit 40: Frühe Perimenopause erkennen und verstehen",
+    metaTitle: "Wechseljahre mit 40: Frühe Perimenopause erkennen",
     metaDescription: "Wechseljahre mit 40: Frühe Perimenopause, erste Symptome, Ursachen und was Frauen mit 40 bei Wechseljahresbeschwerden tun können.",
     answer: "Wechseljahre mit 40 sind möglich und nicht selten – etwa 10–15 % der Frauen erleben erste Perimenopause-Symptome bereits mit 40–44 Jahren. Dies nennt sich frühe Perimenopause und ist von vorzeitiger Menopause (POI, vor 40) zu unterscheiden. Erste Zeichen: Zyklusveränderungen, Schlafstörungen, Stimmungsschwankungen.",
     content: {
@@ -2986,7 +2986,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "perimenopause-unregelmaessige-blutungen": {
     slug: "perimenopause-unregelmaessige-blutungen",
     question: "Unregelmäßige Blutungen in der Perimenopause: Was ist normal?",
-    metaTitle: "Perimenopause Blutungen: Wann sind unregelmäßige Blutungen normal?",
+    metaTitle: "Perimenopause Blutungen: Wann sind sie normal?",
     metaDescription: "Unregelmäßige Blutungen in der Perimenopause: Was ist normal, was muss abgeklärt werden? Starke, häufige oder ausbleibende Blutungen erklärt.",
     answer: "Unregelmäßige Blutungen sind das typischste Symptom der Perimenopause. Kürzere Zyklen, gelegentliches Auslassen, stärkere oder schwächere Blutungen – all das ist perimenopausale Normalität. Abklärung nötig bei: sehr starken Blutungen, Blutungen nach Sex, Zwischenblutungen oder Blutungen nach 12 Monaten ohne Periode.",
     content: {
@@ -3022,7 +3022,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "herzrasen-wechseljahre": {
     slug: "herzrasen-wechseljahre",
     question: "Herzrasen in den Wechseljahren: Was steckt dahinter?",
-    metaTitle: "Herzrasen Wechseljahre: Warum Herzklopfen in der Menopause entsteht",
+    metaTitle: "Herzrasen Wechseljahre: Ursachen & was hilft",
     metaDescription: "Herzrasen in den Wechseljahren: Wie Östrogenabfall Herzrhythmusstörungen und Herzklopfen verursacht – wann harmlos, wann abklären?",
     answer: "Herzrasen und Herzklopfen (Palpitationen) sind häufige perimenopausale Symptome. Ursache ist der Östrogenabfall: Östrogen reguliert das autonome Nervensystem und die Herzrate direkt. Plötzliches Herzrasen, oft begleitet von Hitzewallungen, ist meist harmlos – sollte aber bei häufigem Auftreten kardiologisch abgeklärt werden.",
     content: {
@@ -3094,7 +3094,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "schilddruesenunterfunktion-behandlung": {
     slug: "schilddruesenunterfunktion-behandlung",
     question: "Wie wird Schilddrüsenunterfunktion behandelt?",
-    metaTitle: "Schilddrüsenunterfunktion behandeln: Levothyroxin, Dosierung und Alternativen",
+    metaTitle: "Schilddrüsenunterfunktion behandeln: Levothyroxin & Co.",
     metaDescription: "Schilddrüsenunterfunktion Behandlung: Levothyroxin (T4), Kombinationstherapie (T4+T3), Dosierung, optimale TSH-Werte und natürliche Unterstützung.",
     answer: "Schilddrüsenunterfunktion wird standardmäßig mit Levothyroxin (T4) behandelt. Die Dosis wird individuell angepasst, bis der TSH-Wert im Zielbereich liegt. Bei anhaltenden Symptomen trotz normalem TSH kann eine T4+T3-Kombinationstherapie sinnvoll sein. Selen und eine schilddrüsenfreundliche Ernährung unterstützen die Behandlung.",
     content: {
@@ -3130,7 +3130,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "hormone-ab-40-veraenderungen": {
     slug: "hormone-ab-40-veraenderungen",
     question: "Wie verändern sich die Hormone ab 40?",
-    metaTitle: "Hormone ab 40: Was sich im Hormonhaushalt von Frauen verändert",
+    metaTitle: "Hormone ab 40: Was sich im Hormonhaushalt verändert",
     metaDescription: "Hormone ab 40: Welche Hormone sich nach dem 40. Lebensjahr bei Frauen verändern – Progesteron, Östrogen, Cortisol, Schilddrüse und was das bedeutet.",
     answer: "Ab 40 beginnen die ersten hormonellen Veränderungen der Perimenopause: Progesteron fällt als erstes, Östrogen schwankt stärker und sinkt langsam, Testosteron nimmt ab, Cortisol wird schwerer reguliert. Diese Veränderungen beginnen oft 5–10 Jahre vor der Menopause und erklären viele Beschwerden in der 'besten Jahre'-Phase.",
     content: {
@@ -3202,7 +3202,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "schilddruese-ernaehrung": {
     slug: "schilddruese-ernaehrung",
     question: "Welche Ernährung ist gut für die Schilddrüse?",
-    metaTitle: "Schilddrüse Ernährung: Was gut und was schlecht für die Schilddrüse ist",
+    metaTitle: "Schilddrüse Ernährung: Was gut und was schlecht ist",
     metaDescription: "Schilddrüse Ernährung: Welche Nährstoffe die Schilddrüse braucht (Jod, Selen, Zink), was vermieden werden sollte und wie Ernährung bei Hashimoto hilft.",
     answer: "Für eine gesunde Schilddrüsenfunktion sind entscheidend: ausreichend Jod (Seefisch, jodiertes Salz), Selen (100–200 µg täglich, z.B. aus 2 Paranüssen), Zink und Eisen. Bei Hashimoto: Gluten- und Milchprodukte-Reduktion probieren, Sojaprodukte morgens vermeiden.",
     content: {
@@ -3238,7 +3238,7 @@ export const FRAGEN_DATA: Record<string, FrageData> = {
   "eisenmangel-hormone-zusammenhang": {
     slug: "eisenmangel-hormone-zusammenhang",
     question: "Eisenmangel und Hormone: Welcher Zusammenhang besteht?",
-    metaTitle: "Eisenmangel und Hormone: Wie Ferritinmangel Müdigkeit, Haarausfall & Zyklus beeinflusst",
+    metaTitle: "Eisenmangel und Hormone: Ferritinmangel & Müdigkeit",
     metaDescription: "Eisenmangel und Hormone: Ferritinmangel kann Haarausfall, Müdigkeit, Zyklusprobleme und Schilddrüsenfehlfunktion verstärken. Was ein 'normaler' Ferritin-Wert wirklich bedeutet.",
     answer: "Eisenmangel und Hormonstörungen verstärken sich gegenseitig: Starke Periodenblutungen (z.B. bei Östrogendominanz) verursachen Eisenmangel, der wiederum die Schilddrüsenfunktion und den Energiestoffwechsel beeinträchtigt.",
     content: {

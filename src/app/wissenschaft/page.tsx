@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 const BASE_URL = "https://www.aerahealth.de";
 
 export const metadata: Metadata = {
-  title: "Wissenschaftliche Methodik – Evidenzbasierte Frauengesundheit",
+  title: { absolute: "Wissenschaftliche Methodik – Evidenzbasierte Frauengesundheit" },
   description:
     "Erfahre, wie Aera Health evidenzbasierte Medizin, aktuelle Leitlinien und Hormonforschung vereint, um Frauen bei Wechseljahren, Hashimoto und hormonellen Beschwerden zu unterstützen.",
   alternates: {
@@ -264,7 +264,7 @@ export default function WissenschaftPage() {
             href="/experten"
             className="bg-secondary-container text-on-secondary-container px-10 py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-opacity active:scale-95"
           >
-            Expert:innen kennenlernen
+            Unsere Expertise verstehen
           </Link>
         </div>
       </section>

@@ -46,7 +46,7 @@ export const VERGLEICHE_DATA: Record<string, VergleichPage> = {
     conditionAName: "Hashimoto",
     conditionBName: "Menopause",
     title: "Hashimoto oder Wechseljahre? So erkennst du den Unterschied",
-    metaTitle: "Hashimoto oder Wechseljahre? Symptome unterscheiden & richtig testen [2026]",
+    metaTitle: "Hashimoto oder Wechseljahre? Unterschiede & Test [2026]",
     metaDescription:
       "Müdigkeit, Haarausfall, Gewichtszunahme – Hashimoto oder Menopause? Diese Tabelle zeigt die Unterschiede & welche Labortests Klarheit bringen.",
     intro:
@@ -299,7 +299,7 @@ export const VERGLEICHE_DATA: Record<string, VergleichPage> = {
     conditionAName: "Hashimoto",
     conditionBName: "Schilddrüsenunterfunktion",
     title: "Hashimoto oder Schilddrüsenunterfunktion? Der wichtige Unterschied",
-    metaTitle: "Hashimoto vs. Schilddrüsenunterfunktion: Unterschied erklärt 2026",
+    metaTitle: "Hashimoto vs. Schilddrüsenunterfunktion 2026",
     metaDescription:
       "Hashimoto ist eine Autoimmunerkrankung, Hypothyreose eine Funktionsstörung – aber Hashimoto ist die häufigste Ursache. Symptome, Diagnose & Behandlung im Vergleich.",
     intro:
@@ -421,7 +421,7 @@ export const VERGLEICHE_DATA: Record<string, VergleichPage> = {
     conditionAName: "Hashimoto",
     conditionBName: "Burnout",
     title: "Burnout oder Hashimoto? So erkennst du den Unterschied",
-    metaTitle: "Burnout oder Hashimoto? Symptome, Unterschiede & Diagnose (2026)",
+    metaTitle: "Burnout oder Hashimoto? Symptome & Diagnose (2026)",
     metaDescription:
       "Erschöpfung, Konzentrationsprobleme, Antriebslosigkeit – Burnout und Hashimoto haben fast identische Symptome. Welcher Bluttest entscheidet und was wirklich dahintersteckt.",
     intro:
@@ -995,7 +995,7 @@ export const VERGLEICHE_DATA: Record<string, VergleichPage> = {
     conditionAName: "PMS",
     conditionBName: "PMDS",
     title: "PMS oder PMDS? Symptome, Unterschiede & was wirklich hilft",
-    metaTitle: "PMS oder PMDS? Unterschied, Diagnose & Behandlung erklärt (2026)",
+    metaTitle: "PMS oder PMDS? Unterschied & Behandlung (2026)",
     metaDescription:
       "PMS oder PMDS? Der Unterschied liegt in der Schwere – PMDS ist eine ernsthafte Erkrankung mit depressiven Episoden. Symptome, Diagnose und was hilft.",
     intro:

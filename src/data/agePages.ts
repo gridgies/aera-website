@@ -16,7 +16,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
   "30": {
     alter: "30",
     alterLabel: "30",
-    title: "Wechseljahre mit 30: Frühe Perimenopause oder andere Ursachen?",
+    title: "Wechseljahre mit 30: Frühe Perimenopause?",
     metaDescription:
       "Wechseljahre mit 30? Hormonelle Symptome in den Dreißigern können eine frühe Perimenopause, Hashimoto, PCOS oder Stress sein. Was dahintersteckt und wann zum Arzt.",
     intro:
@@ -269,7 +269,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
   "60": {
     alter: "60",
     alterLabel: "60",
-    title: "Nach den Wechseljahren mit 60: Postmenopause, Knochen & Herzgesundheit",
+    title: "Wechseljahre mit 60: Postmenopause, Knochen & Herz",
     metaDescription:
       "Wechseljahre mit 60: Was passiert in der Postmenopause? Osteoporose, Herzgesundheit, Beschwerden und was Frauen ab 60 wissen sollten – medizinisch fundiert.",
     intro:

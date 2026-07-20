@@ -8,7 +8,7 @@ import { ogUrl } from "@/lib/og";
 const BASE_URL = "https://www.aerahealth.de";
 
 export const metadata: Metadata = {
-  title: "Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026",
+  title: { absolute: "Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026" },
   description:
     "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet von der Aera Health Redaktion.",
   alternates: { canonical: "/fragen" },

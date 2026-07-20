@@ -6,7 +6,7 @@ import { ogUrl } from "@/lib/og";
 const BASE_URL = "https://www.aerahealth.de";
 
 export const metadata: Metadata = {
-  title: "Quellen & Methodik – So entstehen unsere Inhalte",
+  title: { absolute: "Quellen & Methodik – So entstehen unsere Inhalte" },
   description:
     "Wie Aera Health Gesundheitsinhalte erstellt: medizinische Quellen, Leitlinien, Redaktionsprozess und wissenschaftliche Standards für Menopause, Hashimoto und Hormonstörungen.",
   alternates: { canonical: "/quellen-und-methodik" },

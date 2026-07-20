@@ -7,7 +7,7 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/themen/hormonersatztherapie-2026`;
 
 export const metadata: Metadata = {
-  title: "Hormonersatztherapie 2026: Was hat sich geändert – und für wen ist HRT sinnvoll?",
+  title: { absolute: "Hormonersatztherapie 2026: Was sich geändert hat" },
   description:
     "Die FDA entfernte 2025 den Schwarzen-Kasten-Warnhinweis von HRT. Was bedeutet das? Für wen ist Hormonersatztherapie sinnvoll, was sind die echten Risiken – und was hat sich geändert?",
   alternates: { canonical: "/themen/hormonersatztherapie-2026" },

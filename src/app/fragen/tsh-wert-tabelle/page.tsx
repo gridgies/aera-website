@@ -9,12 +9,12 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/fragen/tsh-wert-tabelle`;
 const DATA_DATE = gitDateStr("src/app/fragen/tsh-wert-tabelle/page.tsx");
 
-const TITLE = "TSH-Wert Tabelle Frauen: Normalwerte nach Alter & Wechseljahre";
+const TITLE = "TSH-Wert Tabelle Frauen: Normalwerte nach Alter (2026)";
 const DESCRIPTION =
-  "Normalbereich 0,4–4,0 mU/L – aber was ist optimal in den Wechseljahren, mit 40, 50+ oder bei Hashimoto? Alle TSH-Referenzwerte nach Alter als übersichtliche Tabelle.";
+  "TSH-Wert Tabelle für Frauen nach Alter: Normalbereich 0,4–4,0 mU/L vs. optimaler Zielwert. Plus fT3/fT4-Werte für Wechseljahre, 40+, 50+ und Hashimoto.";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/fragen/tsh-wert-tabelle" },
   openGraph: {
@@ -147,7 +147,7 @@ export default function TshWertTabellePage() {
               Schilddrüse
             </div>
             <h1 className="text-4xl md:text-5xl font-headline font-bold text-primary mb-6 leading-tight">
-              TSH-Wert Tabelle für Frauen nach Alter
+              Schilddrüsenwerte & TSH-Wert Tabelle für Frauen nach Alter
             </h1>
             <p className="text-lg text-on-surface-variant font-body leading-relaxed mb-4">
               Welche TSH-Werte sind normal – mit 30, 40, 50 oder in der Schwangerschaft?

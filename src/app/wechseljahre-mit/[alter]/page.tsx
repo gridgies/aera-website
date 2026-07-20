@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!page) return {};
 
   return {
-    title: page.title,
+    title: { absolute: page.title },
     description: page.metaDescription,
     alternates: { canonical: `/wechseljahre-mit/${alter}` },
     openGraph: {

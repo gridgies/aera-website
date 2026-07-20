@@ -7,22 +7,22 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/schilddruese/werte`;
 
 export const metadata: Metadata = {
-  title: "Schilddrüsenwerte Tabelle 2026: TSH, fT3, fT4 Normalwerte für Frauen",
+  title: { absolute: "Schilddrüsenwerte verstehen: TSH, fT3 & fT4 erklärt (2026)" },
   description:
-    "TSH, freies T3, freies T4, TPO-Antikörper: Was bedeuten Ihre Schilddrüsenwerte? Normalwerte, optimale Bereiche und wann eine Behandlung sinnvoll ist.",
+    "fT3, fT4, TPO-Antikörper und TSH: Schilddrüsenwerte verständlich erklärt – Unterschied Labor-Normalwert vs. optimaler Zielbereich, Ursachen für schlechte Konversion und wann zum Arzt.",
   alternates: { canonical: "/schilddruese/werte" },
   openGraph: {
-    title: "Schilddrüsenwerte: TSH, fT3, fT4 Tabelle & Normalwerte",
+    title: "Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper erklärt",
     description:
-      "Laborwerte der Schilddrüse verständlich erklärt: TSH-Referenzbereich, optimale fT3/fT4-Werte, Antikörper und wann Sie zum Arzt sollten.",
+      "fT3, fT4, TPO-Antikörper & TSH: Schilddrüsenwerte verständlich erklärt – Normalwert vs. optimaler Zielbereich, schlechte Konversion & wann zum Arzt.",
     url: PAGE_URL,
-    images: [{ url: ogUrl("Schilddrüsenwerte: TSH, fT3, fT4 Tabelle & Normalwerte", "Laborwerte der Schilddrüse verständlich erklärt: TSH-Referenzbereich, optimale fT3/fT4-Werte, Antikörper und wann zum Arzt."), width: 1200, height: 630 }],
+    images: [{ url: ogUrl("Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper", "fT3, fT4, TPO-Antikörper & TSH: Normalwert vs. optimaler Zielbereich erklärt."), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Schilddrüsenwerte: TSH, fT3, fT4 Tabelle & Normalwerte",
-    description: "Laborwerte der Schilddrüse verständlich erklärt: TSH-Referenzbereich, optimale fT3/fT4-Werte, Antikörper und wann Sie zum Arzt sollten.",
-    images: [ogUrl("Schilddrüsenwerte: TSH, fT3, fT4 Tabelle & Normalwerte", "Laborwerte der Schilddrüse verständlich erklärt: TSH-Referenzbereich, optimale fT3/fT4-Werte, Antikörper und wann zum Arzt.")],
+    title: "Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper erklärt",
+    description: "fT3, fT4, TPO-Antikörper & TSH: Schilddrüsenwerte verständlich erklärt – Normalwert vs. optimaler Zielbereich, schlechte Konversion & wann zum Arzt.",
+    images: [ogUrl("Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper", "fT3, fT4, TPO-Antikörper & TSH: Normalwert vs. optimaler Zielbereich erklärt.")],
   },
 };
 
