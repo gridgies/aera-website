@@ -4,7 +4,7 @@ import { medicalWebPageSchema, organizationSchema, jsonLd } from "@/lib/schema";
 import { ogUrl } from "@/lib/og";
 
 export const metadata: Metadata = {
-  title: "Über uns – Aera Health",
+  title: { absolute: "Über uns – Aera Health" },
   description:
     "Aera Health hilft Frauen, ihre hormonelle Gesundheit zu verstehen. Erfahre mehr über unsere Mission, unser Team und unsere wissenschaftliche Methodik.",
   alternates: {
@@ -34,9 +34,9 @@ const TRUST_PRINCIPLES = [
   },
   {
     icon: "verified",
-    title: "Medizinisch geprüft",
+    title: "Quellenbasiert statt meinungsbasiert",
     description:
-      "Unsere Inhalte werden mit medizinischem Fachpersonal entwickelt und regelmäßig auf Aktualität überprüft.",
+      "Jede Aussage lässt sich auf eine Leitlinie oder Studie zurückführen. Inhalte werden regelmäßig gegen neue Evidenz geprüft und aktualisiert.",
   },
   {
     icon: "privacy_tip",
@@ -124,6 +124,37 @@ export default function UeberUnsPage() {
           </div>
         </section>
 
+        {/* AI premise */}
+        <section className="mb-24" aria-labelledby="ki-heading">
+          <h2 id="ki-heading" className="text-3xl font-headline font-bold mb-8">
+            Warum wir auf KI setzen, nicht auf ein Ärzteteam
+          </h2>
+          <div className="prose prose-lg max-w-none text-on-surface-variant font-body leading-relaxed space-y-6">
+            <p>
+              Aera beschäftigt aktuell keine Ärzt:innen. Das sagen wir offen, statt es zu
+              verschweigen. Der Zugang zu Gynäkolog:innen und Endokrinolog:innen in Deutschland
+              ist knapp – lange Wartezeiten sind die Regel, nicht die Ausnahme. Statt ein kleines
+              Team angestellter Fachärzt:innen aufzubauen, das diese Engpässe nur im Kleinen
+              lindern könnte, setzen wir auf KI, die auf geprüften medizinischen Primärquellen
+              aufbaut und für jede Frau sofort verfügbar ist.
+            </p>
+            <p>
+              Das ist eine bewusste Wette: dass sich Frauengesundheit in den nächsten Jahren
+              stärker über skalierbare, evidenzbasierte Technologie erschließt als über den
+              Flaschenhals einzelner Arztpraxen. Unsere KI-Begleiterin{" "}
+              <Link href="/companion" className="text-primary hover:underline">
+                Aera Companion
+              </Link>{" "}
+              ordnet Symptome anhand klinischer Scores und Leitlinien ein und zitiert dabei
+              nachvollziehbare Quellen. Mehr zu den Grenzen dieses Ansatzes findest du unter{" "}
+              <Link href="/experten" className="text-primary hover:underline">
+                Unsere Expertise
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
         {/* Medical disclaimer */}
         <aside className="bg-surface-container-low rounded-2xl p-8 mb-24 border border-outline-variant/10">
           <div className="flex gap-4 items-start">
@@ -185,8 +216,9 @@ export default function UeberUnsPage() {
                 verständlich formuliert, ohne medizinische Genauigkeit zu opfern.
               </li>
               <li>
-                <strong className="text-on-surface">Überprüfung:</strong> Inhalte werden mit
-                medizinisch geschultem Personal abgeglichen und auf Fehler überprüft.
+                <strong className="text-on-surface">Überprüfung:</strong> Inhalte werden gegen
+                die zugrunde liegenden Leitlinien und Studien abgeglichen und nach Evidenzgrad
+                eingeordnet, bevor sie veröffentlicht werden.
               </li>
               <li>
                 <strong className="text-on-surface">Aktualisierung:</strong> Wir aktualisieren
@@ -214,9 +246,10 @@ export default function UeberUnsPage() {
             vertrauenswürdigen Informationen zur Frauengesundheit.
           </p>
           <p className="text-on-surface-variant font-body leading-relaxed">
-            Unser kleines Team vereint Expertise in Gesundheit, Technologie und
-            nutzerzentriertem Design. Wir sind überzeugt: bessere Informationen führen zu
-            besseren Gesundheitsentscheidungen.
+            Unser kleines Team vereint Expertise in medizinischer Recherche, KI und
+            nutzerzentriertem Design – aktuell ohne festangestellte Ärzt:innen. Wir sind
+            überzeugt: bessere, transparent belegte Informationen führen zu besseren
+            Gesundheitsentscheidungen.
           </p>
         </section>
 

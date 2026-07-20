@@ -3,7 +3,7 @@ import { QuizQuestion, Condition, Step, NavLink } from "@/types";
 export const NAV_LINKS: NavLink[] = [
   { label: "Themen", href: "/themen" },
   { label: "Blog", href: "/blog" },
-  { label: "Expert:innen", href: "/experten" },
+  { label: "Unsere Expertise", href: "/experten" },
   { label: "Wissenschaft", href: "/wissenschaft" },
 ];
 
@@ -354,7 +354,7 @@ export const STEPS: Step[] = [
   {
     number: "Drei",
     title: "Unterstützung bekommen",
-    description: "Erhalte einen personalisierten Plan mit Empfehlungen für Ernährung, Supplements und Zugang zu Fachärzt:innen.",
+    description: "Erhalte einen personalisierten Plan mit Empfehlungen für Ernährung und Supplements – und eine KI-Begleiterin, die dich auf dem Weg unterstützt.",
     image: "/images/step-3.webp",
   },
 ];
@@ -367,7 +367,7 @@ export const WAITLIST_TOPICS = [
 ];
 
 export const TRUST_BADGES = [
-  { icon: "verified", label: "Mit ärztlicher Expertise entwickelt" },
+  { icon: "verified", label: "Quellenbasiert entwickelt" },
   { icon: "science", label: "Wissenschaftsbasiert" },
   { icon: "public", label: "Entwickelt in Deutschland" },
   { icon: "lock_outline", label: "DSGVO-konform" },
