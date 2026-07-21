@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "juli-2026",
+    title: "Was sich gerade in der Frauengesundheit verändert",
+    edition: "Juli 2026",
+    category: "Monatlicher Überblick",
+    date: "2026-07-21",
+    readingTime: 7,
+    excerpt:
+      "Der Bund startet einen Dialogprozess zu den Wechseljahren, Ärzt:innenverbände sprechen von der 'Zone of Chaos', und KI-Femtech erzielt dreifache Bewertungen: Was im Juli 2026 die Debatte um Frauengesundheit prägt.",
+  },
+  {
     slug: "mai-2026",
     title: "Was sich gerade in der Frauengesundheit verändert",
     edition: "Mai 2026",

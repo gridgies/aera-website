@@ -49,6 +49,7 @@ const D = {
   // Blog
   blogIndex:      gitDate("src/app/blog/page.tsx"),
   blogMai2026:    gitDate("src/app/blog/mai-2026/page.tsx"),
+  blogJuli2026:   gitDate("src/app/blog/juli-2026/page.tsx"),
   // Data-driven page groups — date reflects last content update to the data file
   conditions:   gitDate("src/data/conditions.ts"),
   symptoms:     gitDate("src/data/symptoms.ts"),
@@ -80,6 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/themen/glp1-pcos-wechseljahre`,     lastModified: D.glp1Pcos,    changeFrequency: "monthly", priority: 0.80 },
     // Blog
     { url: `${BASE_URL}/blog`,             lastModified: D.blogIndex,   changeFrequency: "weekly",  priority: 0.85 },
+    { url: `${BASE_URL}/blog/juli-2026`,   lastModified: D.blogJuli2026, changeFrequency: "monthly", priority: 0.80 },
     { url: `${BASE_URL}/blog/mai-2026`,    lastModified: D.blogMai2026, changeFrequency: "monthly", priority: 0.80 },
   ];
 
