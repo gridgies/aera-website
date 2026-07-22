@@ -8,7 +8,7 @@ const PAGE_URL = `${BASE_URL}/blog/juli-2026`;
 const DATE_PUBLISHED = "2026-07-21";
 
 export const metadata: Metadata = {
-  title: { absolute: "Was sich in der Frauengesundheit verändert – Juli 2026" },
+  title: { absolute: "Wechseljahre: Die Zone of Chaos erreicht die Politik" },
   description:
     "Der Bund startet einen Dialogprozess zu den Wechseljahren, Ärzt:innenverbände sprechen von der 'Zone of Chaos', und KI-Femtech erzielt Rekordbewertungen. Der Aera Health Newsletter für Juli 2026.",
   alternates: { canonical: "/blog/juli-2026" },
@@ -57,7 +57,7 @@ export default function BlogJuli2026Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLd(
           articleSchema({
-            headline: "Was sich in der Frauengesundheit verändert – Juli 2026",
+            headline: "Wechseljahre: Die Zone of Chaos erreicht die Politik",
             description:
               "Der Bund startet einen Dialogprozess zu den Wechseljahren, Ärzt:innenverbände sprechen von der 'Zone of Chaos', und KI-Femtech erzielt Rekordbewertungen. Der Aera Health Newsletter für Juli 2026.",
             url: PAGE_URL,
@@ -109,7 +109,7 @@ export default function BlogJuli2026Page() {
             <span className="text-xs text-on-surface-variant font-body">7 Min. Lesezeit</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-headline font-bold text-on-surface leading-tight mb-6">
-            Was sich gerade in der Frauengesundheit verändert
+            Wechseljahre: Die Zone of Chaos erreicht die Politik
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
             Jeden Monat fassen wir zusammen, was die Debatte bewegt: neue Forschung,

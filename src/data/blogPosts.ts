@@ -11,7 +11,7 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "juli-2026",
-    title: "Was sich gerade in der Frauengesundheit verändert",
+    title: "Wechseljahre: Die Zone of Chaos erreicht die Politik",
     edition: "Juli 2026",
     category: "Monatlicher Überblick",
     date: "2026-07-21",
