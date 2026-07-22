@@ -18,7 +18,7 @@ const HOME_FAQS = [
   {
     question: "Was ist Aera Health?",
     answer:
-      "Aera Health ist eine digitale Plattform, die Frauen dabei hilft, hormonelle Beschwerden wie Wechseljahre, Hashimoto und Schilddrüsenerkrankungen besser zu verstehen. Wir bieten evidenzbasierte Informationen, einen Symptom-Check und Zugang zu Expertinnen.",
+      "Aera Health ist eine digitale Plattform, die Frauen dabei hilft, hormonelle Beschwerden wie Wechseljahre, Hashimoto und Schilddrüsenerkrankungen besser zu verstehen. Wir bieten evidenzbasierte Informationen, einen Symptom-Check und eine KI-Begleiterin, die auf geprüften medizinischen Quellen aufbaut.",
   },
   {
     question: "Für wen ist Aera Health geeignet?",

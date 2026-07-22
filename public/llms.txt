@@ -26,7 +26,7 @@
 - [Perimenopause Blutungen](https://www.aerahealth.de/fragen/perimenopause-blutungen): Unregelmäßige Blutungen erkennen und einordnen
 - [Hormonersatztherapie Nebenwirkungen](https://www.aerahealth.de/fragen/hormonersatztherapie-nebenwirkungen): Aktuelle Datenlage, Nutzen-Risiko-Abwägung
 - [Östrogen Mangel Symptome](https://www.aerahealth.de/fragen/oestrogen-mangel-symptome): Erkennen und behandeln
-- [Alle Fragen](https://www.aerahealth.de/fragen): 73 häufig gestellte Fragen zur Frauengesundheit
+- [Alle Fragen](https://www.aerahealth.de/fragen): 76 häufig gestellte Fragen zur Frauengesundheit
 
 ## Wechseljahre nach Alter
 
@@ -44,7 +44,8 @@
 ## Tools & Ressourcen
 
 - [Symptom-Check](https://www.aerahealth.de/check): Personalisierte Analyse hormoneller Beschwerden (2 Minuten)
-- [Experten-Netzwerk](https://www.aerahealth.de/experten): Spezialistinnen für Wechseljahre, Hashimoto und Hormongesundheit
+- [Aera Companion](https://www.aerahealth.de/companion): KI-Begleiterin für Hormongesundheit, personalisiert auf das Symptomprofil, gegründet auf geprüften medizinischen Quellen
+- [Unsere Expertise](https://www.aerahealth.de/experten): Erklärt, warum Aera kein festes Ärzteteam beschäftigt und stattdessen auf KI und transparente Quellenarbeit setzt
 
 ## Methodik & Transparenz
 
@@ -54,4 +55,4 @@
 
 ## Medizinischer Hinweis
 
-Alle Inhalte auf aerahealth.de dienen zu Informationszwecken und ersetzen keine ärztliche Beratung oder Diagnose. Inhalte basieren auf aktuellen Leitlinien (AWMF, DGE, ATA, DGGG) und werden medizinisch geprüft.
+Alle Inhalte auf aerahealth.de dienen zu Informationszwecken und ersetzen keine ärztliche Beratung oder Diagnose. Aera Health beschäftigt kein festes Ärzteteam. Inhalte basieren auf Primärquellen (AWMF, DGE, ATA, DGGG, PubMed, Cochrane) und werden redaktionell gegen diese Quellen geprüft, nicht durch angestelltes medizinisches Fachpersonal.

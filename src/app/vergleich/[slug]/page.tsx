@@ -137,7 +137,7 @@ export default async function VergleichPage({ params }: Props) {
           <h1 className="text-4xl md:text-5xl font-headline font-bold text-on-surface leading-tight mb-8">
             {page.title}
           </h1>
-          <p className="text-xl text-on-surface-variant font-body leading-relaxed italic max-w-3xl">
+          <p className="text-xl text-on-surface-variant font-body leading-relaxed italic max-w-3xl speakable">
             {page.intro}
           </p>
         </header>

@@ -161,7 +161,7 @@ export default async function ConditionPage({ params }: Props) {
 
         {/* Pillar intro paragraph */}
         {pillar && (
-          <p className="text-base text-on-surface-variant font-body leading-relaxed mb-14 max-w-3xl">
+          <p className="text-base text-on-surface-variant font-body leading-relaxed mb-14 max-w-3xl speakable">
             {pillar.intro}
           </p>
         )}
