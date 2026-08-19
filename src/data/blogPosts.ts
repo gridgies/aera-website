@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "august-2026",
+    title: "Warum Frauen ihre Gesundheitsfragen lieber Reddit stellen als ihrer Ärztin",
+    edition: "August 2026",
+    category: "Monatlicher Überblick",
+    date: "2026-08-19",
+    readingTime: 7,
+    excerpt:
+      "Frauen-Subreddits wachsen im dreistelligen Bereich, GLP-1 wirkt weit über die Abnehmspritze hinaus, und Energie schlägt Gewicht als drängendstes Anliegen: Was im August 2026 die Debatte um Frauengesundheit prägt.",
+  },
+  {
     slug: "juli-2026",
     title: "Wechseljahre: Die Zone of Chaos erreicht die Politik",
     edition: "Juli 2026",
