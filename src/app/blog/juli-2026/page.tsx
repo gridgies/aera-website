@@ -36,7 +36,7 @@ const breadcrumbs = [
 const highlights = [
   "Bundesgesundheitsministerium startet offiziellen Dialogprozess zu den Wechseljahren",
   "„Zone of Chaos\": Der Begriff für die Perimenopause, den jetzt auch deutsche Ärzt:innenverbände nutzen",
-  "Warum 84 % der Frauen sich von Ärzt:innen nicht gehört fühlen — und was das mit KI-Tools zu tun hat",
+  "Warum 84 % der Frauen sich von Ärzt:innen nicht gehört fühlen, und was das mit KI-Tools zu tun hat",
   "KI-gestützte Femtech-Anbieter erzielen dreifache Bewertungen gegenüber klassischen Anbietern",
 ];
 
@@ -176,7 +176,7 @@ export default function BlogJuli2026Page() {
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
               Am 24. November 2025 startete das Bundesgesundheitsministerium den
-              „Dialogprozess Wechseljahre&quot; — gemeinsam mit Fraueninitiativen, der
+              „Dialogprozess Wechseljahre&quot;, gemeinsam mit Fraueninitiativen, der
               Selbstverwaltung, Fachgesellschaften, Wissenschaft und Sozialpartnern. Zentrale
               Fragen: Wie verbessern wir Aufklärung, Versorgung und den Umgang mit
               Wechseljahresbeschwerden am Arbeitsplatz?
@@ -185,7 +185,7 @@ export default function BlogJuli2026Page() {
               Zum diesjährigen Welthormontag veröffentlichten der Berufsverband der
               Frauenärztinnen und Frauenärzte (BVF) und die Deutsche Menopause Gesellschaft
               eine gemeinsame Stellungnahme mit einem bemerkenswerten Befund: Die
-              Wechseljahre seien „im öffentlichen Diskurs angekommen&quot; — doch vielen
+              Wechseljahre seien „im öffentlichen Diskurs angekommen&quot;. Doch vielen
               Frauen fehle weiterhin die Orientierung in der{" "}
               <strong>„Zone of Chaos&quot;</strong>, wie die US-Ärztin Dr. Mary Claire Haver
               die hormonellen Schwankungen der Perimenopause nennt. Der Begriff hat sich in
@@ -194,9 +194,9 @@ export default function BlogJuli2026Page() {
             <p>
               Was steckt hinter der Verunsicherung? Nicht ein Mangel an Informationen,
               sondern ein Zuviel an widersprüchlichen: Aus sozialen Medien, persönlichen
-              Erfahrungsberichten und uneinheitlichen Empfehlungen. Hartnäckige Mythen —
+              Erfahrungsberichten und uneinheitlichen Empfehlungen. Hartnäckige Mythen,
               etwa, dass Hormone grundsätzlich gefährlich seien oder Beschwerden einfach
-              „ausgehalten&quot; werden müssten — halten sich trotz besserer Studienlage.
+              „ausgehalten&quot; werden müssten, halten sich trotz besserer Studienlage.
               Genau das ist der Grund, warum wir bei Aera jede Aussage auf eine Leitlinie
               oder Studie zurückführen, statt Meinungen zu wiederholen.
             </p>
@@ -223,7 +223,7 @@ export default function BlogJuli2026Page() {
             <p>
               Eine aktuelle Auswertung mehrerer US-Branchenumfragen zeigt: 84 % der Frauen
               geben an, dass medizinisches Fachpersonal ihre Beschwerden nicht ausreichend
-              ernst nimmt. Bei der Generation Z ist die Konsequenz bereits messbar — sie holt
+              ernst nimmt. Bei der Generation Z ist die Konsequenz bereits messbar: Sie holt
               sich Gesundheitsinformationen doppelt so häufig von Creator:innen, Freund:innen
               und Online-Communities wie von medizinischen Fachpersonen.
             </p>
@@ -231,7 +231,7 @@ export default function BlogJuli2026Page() {
               Das ist kein Grund zur Beruhigung. Ungefilterte Informationen aus sozialen
               Medien sind Teil des Problems, das die „Zone of Chaos&quot; oben beschreibt.
               Aber der Vertrauensverlust ist real, und er erklärt, warum evidenzbasierte,
-              transparent belegte digitale Angebote gerade jetzt gebraucht werden — nicht als
+              transparent belegte digitale Angebote gerade jetzt gebraucht werden, nicht als
               Ersatz für ärztliche Behandlung, sondern als informierter erster Schritt davor.
             </p>
           </div>
@@ -241,7 +241,7 @@ export default function BlogJuli2026Page() {
               Warum Aera hier bewusst anders ansetzt
             </p>
             <p className="text-sm text-on-surface-variant font-body leading-relaxed">
-              Wir haben kein festes Ärzteteam — und sagen das offen, statt es zu
+              Wir haben kein festes Ärzteteam, und wir sagen das offen, statt es zu
               verschweigen. Statt dessen bauen wir auf KI, die ausschließlich auf geprüften
               Quellen wie AWMF-Leitlinien und PubMed-Studien basiert.{" "}
               <Link href="/experten" className="text-primary font-semibold hover:underline">
@@ -261,7 +261,7 @@ export default function BlogJuli2026Page() {
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
               Frauengesundheit erhält bis heute nur rund 6 % der privaten
-              Gesundheitsinvestitionen — obwohl Frauen etwa die Hälfte der Bevölkerung
+              Gesundheitsinvestitionen, obwohl Frauen etwa die Hälfte der Bevölkerung
               ausmachen. Gleichzeitig verschiebt sich, wohin das Kapital innerhalb dieses
               kleinen Anteils fließt: Femtech-Anbieter, die KI zur Personalisierung nutzen,
               erzielen aktuell etwa die dreifache Bewertung gegenüber Anbietern ohne
@@ -269,7 +269,7 @@ export default function BlogJuli2026Page() {
             </p>
             <p>
               Wechseljahre und hormonelle Gesundheit gelten dabei weiterhin als kleinere,
-              aber schnell wachsende Kategorie gegenüber Fertility-Tech — mit Schätzungen
+              aber schnell wachsende Kategorie gegenüber Fertility-Tech, mit Schätzungen
               von über 100 Milliarden US-Dollar ungenutztem Marktpotenzial bis 2030, wenn
               frauenspezifische Erkrankungen wie Osteoporose, Herz-Kreislauf-Risiken und
               Wechseljahresbeschwerden besser adressiert werden.
@@ -291,7 +291,7 @@ export default function BlogJuli2026Page() {
               strukturiert in den Blick, Ärzt:innenverbände geben der Verunsicherung einen
               Namen, und Kapital verschiebt sich zu Anbietern, die Technologie und
               Transparenz statt Meinungen anbieten. Frauengesundheit wird nicht mehr als
-              Randthema behandelt — weder politisch noch wirtschaftlich.
+              Randthema behandelt, weder politisch noch wirtschaftlich.
             </p>
             <p>
               Die Lücke zwischen dem, was die Forschung weiß, und dem, was Frauen an
@@ -353,7 +353,7 @@ export default function BlogJuli2026Page() {
           </h2>
           <p className="text-on-primary/80 mb-8 max-w-lg mx-auto font-body">
             Trag dich auf die Warteliste ein und erhalte unseren monatlichen Newsletter
-            zur Frauengesundheit — kostenlos, ohne Werbung.
+            zur Frauengesundheit, kostenlos und ohne Werbung.
           </p>
           <Link
             href="/check"

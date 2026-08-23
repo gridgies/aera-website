@@ -36,22 +36,22 @@ const SOURCES = [
     icon: "policy",
     items: [
       {
-        name: "AWMF – Arbeitsgemeinschaft der Wissenschaftlichen Medizinischen Fachgesellschaften",
+        name: "AWMF: Arbeitsgemeinschaft der Wissenschaftlichen Medizinischen Fachgesellschaften",
         description: "Deutsche medizinische Leitlinien-Datenbank. Maßgeblich für klinische Standards zu Menopause, Schilddrüsenerkrankungen und Autoimmunerkrankungen.",
         url: "https://www.awmf.org",
       },
       {
-        name: "DGGG – Deutsche Gesellschaft für Gynäkologie und Geburtshilfe",
+        name: "DGGG: Deutsche Gesellschaft für Gynäkologie und Geburtshilfe",
         description: "Leitlinien zur Hormontherapie (HRT) in den Wechseljahren, S3-Leitlinie Peri- und Postmenopause (2020).",
         url: "https://www.dggg.de",
       },
       {
-        name: "DGE – Deutsche Gesellschaft für Endokrinologie",
+        name: "DGE: Deutsche Gesellschaft für Endokrinologie",
         description: "Fachgesellschaft für Schilddrüsenerkrankungen, Hashimoto und hormonelle Störungen.",
         url: "https://www.endokrinologie.net",
       },
       {
-        name: "ACOG – American College of Obstetricians and Gynecologists",
+        name: "ACOG: American College of Obstetricians and Gynecologists",
         description: "Internationale Leitlinien zu PMS/PMDD-Diagnostik und Lutealphase-Defizit.",
         url: "https://www.acog.org",
       },
@@ -68,7 +68,7 @@ const SOURCES = [
       },
       {
         name: "Cochrane Library",
-        description: "Systematische Reviews und Meta-Analysen – genutzt für Bewertungen von Interventionen (z.B. Selen bei Hashimoto, Phytoöstrogene bei Menopause).",
+        description: "Systematische Reviews und Meta-Analysen, genutzt für Bewertungen von Interventionen (z.B. Selen bei Hashimoto, Phytoöstrogene bei Menopause).",
         url: "https://www.cochranelibrary.com",
       },
       {
@@ -83,12 +83,12 @@ const SOURCES = [
     icon: "analytics",
     items: [
       {
-        name: "MENQOL – Menopause-Specific Quality of Life Questionnaire",
+        name: "MENQOL: Menopause-Specific Quality of Life Questionnaire",
         description: "Validierter klinischer Fragebogen (Hilditch et al.) zur Erfassung menopausaler Symptome. Grundlage des Perimenopause-Clusters im Symptom-Check.",
         url: "https://pubmed.ncbi.nlm.nih.gov/8624666/",
       },
       {
-        name: "STRAW+10 – Staging of Reproductive Aging Workshop",
+        name: "STRAW+10: Staging of Reproductive Aging Workshop",
         description: "Internationales Staging-System für reproduktives Altern; genutzt zur Einordnung von Perimenopause-Phasen.",
         url: "https://pubmed.ncbi.nlm.nih.gov/22154873/",
       },

@@ -9,19 +9,19 @@ const PAGE_URL = `${BASE_URL}/schilddruese/werte`;
 export const metadata: Metadata = {
   title: { absolute: "Schilddrüsenwerte verstehen: TSH, fT3 & fT4 erklärt (2026)" },
   description:
-    "fT3, fT4, TPO-Antikörper und TSH: Schilddrüsenwerte verständlich erklärt – Unterschied Labor-Normalwert vs. optimaler Zielbereich, Ursachen für schlechte Konversion und wann zum Arzt.",
+    "fT3, fT4, TPO-Antikörper und TSH: Schilddrüsenwerte verständlich erklärt. Unterschied Labor-Normalwert vs. optimaler Zielbereich, Ursachen für schlechte Konversion und wann zum Arzt.",
   alternates: { canonical: "/schilddruese/werte" },
   openGraph: {
     title: "Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper erklärt",
     description:
-      "fT3, fT4, TPO-Antikörper & TSH: Schilddrüsenwerte verständlich erklärt – Normalwert vs. optimaler Zielbereich, schlechte Konversion & wann zum Arzt.",
+      "fT3, fT4, TPO-Antikörper & TSH: Schilddrüsenwerte verständlich erklärt. Normalwert vs. optimaler Zielbereich, schlechte Konversion & wann zum Arzt.",
     url: PAGE_URL,
     images: [{ url: ogUrl("Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper", "fT3, fT4, TPO-Antikörper & TSH: Normalwert vs. optimaler Zielbereich erklärt."), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper erklärt",
-    description: "fT3, fT4, TPO-Antikörper & TSH: Schilddrüsenwerte verständlich erklärt – Normalwert vs. optimaler Zielbereich, schlechte Konversion & wann zum Arzt.",
+    description: "fT3, fT4, TPO-Antikörper & TSH: Schilddrüsenwerte verständlich erklärt. Normalwert vs. optimaler Zielbereich, schlechte Konversion & wann zum Arzt.",
     images: [ogUrl("Schilddrüsenwerte verstehen: fT3, fT4, TSH & Antikörper", "fT3, fT4, TPO-Antikörper & TSH: Normalwert vs. optimaler Zielbereich erklärt.")],
   },
 };
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Was ist ein normaler TSH-Wert?",
     answer:
-      "Der laborübliche Referenzbereich liegt zwischen 0,4 und 4,0 mU/l. Viele Schilddrüsenspezialisten sehen jedoch einen optimalen Bereich von 1,0–2,5 mU/l als günstiger an – besonders bei Beschwerden oder Hashimoto. Ein TSH über 2,5 mU/l in der Frühschwangerschaft gilt als behandlungsbedürftig.",
+      "Der laborübliche Referenzbereich liegt zwischen 0,4 und 4,0 mU/l. Viele Schilddrüsenspezialisten sehen jedoch einen optimalen Bereich von 1,0–2,5 mU/l als günstiger an, besonders bei Beschwerden oder Hashimoto. Ein TSH über 2,5 mU/l in der Frühschwangerschaft gilt als behandlungsbedürftig.",
   },
   {
     question: "Wann sollte fT3 und fT4 gemessen werden?",
@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "Was bedeuten erhöhte TPO-Antikörper?",
     answer:
-      "TPO-Antikörper (Anti-TPO) richten sich gegen das Enzym Thyreoperoxidase in der Schilddrüse. Erhöhte Werte deuten auf eine Autoimmun-Schilddrüsenerkrankung hin – meistens Hashimoto Thyreoiditis. Auch ohne Symptome und bei normalem TSH sollte der Befund regelmäßig kontrolliert werden.",
+      "TPO-Antikörper (Anti-TPO) richten sich gegen das Enzym Thyreoperoxidase in der Schilddrüse. Erhöhte Werte deuten auf eine Autoimmun-Schilddrüsenerkrankung hin, meistens Hashimoto Thyreoiditis. Auch ohne Symptome und bei normalem TSH sollte der Befund regelmäßig kontrolliert werden.",
   },
   {
     question: "Kann ich trotz normalen Laborwerten eine Schilddrüsenunterfunktion haben?",
@@ -75,7 +75,7 @@ export default function SchilddrueseWertePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema(breadcrumbs))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(medicalWebPageSchema({
-        name: "Schilddrüsenwerte verstehen: TSH, fT3, fT4 – Tabelle & Normalwerte",
+        name: "Schilddrüsenwerte verstehen: TSH, fT3, fT4 (Tabelle & Normalwerte)",
         description: "TSH, freies T3, freies T4, TPO-Antikörper: Was bedeuten Ihre Schilddrüsenwerte? Normalwerte, optimale Bereiche und wann eine Behandlung sinnvoll ist.",
         url: PAGE_URL,
         dateModified: today,
@@ -102,7 +102,7 @@ export default function SchilddrueseWertePage() {
             </h1>
             <p className="text-lg text-on-surface-variant font-body leading-relaxed mb-6">
               Ein einzelner TSH-Wert im Normbereich schließt eine Schilddrüsenstörung nicht aus. Erfahren Sie,
-              was die verschiedenen Laborwerte bedeuten, was „optimal" von „normal" unterscheidet –
+              was die verschiedenen Laborwerte bedeuten, was „optimal" von „normal" unterscheidet,
               und wann weitere Tests sinnvoll sind.
             </p>
             <div className="flex items-center gap-3 text-sm text-on-surface-variant">
@@ -126,11 +126,11 @@ export default function SchilddrueseWertePage() {
             <ul className="space-y-2 text-on-surface font-body text-sm">
               <li className="flex items-start gap-2">
                 <span className="material-symbols-outlined text-base text-primary mt-0.5">check_circle</span>
-                <span>TSH ist der wichtigste Screeningwert – aber nicht der einzige</span>
+                <span>TSH ist der wichtigste Screeningwert, aber nicht der einzige</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="material-symbols-outlined text-base text-primary mt-0.5">check_circle</span>
-                <span>fT3 ist das aktive Hormon – bei Beschwerden trotz normalem TSH unbedingt messen lassen</span>
+                <span>fT3 ist das aktive Hormon, bei Beschwerden trotz normalem TSH unbedingt messen lassen</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="material-symbols-outlined text-base text-primary mt-0.5">check_circle</span>
@@ -151,7 +151,7 @@ export default function SchilddrueseWertePage() {
             <p className="text-on-surface-variant font-body leading-relaxed mb-6">
               Das Thyreoidea-stimulierende Hormon (TSH) wird von der Hirnanhangsdrüse (Hypophyse) produziert
               und regelt, wie viel T3 und T4 die Schilddrüse ausschütten soll. Ein hoher TSH-Wert bedeutet:
-              Die Hypophyse schlägt Alarm und fordert mehr Schilddrüsenhormon an – ein Zeichen für eine
+              Die Hypophyse schlägt Alarm und fordert mehr Schilddrüsenhormon an, ein Zeichen für eine
               Unterfunktion. Ein niedriger TSH deutet auf eine Überfunktion hin.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
@@ -186,7 +186,7 @@ export default function SchilddrueseWertePage() {
             <p className="text-on-surface-variant font-body leading-relaxed mb-6">
               Die Schilddrüse produziert hauptsächlich T4 (Thyroxin) und eine kleinere Menge T3
               (Trijodthyronin). T4 ist eine Art Speicherform und wird in den Körperzellen in das
-              aktive T3 umgewandelt. Nur das „freie" (ungebundene) Hormon kann in Zellen wirken –
+              aktive T3 umgewandelt. Nur das „freie" (ungebundene) Hormon kann in Zellen wirken,
               daher sind fT3 und fT4 aussagekräftiger als die Gesamthormonwerte.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -211,7 +211,7 @@ export default function SchilddrueseWertePage() {
               <strong className="text-amber-800 dark:text-amber-300">Konversionsstörung:</strong>{" "}
               <span className="text-amber-900 dark:text-amber-200">
                 Bei Hashimoto, chronischem Stress, Selenmangel oder Lebererkrankungen kann die
-                Umwandlung von T4 zu T3 gestört sein. Dann sind fT4 normal, fT3 aber niedrig –
+                Umwandlung von T4 zu T3 gestört sein. Dann sind fT4 normal, fT3 aber niedrig,
                 und Betroffene leiden trotz „normaler" Werte unter Unterfunktionssymptomen.
               </span>
             </div>

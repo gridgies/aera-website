@@ -9,7 +9,7 @@ const BASE_URL = "https://www.aerahealth.de";
 export const metadata: Metadata = {
   title: { absolute: "Blog – Monatliche Einblicke in die Frauengesundheit" },
   description:
-    "Aktuelle Forschung, Trends und Einordnungen zu Hormonen, Menopause, Femtech und hormoneller Gesundheit – jeden Monat von der Aera Health Redaktion.",
+    "Aktuelle Forschung, Trends und Einordnungen zu Hormonen, Menopause, Femtech und hormoneller Gesundheit, jeden Monat von der Aera Health Redaktion.",
   alternates: { canonical: "/blog" },
   openGraph: {
     title: "Aera Health Blog – Frauengesundheit im Überblick",
@@ -60,7 +60,7 @@ export default function BlogIndexPage() {
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed">
             Jeden Monat fassen wir zusammen, was sich in Forschung, Medizin und öffentlicher
-            Debatte rund um Frauengesundheit bewegt — kompakt, eingeordnet, auf das
+            Debatte rund um Frauengesundheit bewegt: kompakt, eingeordnet, auf das
             Wesentliche reduziert.
           </p>
         </header>

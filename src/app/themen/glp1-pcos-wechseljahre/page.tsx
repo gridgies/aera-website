@@ -9,20 +9,20 @@ const PAGE_URL = `${BASE_URL}/themen/glp1-pcos-wechseljahre`;
 export const metadata: Metadata = {
   title: { absolute: "GLP-1 bei PCOS und Wechseljahren: Was die Forschung 2026 sagt" },
   description:
-    "Ozempic, Semaglutid & Co. bei PCOS und Wechseljahren: Wie GLP-1-Agonisten mit weiblichen Hormonen interagieren, was die Forschung zeigt – und wichtige Einschränkungen.",
+    "Ozempic, Semaglutid & Co. bei PCOS und Wechseljahren: Wie GLP-1-Agonisten mit weiblichen Hormonen interagieren, was die Forschung zeigt, und wichtige Einschränkungen.",
   alternates: { canonical: "/themen/glp1-pcos-wechseljahre" },
   openGraph: {
     title: "GLP-1 bei PCOS und Wechseljahren: Ozempic & Hormone 2026",
     description:
-      "Wie Semaglutid (Ozempic/Wegovy) die Insulinsensitivität bei PCOS verbessert, was in den Wechseljahren bekannt ist – und für wen GLP-1 nicht geeignet ist.",
+      "Wie Semaglutid (Ozempic/Wegovy) die Insulinsensitivität bei PCOS verbessert, was in den Wechseljahren bekannt ist, und für wen GLP-1 nicht geeignet ist.",
     url: PAGE_URL,
-    images: [{ url: ogUrl("GLP-1 bei PCOS und Wechseljahren: Ozempic & Hormone 2026", "Wie Semaglutid die Insulinsensitivität bei PCOS verbessert – und für wen GLP-1 nicht geeignet ist"), width: 1200, height: 630 }],
+    images: [{ url: ogUrl("GLP-1 bei PCOS und Wechseljahren: Ozempic & Hormone 2026", "Wie Semaglutid die Insulinsensitivität bei PCOS verbessert, und für wen GLP-1 nicht geeignet ist"), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "GLP-1 bei PCOS und Wechseljahren: Ozempic & Hormone 2026",
-    description: "Wie Semaglutid (Ozempic/Wegovy) die Insulinsensitivität bei PCOS verbessert, was in den Wechseljahren bekannt ist – und für wen GLP-1 nicht geeignet ist.",
-    images: [ogUrl("GLP-1 bei PCOS und Wechseljahren: Ozempic & Hormone 2026", "Wie Semaglutid die Insulinsensitivität bei PCOS verbessert – und für wen GLP-1 nicht geeignet ist")],
+    description: "Wie Semaglutid (Ozempic/Wegovy) die Insulinsensitivität bei PCOS verbessert, was in den Wechseljahren bekannt ist, und für wen GLP-1 nicht geeignet ist.",
+    images: [ogUrl("GLP-1 bei PCOS und Wechseljahren: Ozempic & Hormone 2026", "Wie Semaglutid die Insulinsensitivität bei PCOS verbessert, und für wen GLP-1 nicht geeignet ist")],
   },
 };
 
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Hilft Ozempic bei PCOS?",
     answer:
-      "Ja – mit Einschränkungen. GLP-1-Agonisten wie Semaglutid (Ozempic, Wegovy) verbessern nachweislich die Insulinsensitivität, was bei PCOS-Patientinnen mit Insulin-Resistenz der wichtigste Treiber der Hormonentgleisung ist. Reduziertes Insulin senkt die Androgenproduktion in den Eierstöcken, was Akne, übermäßige Behaarung und Zyklusstörungen verbessern kann. GLP-1 ist jedoch in Deutschland für PCOS nicht spezifisch zugelassen – eine Off-Label-Verschreibung ist möglich, erfordert aber individuelle ärztliche Abwägung.",
+      "Ja, mit Einschränkungen. GLP-1-Agonisten wie Semaglutid (Ozempic, Wegovy) verbessern nachweislich die Insulinsensitivität, was bei PCOS-Patientinnen mit Insulin-Resistenz der wichtigste Treiber der Hormonentgleisung ist. Reduziertes Insulin senkt die Androgenproduktion in den Eierstöcken, was Akne, übermäßige Behaarung und Zyklusstörungen verbessern kann. GLP-1 ist jedoch in Deutschland für PCOS nicht spezifisch zugelassen. Eine Off-Label-Verschreibung ist möglich, erfordert aber individuelle ärztliche Abwägung.",
   },
   {
     question: "Kann ich GLP-1 in den Wechseljahren nehmen?",
@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "Beeinflusst Semaglutid Östrogen oder Progesteron direkt?",
     answer:
-      "Es gibt keinen direkten Beweis, dass GLP-1-Agonisten Östrogen- oder Progesteron-Spiegel direkt verändern. Der Effekt ist indirekt: Durch verbesserte Insulinsensitivität sinkt der Insulinspiegel, was die Androgenproduktion in den Eierstöcken reduziert und über die Aromatase die Östrogenbalance günstig beeinflussen kann. Adipositas-Reduktion (ein Effekt von GLP-1) senkt peripher produziertes Östrogen im Fettgewebe. GLP-1-Rezeptoren existieren auch im Hypothalamus und können dort das Hormonregelzentrum beeinflussen – die Forschung dazu ist noch früh.",
+      "Es gibt keinen direkten Beweis, dass GLP-1-Agonisten Östrogen- oder Progesteron-Spiegel direkt verändern. Der Effekt ist indirekt: Durch verbesserte Insulinsensitivität sinkt der Insulinspiegel, was die Androgenproduktion in den Eierstöcken reduziert und über die Aromatase die Östrogenbalance günstig beeinflussen kann. Adipositas-Reduktion (ein Effekt von GLP-1) senkt peripher produziertes Östrogen im Fettgewebe. GLP-1-Rezeptoren existieren auch im Hypothalamus und können dort das Hormonregelzentrum beeinflussen. Die Forschung dazu ist noch früh.",
   },
   {
     question: "Welche GLP-1-Medikamente sind in Deutschland zugelassen?",
@@ -50,12 +50,12 @@ const faqs = [
   {
     question: "Kann ich GLP-1 und Hormonersatztherapie gleichzeitig nehmen?",
     answer:
-      "Es gibt keine bekannten klinisch relevanten Wechselwirkungen zwischen GLP-1-Agonisten und HRT (Östradiol, Progesteron). Beide können grundsätzlich kombiniert werden, wenn jeweils eine medizinische Indikation besteht. Da GLP-1 die Magenentleerung verlangsamt, kann die orale Einnahme von Hormontabletten geringfügig beeinflusst werden – transdermale HRT (Pflaster, Gel) umgeht diesen Effekt vollständig. Spreche beide Therapien offen mit deiner Ärztin ab.",
+      "Es gibt keine bekannten klinisch relevanten Wechselwirkungen zwischen GLP-1-Agonisten und HRT (Östradiol, Progesteron). Beide können grundsätzlich kombiniert werden, wenn jeweils eine medizinische Indikation besteht. Da GLP-1 die Magenentleerung verlangsamt, kann die orale Einnahme von Hormontabletten geringfügig beeinflusst werden. Transdermale HRT (Pflaster, Gel) umgeht diesen Effekt vollständig. Spreche beide Therapien offen mit deiner Ärztin ab.",
   },
   {
     question: "Wer sollte GLP-1-Medikamente NICHT nehmen?",
     answer:
-      "Kontraindikationen für GLP-1-Agonisten: Medulläres Schilddrüsenkarzinom in der Vorgeschichte oder familiären Belastung (schwarze Box-Warnung), Multiple Endokrine Neoplasie Typ 2 (MEN 2), schwere Niereninsuffizienz (je nach Präparat), Pankreatitis in der Vorgeschichte (relative Kontraindikation), Schwangerschaft und Stillzeit. Wichtig: GLP-1 kann bei Frauen mit PCOS die Fruchtbarkeit verbessern – zuverlässige Kontrazeption während der Einnahme ist essenziell für Frauen ohne Kinderwunsch.",
+      "Kontraindikationen für GLP-1-Agonisten: Medulläres Schilddrüsenkarzinom in der Vorgeschichte oder familiären Belastung (schwarze Box-Warnung), Multiple Endokrine Neoplasie Typ 2 (MEN 2), schwere Niereninsuffizienz (je nach Präparat), Pankreatitis in der Vorgeschichte (relative Kontraindikation), Schwangerschaft und Stillzeit. Wichtig: GLP-1 kann bei Frauen mit PCOS die Fruchtbarkeit verbessern. Zuverlässige Kontrazeption während der Einnahme ist essenziell für Frauen ohne Kinderwunsch.",
   },
   {
     question: "Was sind die häufigsten Nebenwirkungen von GLP-1 bei Frauen?",
@@ -110,7 +110,7 @@ export default function Glp1PcosWechseljahre() {
             GLP-1 bei PCOS und Wechseljahren: Was die Forschung 2026 wirklich sagt
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
-            Ozempic und Wegovy sind aus Gewichtsdebatten kaum wegzudenken. Doch was weiß die Forschung über GLP-1-Agonisten bei hormonellen Störungen wie PCOS und Perimenopause – und für wen kommen sie überhaupt infrage?
+            Ozempic und Wegovy sind aus Gewichtsdebatten kaum wegzudenken. Doch was weiß die Forschung über GLP-1-Agonisten bei hormonellen Störungen wie PCOS und Perimenopause, und für wen kommen sie überhaupt infrage?
           </p>
         </header>
 
@@ -121,7 +121,7 @@ export default function Glp1PcosWechseljahre() {
             <div>
               <p className="font-bold text-error text-sm mb-1">Wichtiger Hinweis</p>
               <p className="text-on-surface text-sm font-body leading-relaxed">
-                GLP-1-Agonisten sind in Deutschland ausschließlich für Typ-2-Diabetes (Ozempic) und Adipositas (Wegovy) zugelassen, nicht für PCOS oder Wechseljahresbeschwerden. Jede Anwendung außerhalb dieser Indikationen ist Off-Label und erfordert sorgfältige ärztliche Abwägung. Dieser Artikel informiert über die aktuelle Studienlage – er ist keine Empfehlung zur Selbstmedikation.
+                GLP-1-Agonisten sind in Deutschland ausschließlich für Typ-2-Diabetes (Ozempic) und Adipositas (Wegovy) zugelassen, nicht für PCOS oder Wechseljahresbeschwerden. Jede Anwendung außerhalb dieser Indikationen ist Off-Label und erfordert sorgfältige ärztliche Abwägung. Dieser Artikel informiert über die aktuelle Studienlage. Er ist keine Empfehlung zur Selbstmedikation.
               </p>
             </div>
           </div>
@@ -141,11 +141,11 @@ export default function Glp1PcosWechseljahre() {
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
-              GLP-1 ist verschreibungspflichtig und keine Selbstmedikation – Off-Label-Anwendung nur mit Ärztin
+              GLP-1 ist verschreibungspflichtig und keine Selbstmedikation: Off-Label-Anwendung nur mit Ärztin
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
-              GLP-1 kann die Fruchtbarkeit bei PCOS verbessern – sichere Verhütung essenziell
+              GLP-1 kann die Fruchtbarkeit bei PCOS verbessern: sichere Verhütung essenziell
             </li>
           </ul>
         </div>
@@ -163,7 +163,7 @@ export default function Glp1PcosWechseljahre() {
               GLP-1-Agonisten imitieren dieses Hormon und verlängern seine Wirkung dramatisch: Semaglutid (Wirkstoff in Ozempic und Wegovy) wirkt beispielsweise eine ganze Woche nach einer einzigen Injektion. Das erklärt sowohl die starke Blutzuckersenkung als auch die Gewichtsabnahme (durchschnittlich 10–15 % des Körpergewichts in Studien).
             </p>
             <p>
-              GLP-1-Rezeptoren sind nicht nur im Pankreas zu finden – sie sitzen auch im Hypothalamus (Hormonregelzentrum), im Darm, im Herzen und in Eierstöcken. Das erklärt das wachsende Interesse an GLP-1 bei hormonellen Frauenerkrankungen.
+              GLP-1-Rezeptoren sind nicht nur im Pankreas zu finden. Sie sitzen auch im Hypothalamus (Hormonregelzentrum), im Darm, im Herzen und in Eierstöcken. Das erklärt das wachsende Interesse an GLP-1 bei hormonellen Frauenerkrankungen.
             </p>
           </div>
         </section>
@@ -175,7 +175,7 @@ export default function Glp1PcosWechseljahre() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              Bei bis zu 70 % der Frauen mit <Link href="/pcos" className="text-primary hover:underline">PCOS</Link> liegt eine Insulin-Resistenz vor – unabhängig vom Körpergewicht. Erhöhtes Insulin stimuliert die Eierstöcke zur Überproduktion von Androgenen (Testosteron, DHEA-S), was typische PCOS-Symptome auslöst:
+              Bei bis zu 70 % der Frauen mit <Link href="/pcos" className="text-primary hover:underline">PCOS</Link> liegt eine Insulin-Resistenz vor, unabhängig vom Körpergewicht. Erhöhtes Insulin stimuliert die Eierstöcke zur Überproduktion von Androgenen (Testosteron, DHEA-S), was typische PCOS-Symptome auslöst:
             </p>
             <ul className="space-y-1 text-sm">
               <li className="flex gap-2">
@@ -231,7 +231,7 @@ export default function Glp1PcosWechseljahre() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              In den Wechseljahren verändern sich Stoffwechsel und Körperzusammensetzung grundlegend: Die Insulinsensitivität nimmt ab, Bauchfett nimmt zu, das kardiovaskuläre Risiko steigt. Östrogen hat eine insulinsensibilisierende Wirkung – wenn es sinkt, reagiert der Körper mit erhöhter Insulin-Resistenz, selbst bei Frauen ohne Übergewicht.
+              In den Wechseljahren verändern sich Stoffwechsel und Körperzusammensetzung grundlegend: Die Insulinsensitivität nimmt ab, Bauchfett nimmt zu, das kardiovaskuläre Risiko steigt. Östrogen hat eine insulinsensibilisierende Wirkung. Wenn es sinkt, reagiert der Körper mit erhöhter Insulin-Resistenz, selbst bei Frauen ohne Übergewicht.
             </p>
             <p>
               Hier bietet GLP-1 theoretisch und in ersten Studien einen Ansatzpunkt:
@@ -243,7 +243,7 @@ export default function Glp1PcosWechseljahre() {
               {
                 icon: "monitor_heart",
                 titel: "Kardiometabolischer Schutz",
-                text: "GLP-1 senkt Blutdruck, LDL-Cholesterin und Entzündungsmarker – alles Risikofaktoren, die in der Menopause ansteigen. Große kardiovaskuläre Endpunktstudien (SUSTAIN-6, LEADER) zeigen 20–26 % Reduktion kardiovaskulärer Ereignisse.",
+                text: "GLP-1 senkt Blutdruck, LDL-Cholesterin und Entzündungsmarker, alles Risikofaktoren, die in der Menopause ansteigen. Große kardiovaskuläre Endpunktstudien (SUSTAIN-6, LEADER) zeigen 20–26 % Reduktion kardiovaskulärer Ereignisse.",
               },
               {
                 icon: "scale",
@@ -253,7 +253,7 @@ export default function Glp1PcosWechseljahre() {
               {
                 icon: "psychology",
                 titel: "Darm-Hirn-Achse",
-                text: "GLP-1-Rezeptoren im Hypothalamus beeinflussen Thermoregulation – es gibt erste Hinweise, dass GLP-1 Hitzewallungen reduzieren könnte. Klinische Studien dazu laufen.",
+                text: "GLP-1-Rezeptoren im Hypothalamus beeinflussen Thermoregulation. Es gibt erste Hinweise, dass GLP-1 Hitzewallungen reduzieren könnte. Klinische Studien dazu laufen.",
               },
               {
                 icon: "science",
@@ -274,7 +274,7 @@ export default function Glp1PcosWechseljahre() {
           <div className="bg-amber-50 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800 rounded-xl p-5 text-sm font-body">
             <p className="font-bold text-amber-900 dark:text-amber-200 mb-1">Klare Einschränkung</p>
             <p className="text-amber-800 dark:text-amber-300">
-              Spezifische GLP-1-Studien für Perimenopause-Symptome (Hitzewallungen, Schlafstörungen) sind noch rar. Die meisten Effekte wurden in Studien beobachtet, die auf Diabetes oder Adipositas fokussiert waren – mit menopausalen Frauen als Teilgruppe. GLP-1 ist kein Ersatz für HRT bei Wechseljahresbeschwerden.
+              Spezifische GLP-1-Studien für Perimenopause-Symptome (Hitzewallungen, Schlafstörungen) sind noch rar. Die meisten Effekte wurden in Studien beobachtet, die auf Diabetes oder Adipositas fokussiert waren, mit menopausalen Frauen als Teilgruppe. GLP-1 ist kein Ersatz für HRT bei Wechseljahresbeschwerden.
             </p>
           </div>
         </section>
@@ -306,11 +306,11 @@ export default function Glp1PcosWechseljahre() {
           <h2 id="verwandt-heading" className="text-xl font-headline font-bold mb-6">Verwandte Themen</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
-              { href: "/pcos", label: "PCOS – Polyzystisches Ovarialsyndrom", desc: "Symptome, Diagnose und alle Behandlungsoptionen" },
+              { href: "/pcos", label: "PCOS: Polyzystisches Ovarialsyndrom", desc: "Symptome, Diagnose und alle Behandlungsoptionen" },
               { href: "/fragen/pcos-ernaehrung-tipps", label: "PCOS Ernährung", desc: "Was bei Insulin-Resistenz wirklich hilft" },
               { href: "/fragen/insulin-resistenz-symptome", label: "Insulin-Resistenz Symptome", desc: "Wie du Insulin-Resistenz erkennst" },
               { href: "/menopause", label: "Menopause & Perimenopause", desc: "Hormonelle Veränderungen im Überblick" },
-              { href: "/themen/hormonersatztherapie-2026", label: "Hormonersatztherapie 2026", desc: "Aktueller Stand zu HRT – was hat sich geändert?" },
+              { href: "/themen/hormonersatztherapie-2026", label: "Hormonersatztherapie 2026", desc: "Aktueller Stand zu HRT: was hat sich geändert?" },
               { href: "/hormone/gewichtszunahme", label: "Gewichtszunahme durch Hormone", desc: "Warum Hormone Körpergewicht beeinflussen" },
             ].map(({ href, label, desc }) => (
               <Link key={href} href={href} className="block bg-surface-container rounded-xl p-5 border border-outline-variant/10 hover:border-primary/30 transition-colors">
@@ -327,7 +327,7 @@ export default function Glp1PcosWechseljahre() {
             Unsicher, welche Hormone hinter deinen Beschwerden stecken?
           </h2>
           <p className="text-on-primary/80 mb-8 max-w-lg mx-auto font-body">
-            Mach unseren 2-Minuten-Symptom-Check – als Vorbereitung auf das Gespräch mit deiner Ärztin.
+            Mach unseren 2-Minuten-Symptom-Check, als Vorbereitung auf das Gespräch mit deiner Ärztin.
           </p>
           <Link
             href="/check"

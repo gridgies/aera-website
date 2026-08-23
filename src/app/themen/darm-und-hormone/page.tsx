@@ -9,7 +9,7 @@ const PAGE_URL = `${BASE_URL}/themen/darm-und-hormone`;
 export const metadata: Metadata = {
   title: { absolute: "Darm und Hormone 2026: Wie das Mikrobiom Wechseljahre beeinflusst" },
   description:
-    "Dein Darm produziert und reguliert Östrogen. Wie das Östrobolom funktioniert, was Perimenopause mit dem Mikrobiom macht – und was du konkret tun kannst.",
+    "Dein Darm produziert und reguliert Östrogen. Wie das Östrobolom funktioniert, was Perimenopause mit dem Mikrobiom macht, und was du konkret tun kannst.",
   alternates: { canonical: "/themen/darm-und-hormone" },
   openGraph: {
     title: "Darm und Hormone: Das Mikrobiom in den Wechseljahren",
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Wie beeinflusst der Darm die Hormonproduktion?",
     answer:
-      "Der Darm produziert keine Hormone direkt, aber er reguliert, wie viel Östrogen im Blut zirkuliert. Im Dickdarm befinden sich Bakterien (das sogenannte Östrobolom), die ein Enzym namens Beta-Glucuronidase produzieren. Dieses Enzym macht konjugiertes – also zur Ausscheidung vorbereitetes – Östrogen wieder aktiv, sodass es in den Blutkreislauf zurückgesogen wird. Ist das Östrobolom aus dem Gleichgewicht, sinkt der zirkulierende Östrogenspiegel, was Wechseljahresbeschwerden verschlimmert.",
+      "Der Darm produziert keine Hormone direkt, aber er reguliert, wie viel Östrogen im Blut zirkuliert. Im Dickdarm befinden sich Bakterien (das sogenannte Östrobolom), die ein Enzym namens Beta-Glucuronidase produzieren. Dieses Enzym macht konjugiertes, also zur Ausscheidung vorbereitetes, Östrogen wieder aktiv, sodass es in den Blutkreislauf zurückgesogen wird. Ist das Östrobolom aus dem Gleichgewicht, sinkt der zirkulierende Östrogenspiegel, was Wechseljahresbeschwerden verschlimmert.",
   },
   {
     question: "Was ist das Östrobolom?",
@@ -50,12 +50,12 @@ const faqs = [
   {
     question: "Hilft Darmgesundheit bei Hitzewallungen?",
     answer:
-      "Ja – indirekt, aber messbar. Ein intaktes Östrobolom stabilisiert den zirkulierenden Östrogenspiegel, was die Frequenz und Intensität von Hitzewallungen reduziert. Darüber hinaus produzieren Darmbakterien kurzkettige Fettsäuren (SCFA), die entzündungshemmend wirken und den Hypothalamus – das Thermoregulationszentrum – stabilisieren. Eine 2026 in Frontiers in Endocrinology veröffentlichte Studie fand, dass Frauen mit höherer Mikrobiom-Diversität seltener über schwere Hitzewallungen berichteten.",
+      "Ja, indirekt, aber messbar. Ein intaktes Östrobolom stabilisiert den zirkulierenden Östrogenspiegel, was die Frequenz und Intensität von Hitzewallungen reduziert. Darüber hinaus produzieren Darmbakterien kurzkettige Fettsäuren (SCFA), die entzündungshemmend wirken und den Hypothalamus, das Thermoregulationszentrum, stabilisieren. Eine 2026 in Frontiers in Endocrinology veröffentlichte Studie fand, dass Frauen mit höherer Mikrobiom-Diversität seltener über schwere Hitzewallungen berichteten.",
   },
   {
     question: "Kann ich mit Ernährung meine Hormone regulieren?",
     answer:
-      "Direkt über Ernährung lässt sich der Hormonspiegel nicht präzise steuern – aber du kannst das Östrobolom und damit die Östrogenrückgewinnung gezielt unterstützen. Ballaststoffreiche Ernährung (Gemüse, Hülsenfrüchte, Vollkorn) fördert protektive Darmbakterien. Phytoöstrogene aus Leinsamen, Tofu und Hülsenfrüchten binden schwach an Östrogenrezeptoren und können milde östrogenähnliche Effekte haben. Fermentierte Lebensmittel erhöhen die Mikrobiom-Diversität direkt. Zuckerarme Ernährung hemmt das Wachstum entzündlicher Bakterien.",
+      "Direkt über Ernährung lässt sich der Hormonspiegel nicht präzise steuern, aber du kannst das Östrobolom und damit die Östrogenrückgewinnung gezielt unterstützen. Ballaststoffreiche Ernährung (Gemüse, Hülsenfrüchte, Vollkorn) fördert protektive Darmbakterien. Phytoöstrogene aus Leinsamen, Tofu und Hülsenfrüchten binden schwach an Östrogenrezeptoren und können milde östrogenähnliche Effekte haben. Fermentierte Lebensmittel erhöhen die Mikrobiom-Diversität direkt. Zuckerarme Ernährung hemmt das Wachstum entzündlicher Bakterien.",
   },
   {
     question: "Was hat Hashimoto mit dem Darm zu tun?",
@@ -109,7 +109,7 @@ export default function DarmUndHormonePage() {
             Darm und Hormone: Warum dein Mikrobiom deine Wechseljahre beeinflusst
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
-            Dein Darm reguliert, wie viel Östrogen in deinem Blut zirkuliert. Was das Östrobolom ist, wie Perimenopause das Mikrobiom verändert – und was du konkret tun kannst.
+            Dein Darm reguliert, wie viel Östrogen in deinem Blut zirkuliert. Was das Östrobolom ist, wie Perimenopause das Mikrobiom verändert, und was du konkret tun kannst.
           </p>
         </header>
 
@@ -119,7 +119,7 @@ export default function DarmUndHormonePage() {
           <ul className="space-y-2 text-on-primary-container/80 text-sm font-body">
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
-              Das Östrobolom – Darmbakterien, die Östrogen metabolisieren – beeinflusst direkt deinen Hormonspiegel
+              Das Östrobolom, Darmbakterien, die Östrogen metabolisieren, beeinflusst direkt deinen Hormonspiegel
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
@@ -143,10 +143,10 @@ export default function DarmUndHormonePage() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              Östrogen wird in der Leber abgebaut und zur Ausscheidung über die Galle in den Darm geschickt. Normalerweise verlässt es dort den Körper mit dem Stuhl. Doch eine Gruppe von Darmbakterien – das sogenannte <strong>Östrobolom</strong> – produziert ein Enzym namens <em>Beta-Glucuronidase</em>, das dieses zur Ausscheidung vorbereitete Östrogen wieder reaktiviert. Das reaktivierte Östrogen wird dann erneut über die Darmwand aufgenommen und gelangt zurück in den Blutkreislauf.
+              Östrogen wird in der Leber abgebaut und zur Ausscheidung über die Galle in den Darm geschickt. Normalerweise verlässt es dort den Körper mit dem Stuhl. Doch eine Gruppe von Darmbakterien, das sogenannte <strong>Östrobolom</strong>, produziert ein Enzym namens <em>Beta-Glucuronidase</em>, das dieses zur Ausscheidung vorbereitete Östrogen wieder reaktiviert. Das reaktivierte Östrogen wird dann erneut über die Darmwand aufgenommen und gelangt zurück in den Blutkreislauf.
             </p>
             <p>
-              Dieser Kreislauf – bekannt als enterohepatische Zirkulation – ist kein Fehler des Körpers, sondern ein normaler Regulationsmechanismus. Problematisch wird er erst, wenn das Gleichgewicht kippt:
+              Dieser Kreislauf, bekannt als enterohepatische Zirkulation, ist kein Fehler des Körpers, sondern ein normaler Regulationsmechanismus. Problematisch wird er erst, wenn das Gleichgewicht kippt:
             </p>
             <ul className="space-y-2 list-none">
               <li className="flex gap-2">
@@ -172,7 +172,7 @@ export default function DarmUndHormonePage() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              Östrogen hat eine stark modulierende Wirkung auf das Darm-Mikrobiom. Wenn der Östrogenspiegel in der Perimenopause zu schwanken beginnt und langfristig sinkt, verändert sich auch die Zusammensetzung der Darmbakterien – ein Teufelskreis entsteht:
+              Östrogen hat eine stark modulierende Wirkung auf das Darm-Mikrobiom. Wenn der Östrogenspiegel in der Perimenopause zu schwanken beginnt und langfristig sinkt, verändert sich auch die Zusammensetzung der Darmbakterien. Ein Teufelskreis entsteht:
             </p>
           </div>
 
@@ -207,7 +207,7 @@ export default function DarmUndHormonePage() {
               Eine 2026 in <em>Frontiers in Endocrinology</em> veröffentlichte Studie zur perimenopausal bedingten Arteriosklerose beschreibt eine „Östrogen-Darm-Gefäß-Achse": Wenn das Mikrobiom durch sinkenden Östrogenspiegel aus dem Gleichgewicht gerät, steigt gleichzeitig das kardiovaskuläre Risiko. Das Mikrobiom ist also nicht nur ein Hormonstabilisator, sondern auch ein Herzschutzfaktor.
             </p>
             <p>
-              Gut dokumentiert ist auch der Zusammenhang mit dem Tryptophan-Serotonin-Stoffwechsel: Darmbakterien produzieren etwa 90 % des körpereigenen Serotonins. In der Perimenopause gestörte Darmflora kann deshalb Stimmungsschwankungen, Angstzustände und Schlafstörungen direkt verstärken – unabhängig vom direkten Östrogeneinfluss auf das Gehirn.
+              Gut dokumentiert ist auch der Zusammenhang mit dem Tryptophan-Serotonin-Stoffwechsel: Darmbakterien produzieren etwa 90 % des körpereigenen Serotonins. In der Perimenopause gestörte Darmflora kann deshalb Stimmungsschwankungen, Angstzustände und Schlafstörungen direkt verstärken, unabhängig vom direkten Östrogeneinfluss auf das Gehirn.
             </p>
           </div>
         </section>
@@ -242,7 +242,7 @@ export default function DarmUndHormonePage() {
                 nummer: "04",
                 titel: "Zuckerreduktion und Entzündungshemmung",
                 inhalt:
-                  "Zucker und hochverarbeitete Lebensmittel fördern das Wachstum entzündlicher Bakterien und hemmen das Östrobolom. Mediterrane Ernährung – reichlich Gemüse, Olivenöl, fetter Fisch, Nüsse – hat die stärkste anti-entzündliche Evidenz und unterstützt gleichzeitig das Östrobolom.",
+                  "Zucker und hochverarbeitete Lebensmittel fördern das Wachstum entzündlicher Bakterien und hemmen das Östrobolom. Mediterrane Ernährung, reichlich Gemüse, Olivenöl, fetter Fisch, Nüsse, hat die stärkste anti-entzündliche Evidenz und unterstützt gleichzeitig das Östrobolom.",
               },
               {
                 nummer: "05",
@@ -269,10 +269,10 @@ export default function DarmUndHormonePage() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              Das Darm-Mikrobiom ist für das Immunsystem zentral: 70–80 % der Immunzellen befinden sich im Darmgewebe. Eine gestörte Darmbarriere – auch „Leaky Gut" genannt – lässt Bakterienfragmente und unvollständig verdaute Proteine ins Blut, was das Immunsystem dauerhaft in Alarmbereitschaft versetzt.
+              Das Darm-Mikrobiom ist für das Immunsystem zentral: 70–80 % der Immunzellen befinden sich im Darmgewebe. Eine gestörte Darmbarriere, auch „Leaky Gut" genannt, lässt Bakterienfragmente und unvollständig verdaute Proteine ins Blut, was das Immunsystem dauerhaft in Alarmbereitschaft versetzt.
             </p>
             <p>
-              Bei <Link href="/hashimoto" className="text-primary hover:underline">Hashimoto Thyreoiditis</Link> zeigen Studien konsistent ein verändertes Darmmikrobiom: weniger schützende Bacteroidetes, mehr potenziell entzündliche Firmicutes und Proteobacteria. Ob die Dysbiose die Autoimmunreaktion auslöst oder eine Folge davon ist, ist noch nicht abschließend geklärt – es gibt aber zunehmend Evidenz für einen bidirektionalen Zusammenhang.
+              Bei <Link href="/hashimoto" className="text-primary hover:underline">Hashimoto Thyreoiditis</Link> zeigen Studien konsistent ein verändertes Darmmikrobiom: weniger schützende Bacteroidetes, mehr potenziell entzündliche Firmicutes und Proteobacteria. Ob die Dysbiose die Autoimmunreaktion auslöst oder eine Folge davon ist, ist noch nicht abschließend geklärt. Es gibt aber zunehmend Evidenz für einen bidirektionalen Zusammenhang.
             </p>
             <p>
               Bei <Link href="/pcos" className="text-primary hover:underline">PCOS</Link> ist der Zusammenhang zwischen Insulin-Resistenz, verändertem Mikrobiom und Androgenüberschuss gut belegt. Probiotika und eine kohlenhydratarme, ballaststoffreiche Ernährung können die Insulinsensitivität verbessern und damit die Hormonsymptomatik lindern.
@@ -311,11 +311,11 @@ export default function DarmUndHormonePage() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { href: "/menopause", label: "Menopause & Perimenopause", desc: "Alle Symptome, Ursachen und Behandlungsoptionen" },
-              { href: "/hashimoto/ernaehrung", label: "Hashimoto Ernährung", desc: "Was essen, was meiden – evidenzbasiert" },
+              { href: "/hashimoto/ernaehrung", label: "Hashimoto Ernährung", desc: "Was essen, was meiden, evidenzbasiert" },
               { href: "/hashimoto", label: "Hashimoto Thyreoiditis", desc: "Autoimmun, Schilddrüse, Symptome und Diagnose" },
               { href: "/pcos", label: "PCOS", desc: "Polyzystisches Ovarialsyndrom: Symptome & Behandlung" },
               { href: "/fragen/oestrogendominanz-symptome", label: "Östrogendominanz Symptome", desc: "Wenn zu viel Östrogen zirkuliert" },
-              { href: "/fragen/cortisol-zu-hoch-symptome-frau", label: "Cortisol zu hoch – Symptome", desc: "Wie Stress den Hormonstoffwechsel stört" },
+              { href: "/fragen/cortisol-zu-hoch-symptome-frau", label: "Cortisol zu hoch: Symptome", desc: "Wie Stress den Hormonstoffwechsel stört" },
             ].map(({ href, label, desc }) => (
               <Link key={href} href={href} className="block bg-surface-container rounded-xl p-5 border border-outline-variant/10 hover:border-primary/30 transition-colors">
                 <p className="font-semibold text-on-surface text-sm mb-1">{label}</p>

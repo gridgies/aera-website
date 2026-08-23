@@ -27,7 +27,7 @@ const blutwerte = [
     optimalbereich: "14 – 20 pmol/L",
     bedeutung:
       "Das Vorläuferhormon der Schilddrüse. Wird in Körperzellen in das aktive T3 umgewandelt. Niedrig bei Unterfunktion oder unzureichender L-Thyroxin-Dosierung.",
-    hinweis: "fT4 ohne fT3 gibt nur ein halbes Bild – beide gehören zusammen.",
+    hinweis: "fT4 ohne fT3 gibt nur ein halbes Bild: Beide gehören zusammen.",
     farbe: "secondary",
   },
   {
@@ -49,7 +49,7 @@ const blutwerte = [
     optimalbereich: "–",
     bedeutung:
       "Der wichtigste Autoimmunmarker bei Hashimoto. Stark erhöhte Werte bestätigen eine autoimmune Schilddrüsenerkrankung. Bereits leicht erhöhte Werte (> 35 IU/ml) sind klinisch relevant.",
-    hinweis: "Anti-TPO kann Jahre vor TSH-Veränderungen positiv werden – frühes Screening lohnt sich.",
+    hinweis: "Anti-TPO kann Jahre vor TSH-Veränderungen positiv werden. Frühes Screening lohnt sich daher.",
     farbe: "primary",
   },
   {
@@ -67,8 +67,8 @@ const blutwerte = [
 
 const arztFragen = [
   '„Können Sie bitte TSH, fT3, fT4, Anti-TPO und Anti-TG gemeinsam bestimmen?"',
-  '„Mein TSH liegt bei [Wert] – wie ist der Optimalwert für mich mit meinen Symptomen?"',
-  '„Bitte zeigen Sie mir auch den fT3-Wert – ich möchte eine mögliche Konversionsstörung ausschließen."',
+  '„Mein TSH liegt bei [Wert]: Wie ist der Optimalwert für mich mit meinen Symptomen?"',
+  '„Bitte zeigen Sie mir auch den fT3-Wert, denn ich möchte eine mögliche Konversionsstörung ausschließen."',
 ];
 
 export default function BlutwertePDFPage() {
@@ -112,7 +112,7 @@ export default function BlutwertePDFPage() {
               Die 5 wichtigsten Blutwerte für Frauen mit Schilddrüsenproblemen
             </h1>
             <p className="text-on-surface-variant font-body text-sm leading-relaxed max-w-2xl">
-              Ihr persönlicher Referenzleitfaden — mit Normalwerten, Optimalwerten und
+              Ihr persönlicher Referenzleitfaden mit Normalwerten, Optimalwerten und
               dem, was diese Zahlen wirklich bedeuten. Drucken oder als PDF speichern.
             </p>
             <p className="text-xs text-on-surface-variant/50 mt-3 font-body">

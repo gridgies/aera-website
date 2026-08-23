@@ -7,9 +7,9 @@ const BASE_URL = "https://www.aerahealth.de";
 const PAGE_URL = `${BASE_URL}/hashimoto/ernaehrung`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Hashimoto Ernährung: Was essen, was meiden – evidenzbasiert" },
+  title: { absolute: "Hashimoto Ernährung: Was essen, was meiden, evidenzbasiert" },
   description:
-    "Hashimoto Ernährung: Welche Lebensmittel helfen, welche schaden. Gluten, Jod, Selen, Entzündungshemmer – was die Forschung wirklich sagt.",
+    "Hashimoto Ernährung: Welche Lebensmittel helfen, welche schaden. Gluten, Jod, Selen, Entzündungshemmer: was die Forschung wirklich sagt.",
   alternates: { canonical: "/hashimoto/ernaehrung" },
   openGraph: {
     title: "Hashimoto Ernährung: Was wirklich hilft (und was Mythos ist)",
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Müssen alle Hashimoto-Patientinnen glutenfrei essen?",
     answer:
-      "Nein – nur wenn gleichzeitig Zöliakie oder nachgewiesene Glutensensitivität vorliegt. Für alle anderen gibt es keine konsistente Studienlage, die glutenfreie Kost bei Hashimoto ohne Zöliakie empfiehlt. Wer es dennoch ausprobieren möchte: mindestens 3 Monate konsequent, dann Anti-TPO und Wohlbefinden vergleichen.",
+      "Nein, nur wenn gleichzeitig Zöliakie oder nachgewiesene Glutensensitivität vorliegt. Für alle anderen gibt es keine konsistente Studienlage, die glutenfreie Kost bei Hashimoto ohne Zöliakie empfiehlt. Wer es dennoch ausprobieren möchte: mindestens 3 Monate konsequent, dann Anti-TPO und Wohlbefinden vergleichen.",
   },
   {
     question: "Wieviel Selen sollte ich bei Hashimoto einnehmen?",
@@ -50,7 +50,7 @@ const faqs = [
   {
     question: "Darf ich mit Hashimoto Sojaprodukte essen?",
     answer:
-      "Soja enthält Isoflavone, die in großen Mengen die Schilddrüsenhormonproduktion hemmen können (goitrogen). In normalen Mengen (1–2 Portionen täglich) ist Soja bei gut eingestelltem Hashimoto unbedenklich. Wichtig: Soja nicht zur gleichen Zeit wie Levothyroxin einnehmen – mindestens 4 Stunden Abstand halten.",
+      "Soja enthält Isoflavone, die in großen Mengen die Schilddrüsenhormonproduktion hemmen können (goitrogen). In normalen Mengen (1–2 Portionen täglich) ist Soja bei gut eingestelltem Hashimoto unbedenklich. Wichtig: Soja nicht zur gleichen Zeit wie Levothyroxin einnehmen: mindestens 4 Stunden Abstand halten.",
   },
 ];
 
@@ -66,8 +66,8 @@ export default function HashimotoErnaehrungPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema(breadcrumbs))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(medicalWebPageSchema({
-        name: "Hashimoto Ernährung: Was essen, was meiden – evidenzbasiert",
-        description: "Welche Lebensmittel bei Hashimoto helfen, welche schaden – Gluten, Jod, Selen und mehr.",
+        name: "Hashimoto Ernährung: Was essen, was meiden, evidenzbasiert",
+        description: "Welche Lebensmittel bei Hashimoto helfen, welche schaden: Gluten, Jod, Selen und mehr.",
         url: PAGE_URL,
         dateModified: today,
       }))} />
@@ -98,10 +98,10 @@ export default function HashimotoErnaehrungPage() {
             Hashimoto
           </span>
           <h1 className="text-4xl md:text-5xl font-headline font-bold text-on-surface leading-tight mb-6">
-            Hashimoto Ernährung: Was essen, was meiden – was wirklich hilft
+            Hashimoto Ernährung: Was essen, was meiden, was wirklich hilft
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
-            Rund um Hashimoto kursieren viele Ernährungsempfehlungen – manche evidenzbasiert, viele Mythos. Hier ist der Überblick, was die Forschung wirklich sagt.
+            Rund um Hashimoto kursieren viele Ernährungsempfehlungen, manche evidenzbasiert, viele Mythos. Hier ist der Überblick, was die Forschung wirklich sagt.
           </p>
         </header>
 
@@ -110,8 +110,8 @@ export default function HashimotoErnaehrungPage() {
           <h2 className="text-lg font-bold text-on-primary-container mb-4">Auf einen Blick</h2>
           <ul className="space-y-2 text-on-primary-container/80 text-sm font-body">
             <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Selen (200 µg täglich) ist die am besten belegte Ernährungsmaßnahme bei Hashimoto</li>
-            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Glutenfrei nur bei gleichzeitiger Zöliakie – sonst kein nachgewiesener Nutzen</li>
-            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Jodiertes Speisesalz ist unbedenklich – hochdosierte Jodpräparate und Algen meiden</li>
+            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Glutenfrei nur bei gleichzeitiger Zöliakie, sonst kein nachgewiesener Nutzen</li>
+            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Jodiertes Speisesalz ist unbedenklich: hochdosierte Jodpräparate und Algen meiden</li>
             <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Entzündungsarme Ernährung (mediterran) verbessert Autoimmunlage langfristig</li>
           </ul>
         </div>
@@ -121,8 +121,8 @@ export default function HashimotoErnaehrungPage() {
           <h2 id="selen-heading" className="text-2xl font-headline font-bold mb-6">Selen: Die wichtigste Mikronährstoffmaßnahme</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>Selen ist das am besten untersuchte Mikronährstoff-Supplement bei Hashimoto. Die Schilddrüse enthält mehr Selen pro Gramm als jedes andere Organ. Selenoproteine schützen die Drüse vor oxidativem Stress, der bei der Hormonproduktion entsteht. Bei Selenmangel steigen Entzündungsmarker und Anti-TPO-Antikörper an.</p>
-            <p>Eine Cochrane-Analyse (2013, aktualisiert 2022) bestätigt: 200 µg Selen täglich senken Anti-TPO-Antikörper bei Hashimoto-Patientinnen um durchschnittlich 30–50 % über 12 Monate. Ob dies die Schilddrüsenfunktion direkt verbessert oder nur einen Biomarker senkt, ist noch Gegenstand der Forschung – die meisten Patientinnen berichten aber auch subjektive Verbesserung.</p>
-            <p>Selenreiche Lebensmittel: Paranüsse (1–2 pro Tag liefern ~70–100 µg), Meeresfische (Thunfisch, Makrele), Eier, Fleisch. Als Supplement: Natriumselenit oder Selenomethionin, 200 µg täglich. Nie über 400 µg täglich – Selenose droht.</p>
+            <p>Eine Cochrane-Analyse (2013, aktualisiert 2022) bestätigt: 200 µg Selen täglich senken Anti-TPO-Antikörper bei Hashimoto-Patientinnen um durchschnittlich 30–50 % über 12 Monate. Ob dies die Schilddrüsenfunktion direkt verbessert oder nur einen Biomarker senkt, ist noch Gegenstand der Forschung. Die meisten Patientinnen berichten aber auch subjektive Verbesserung.</p>
+            <p>Selenreiche Lebensmittel: Paranüsse (1–2 pro Tag liefern ~70–100 µg), Meeresfische (Thunfisch, Makrele), Eier, Fleisch. Als Supplement: Natriumselenit oder Selenomethionin, 200 µg täglich. Nie über 400 µg täglich, Selenose droht.</p>
           </div>
         </section>
 
@@ -130,8 +130,8 @@ export default function HashimotoErnaehrungPage() {
         <section className="mb-16" aria-labelledby="jod-heading">
           <h2 id="jod-heading" className="text-2xl font-headline font-bold mb-6">Jod: Weder verteufeln noch übertreiben</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
-            <p>Jod ist für die Schilddrüsenhormonproduktion unentbehrlich – Jodmangel führt zu Strumabildung. Gleichzeitig kann Jodüberschuss bei Hashimoto die Entzündungsaktivität erhöhen und einen Schub auslösen. Der Schlüssel liegt in der Menge.</p>
-            <p>Unbedenklich und empfohlen: jodiertes Speisesalz (25 µg/g), normaler Fischkonsum, Milchprodukte. Zu meiden oder einzuschränken: hochdosierte Jodpräparate (&gt;200 µg täglich als Supplement), getrocknete Algen und Meeresgemüse (können 1.000–10.000 µg Jod pro Portion enthalten), jodhaltiges Kontrastmittel (bei MRT/CT vorher Arzt informieren). Die Deutsche Gesellschaft für Ernährung empfiehlt für Erwachsene 200 µg Jod täglich – dieser Bedarf ist über normale Ernährung gut zu decken.</p>
+            <p>Jod ist für die Schilddrüsenhormonproduktion unentbehrlich: Jodmangel führt zu Strumabildung. Gleichzeitig kann Jodüberschuss bei Hashimoto die Entzündungsaktivität erhöhen und einen Schub auslösen. Der Schlüssel liegt in der Menge.</p>
+            <p>Unbedenklich und empfohlen: jodiertes Speisesalz (25 µg/g), normaler Fischkonsum, Milchprodukte. Zu meiden oder einzuschränken: hochdosierte Jodpräparate (&gt;200 µg täglich als Supplement), getrocknete Algen und Meeresgemüse (können 1.000–10.000 µg Jod pro Portion enthalten), jodhaltiges Kontrastmittel (bei MRT/CT vorher Arzt informieren). Die Deutsche Gesellschaft für Ernährung empfiehlt für Erwachsene 200 µg Jod täglich. Dieser Bedarf ist über normale Ernährung gut zu decken.</p>
           </div>
         </section>
 
@@ -139,8 +139,8 @@ export default function HashimotoErnaehrungPage() {
         <section className="mb-16" aria-labelledby="gluten-heading">
           <h2 id="gluten-heading" className="text-2xl font-headline font-bold mb-6">Gluten: Mythos vs. Evidenz</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
-            <p>Die Empfehlung, bei Hashimoto glutenfrei zu essen, ist weit verbreitet – aber wissenschaftlich nur für eine Untergruppe belegt. Zöliakie (Glutenunverträglichkeit) tritt bei Hashimoto-Patientinnen 3–5-mal häufiger auf als in der Allgemeinbevölkerung. Wer beides hat, profitiert eindeutig von glutenfreier Kost. Für alle anderen ist die Studienlage dünn und inkonsistent.</p>
-            <p>Praktische Empfehlung: Anti-Transglutaminase-IgA (tTG-IgA) und Gesamt-IgA testen lassen. Bei positivem Ergebnis: Zöliakie-Diagnose sichern und konsequent glutenfrei leben. Ohne Befund: kein automatischer Nutzen einer glutenfreien Diät – sie ist aufwändig, teuer und kann zu Nährstoffmangel führen (weniger Ballaststoffe, weniger B-Vitamine). Wer trotzdem eine Reaktion auf Gluten vermutet: 3 Monate konsequent testen, dann bewusst wieder einführen und beobachten.</p>
+            <p>Die Empfehlung, bei Hashimoto glutenfrei zu essen, ist weit verbreitet, aber wissenschaftlich nur für eine Untergruppe belegt. Zöliakie (Glutenunverträglichkeit) tritt bei Hashimoto-Patientinnen 3–5-mal häufiger auf als in der Allgemeinbevölkerung. Wer beides hat, profitiert eindeutig von glutenfreier Kost. Für alle anderen ist die Studienlage dünn und inkonsistent.</p>
+            <p>Praktische Empfehlung: Anti-Transglutaminase-IgA (tTG-IgA) und Gesamt-IgA testen lassen. Bei positivem Ergebnis: Zöliakie-Diagnose sichern und konsequent glutenfrei leben. Ohne Befund: kein automatischer Nutzen einer glutenfreien Diät. Sie ist aufwändig, teuer und kann zu Nährstoffmangel führen (weniger Ballaststoffe, weniger B-Vitamine). Wer trotzdem eine Reaktion auf Gluten vermutet: 3 Monate konsequent testen, dann bewusst wieder einführen und beobachten.</p>
           </div>
         </section>
 
@@ -148,7 +148,7 @@ export default function HashimotoErnaehrungPage() {
         <section className="mb-16" aria-labelledby="anti-entz-heading">
           <h2 id="anti-entz-heading" className="text-2xl font-headline font-bold mb-6">Entzündungsarme Ernährung: Der sinnvollste Gesamtansatz</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
-            <p>Da Hashimoto eine chronische Entzündungserkrankung ist, macht ein entzündungsarmes Ernährungsmuster grundlegend Sinn – auch wenn keine spezifischen Hashimoto-Studien vorliegen. Die mediterrane Ernährung ist hier am besten belegt: reichlich Gemüse, Olivenöl, Fisch, Hülsenfrüchte, Nüsse; wenig rotes Fleisch, Zucker und verarbeitete Lebensmittel.</p>
+            <p>Da Hashimoto eine chronische Entzündungserkrankung ist, macht ein entzündungsarmes Ernährungsmuster grundlegend Sinn, auch wenn keine spezifischen Hashimoto-Studien vorliegen. Die mediterrane Ernährung ist hier am besten belegt: reichlich Gemüse, Olivenöl, Fisch, Hülsenfrüchte, Nüsse; wenig rotes Fleisch, Zucker und verarbeitete Lebensmittel.</p>
             <p>Konkrete Maßnahmen: Omega-3-Fettsäuren (EPA/DHA aus fettem Fisch oder Algenpräparaten) hemmen entzündliche Prostaglandine und senken IL-6 und TNF-alpha. Antioxidantienreiche Kost (Beeren, grünes Blattgemüse, Tomaten) reduziert oxidativen Stress in der Schilddrüse. Zuckerreduktion senkt Insulinspiegel und damit Entzündungsparameter. Ausreichend Eiweiß unterstützt die Schilddrüsenhormonproduktion und Gewebereparatur.</p>
           </div>
         </section>

@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Warum sind Ellenbogen bei Schilddrüsenproblemen so trocken?",
     answer:
-      "Die Ellenbogen sind besonders betroffen, weil die Haut dort von Natur aus dünner ist und weniger Talgdrüsen hat als anderswo. Bei einer Schilddrüsenunterfunktion (Hashimoto-Hypothyreose) wird die Talgdrüsenaktivität durch T3-Mangel zusätzlich gedrosselt. Die Hauterneuerungsrate verlangsamt sich, alte Hautzellen häufen sich an – die Ellenbogen werden rau, verdickt und oft leicht schuppig. Mit korrekter Schilddrüseneinstellung bessert sich dieser Befund deutlich.",
+      "Die Ellenbogen sind besonders betroffen, weil die Haut dort von Natur aus dünner ist und weniger Talgdrüsen hat als anderswo. Bei einer Schilddrüsenunterfunktion (Hashimoto-Hypothyreose) wird die Talgdrüsenaktivität durch T3-Mangel zusätzlich gedrosselt. Die Hauterneuerungsrate verlangsamt sich, alte Hautzellen häufen sich an. Die Ellenbogen werden rau, verdickt und oft leicht schuppig. Mit korrekter Schilddrüseneinstellung bessert sich dieser Befund deutlich.",
   },
   {
     question: "Kann Hashimoto trockene Haut verursachen?",
@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "Hilft Feuchtigkeitscreme bei Hashimoto-bedingter Hauttrockenheit?",
     answer:
-      "Feuchtigkeitscremes lindern die Symptome, behandeln aber nicht die Ursache. Die wirksamsten topischen Mittel bei sehr trockener Haut sind Urea-haltige Cremes (10–25 %): Urea bindet Wasser in der Haut und hat keratolytische (hautglättende) Wirkung. Omega-3-Fettsäuren (2 g EPA/DHA täglich) verbessern die Hautbarriere von innen. Entscheidend ist aber, die Schilddrüse korrekt einzustellen – dann bessert sich die Hauttrockenheit oft von selbst.",
+      "Feuchtigkeitscremes lindern die Symptome, behandeln aber nicht die Ursache. Die wirksamsten topischen Mittel bei sehr trockener Haut sind Urea-haltige Cremes (10–25 %): Urea bindet Wasser in der Haut und hat keratolytische (hautglättende) Wirkung. Omega-3-Fettsäuren (2 g EPA/DHA täglich) verbessern die Hautbarriere von innen. Entscheidend ist aber, die Schilddrüse korrekt einzustellen. Dann bessert sich die Hauttrockenheit oft von selbst.",
   },
   {
     question: "Wann sollte ich wegen trockener Haut zur Ärztin?",
@@ -50,7 +50,7 @@ const faqs = [
   {
     question: "Verbessert sich die Haut mit L-Thyroxin-Therapie?",
     answer:
-      "Ja – bei Hashimoto mit Hypothyreose bessert sich die Hauttrockenheit in der Regel 6–12 Wochen nach Beginn einer korrekt dosierten L-Thyroxin-Therapie deutlich. Wenn der fT3-Wert im optimalen Bereich liegt (obere Hälfte des Referenzbereichs), normalisiert sich der Hautstoffwechsel. Manche Frauen brauchen auch fT3-Zusatzbehandlung (Kombination T4+T3), wenn die Konversion von T4 zu T3 gestört ist.",
+      "Ja, bei Hashimoto mit Hypothyreose bessert sich die Hauttrockenheit in der Regel 6–12 Wochen nach Beginn einer korrekt dosierten L-Thyroxin-Therapie deutlich. Wenn der fT3-Wert im optimalen Bereich liegt (obere Hälfte des Referenzbereichs), normalisiert sich der Hautstoffwechsel. Manche Frauen brauchen auch fT3-Zusatzbehandlung (Kombination T4+T3), wenn die Konversion von T4 zu T3 gestört ist.",
   },
 ];
 
@@ -101,7 +101,7 @@ export default function HashimotoTrockeneHautPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(faqs))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(medicalWebPageSchema({
         name: "Trockene Haut bei Hashimoto: Ursachen & was wirklich hilft",
-        description: "Trockene Haut durch Hashimoto: Warum die Schilddrüse Ellenbogen, Schienbeine & Fersen austrocknet – und welche Maßnahmen wirklich helfen.",
+        description: "Trockene Haut durch Hashimoto: Warum die Schilddrüse Ellenbogen, Schienbeine & Fersen austrocknet und welche Maßnahmen wirklich helfen.",
         url: PAGE_URL,
         dateModified: today,
       }))} />
@@ -134,7 +134,7 @@ export default function HashimotoTrockeneHautPage() {
             Trockene Haut bei Hashimoto: Ursachen & was wirklich hilft
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed">
-            Rissige Ellenbogen, schuppige Schienbeine, spröde Fersen — diese Hautsymptome werden häufig
+            Rissige Ellenbogen, schuppige Schienbeine, spröde Fersen: Diese Hautsymptome werden häufig
             unterschätzt, sind aber typische Zeichen einer Hashimoto-bedingten Schilddrüsenunterfunktion.
             Hier erfahren Sie warum, und was nachgewiesenermaßen hilft.
           </p>
@@ -170,7 +170,7 @@ export default function HashimotoTrockeneHautPage() {
           </h2>
           <p className="text-on-surface-variant font-body leading-relaxed mb-4">
             Die Haut ist ein hormonabhängiges Organ mit direkten Rezeptoren für Schilddrüsenhormone.
-            Fällt fT3 — das aktiv wirksame Schilddrüsenhormon — durch eine Hashimoto-bedingte
+            Fällt fT3 (das aktiv wirksame Schilddrüsenhormon) durch eine Hashimoto-bedingte
             Hypothyreose ab, hat das unmittelbare Auswirkungen auf die Haut:
           </p>
           <ul className="space-y-3 mb-6">
@@ -189,7 +189,7 @@ export default function HashimotoTrockeneHautPage() {
           <p className="text-on-surface-variant font-body leading-relaxed text-sm">
             Dieser Mechanismus erklärt, warum Hauttrockenheit bei Hashimoto anders aussieht als z. B.
             bei Ekzemen oder atopischer Dermatitis: Es ist eine systemische Veränderung, die die
-            gesamte Körperoberfläche betrifft — mit Betonung bestimmter Stellen.
+            gesamte Körperoberfläche betrifft, mit Betonung bestimmter Stellen.
           </p>
         </section>
 
@@ -199,7 +199,7 @@ export default function HashimotoTrockeneHautPage() {
             Typische Hautstellen bei Schilddrüsenunterfunktion
           </h2>
           <p className="text-on-surface-variant font-body text-sm leading-relaxed mb-8">
-            Bei Hashimoto und Hypothyreose zeigt sich trockene Haut nicht gleichmäßig — bestimmte
+            Bei Hashimoto und Hypothyreose zeigt sich trockene Haut nicht gleichmäßig. Bestimmte
             Körperstellen sind stärker betroffen als andere:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -273,7 +273,7 @@ export default function HashimotoTrockeneHautPage() {
               <ul className="space-y-3 text-sm text-on-surface-variant font-body">
                 <li className="flex items-start gap-2">
                   <span className="material-symbols-outlined text-primary text-base mt-0.5">check</span>
-                  Urea-Creme 10–25 % für Ellenbogen, Fersen, Schienbeine — bindet Wasser + löst Hornschicht
+                  Urea-Creme 10–25 % für Ellenbogen, Fersen, Schienbeine: bindet Wasser, löst Hornschicht
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="material-symbols-outlined text-primary text-base mt-0.5">check</span>

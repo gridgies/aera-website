@@ -8,7 +8,7 @@ const BASE_URL = "https://www.aerahealth.de";
 export const metadata: Metadata = {
   title: { absolute: "Unsere Expertise – Warum Aera auf KI statt ein Ärzteteam setzt" },
   description:
-    "Aera Health hat kein festes Ärzteteam. Erfahre, warum wir auf KI-gestützte, quellenbasierte Begleitung setzen – und wo die Grenzen davon liegen.",
+    "Aera Health hat kein festes Ärzteteam. Erfahre, warum wir auf KI-gestützte, quellenbasierte Begleitung setzen, und wo die Grenzen davon liegen.",
   alternates: { canonical: "/experten" },
   openGraph: {
     title: "Unsere Expertise – Aera Health",
@@ -35,7 +35,7 @@ const WHAT_IT_DOES = [
     icon: "psychology",
     title: "Ordnet Symptome nach Evidenz ein",
     description:
-      "Deine Antworten aus dem Symptom-Check werden mit klinischen Scores und Leitlinien-Kriterien abgeglichen – nicht mit Vermutungen.",
+      "Deine Antworten aus dem Symptom-Check werden mit klinischen Scores und Leitlinien-Kriterien abgeglichen, nicht mit Vermutungen.",
   },
   {
     icon: "menu_book",
@@ -52,10 +52,10 @@ const WHAT_IT_DOES = [
 ];
 
 const WHAT_IT_DOES_NOT = [
-  { text: "Keine Diagnose. Unsere KI ordnet Symptome ein – sie stellt keine medizinische Diagnose." },
+  { text: "Keine Diagnose. Unsere KI ordnet Symptome ein. Sie stellt keine medizinische Diagnose." },
   { text: "Kein Rezept, keine Therapieempfehlung. Für Behandlung braucht es immer eine Ärztin oder einen Arzt." },
   { text: "Kein Ersatz für Notfallversorgung. Bei akuten oder schweren Beschwerden: direkt ärztliche Hilfe suchen." },
-  { text: "Kein festes Ärzteteam. Aera beschäftigt aktuell keine Ärzt:innen – wir sagen das lieber offen, statt es zu verschweigen." },
+  { text: "Kein festes Ärzteteam. Aera beschäftigt aktuell keine Ärzt:innen. Wir sagen das lieber offen, statt es zu verschweigen." },
 ];
 
 export default function ExpertenPage() {
@@ -81,11 +81,11 @@ export default function ExpertenPage() {
               Wir haben kein Ärzteteam. Das ist Absicht.
             </h1>
             <p className="text-lg text-on-surface-variant font-body leading-relaxed">
-              Der Zugang zu Gynäkolog:innen und Endokrinolog:innen in Deutschland ist knapp –
+              Der Zugang zu Gynäkolog:innen und Endokrinolog:innen in Deutschland ist knapp.
               Wartezeiten von mehreren Monaten sind normal. Aera setzt deshalb nicht auf ein
               kleines Team angestellter Ärzt:innen, sondern auf KI, die auf geprüften
               medizinischen Quellen aufbaut und sofort verfügbar ist. Wir glauben, das ist,
-              wohin sich Frauengesundheit entwickeln muss – ergänzend zur ärztlichen Versorgung,
+              wohin sich Frauengesundheit entwickeln muss, ergänzend zur ärztlichen Versorgung,
               nicht als Ersatz dafür.
             </p>
           </header>
@@ -117,7 +117,7 @@ export default function ExpertenPage() {
             <div>
               <h2 className="text-2xl font-headline font-bold mb-3">Aera Companion</h2>
               <p className="text-on-primary/80 max-w-md">
-                Deine KI-Begleiterin für Hormongesundheit – personalisiert auf dein Symptomprofil,
+                Deine KI-Begleiterin für Hormongesundheit, personalisiert auf dein Symptomprofil,
                 immer mit nachvollziehbaren Quellen.
               </p>
             </div>

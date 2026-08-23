@@ -9,20 +9,20 @@ const PAGE_URL = `${BASE_URL}/themen/hormonersatztherapie-2026`;
 export const metadata: Metadata = {
   title: { absolute: "Hormonersatztherapie 2026: Was sich geändert hat" },
   description:
-    "Die FDA entfernte 2025 den Schwarzen-Kasten-Warnhinweis von HRT. Was bedeutet das? Für wen ist Hormonersatztherapie sinnvoll, was sind die echten Risiken – und was hat sich geändert?",
+    "Die FDA entfernte 2025 den Schwarzen-Kasten-Warnhinweis von HRT. Was bedeutet das? Für wen ist Hormonersatztherapie sinnvoll, was sind die echten Risiken, und was hat sich geändert?",
   alternates: { canonical: "/themen/hormonersatztherapie-2026" },
   openGraph: {
-    title: "HRT 2026: Hormonersatztherapie – Was sich geändert hat",
+    title: "Hormonersatztherapie 2026: Was sich geändert hat",
     description:
       "FDA-Entscheidung 2025, bioidentische Hormone, echte Risiken: Der aktuelle Stand zur Hormonersatztherapie für Frauen in Deutschland.",
     url: PAGE_URL,
-    images: [{ url: ogUrl("HRT 2026: Hormonersatztherapie – Was sich geändert hat", "FDA-Entscheidung 2025, bioidentische Hormone, echte Risiken"), width: 1200, height: 630 }],
+    images: [{ url: ogUrl("Hormonersatztherapie 2026: Was sich geändert hat", "FDA-Entscheidung 2025, bioidentische Hormone, echte Risiken"), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "HRT 2026: Hormonersatztherapie – Was sich geändert hat",
+    title: "Hormonersatztherapie 2026: Was sich geändert hat",
     description: "FDA-Entscheidung 2025, bioidentische Hormone, echte Risiken: Der aktuelle Stand zur Hormonersatztherapie für Frauen in Deutschland.",
-    images: [ogUrl("HRT 2026: Hormonersatztherapie – Was sich geändert hat", "FDA-Entscheidung 2025, bioidentische Hormone, echte Risiken")],
+    images: [ogUrl("Hormonersatztherapie 2026: Was sich geändert hat", "FDA-Entscheidung 2025, bioidentische Hormone, echte Risiken")],
   },
 };
 
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Was hat die FDA 2025 bei HRT geändert?",
     answer:
-      "Im November 2025 entfernte die US-amerikanische FDA den sogenannten 'Black Box Warning' (Schwarzen-Kasten-Warnhinweis) von Östrogen-Präparaten zur Behandlung von Wechseljahresbeschwerden. Dieser Warnhinweis war 2002 nach der Women's Health Initiative (WHI)-Studie eingeführt worden, die ein erhöhtes Brustkrebsrisiko zeigte – später stellte sich heraus, dass die Studie methodische Schwächen hatte und sich auf ältere Frauen mit oralen, synthetischen Hormonen bezog. Für jüngere Frauen (unter 60, unter 10 Jahren nach Menopause) mit transdermalem Östradiol und mikronisiertem Progesteron sind die Risiken nach heutigem Forschungsstand deutlich geringer als ursprünglich kommuniziert.",
+      "Im November 2025 entfernte die US-amerikanische FDA den sogenannten 'Black Box Warning' (Schwarzen-Kasten-Warnhinweis) von Östrogen-Präparaten zur Behandlung von Wechseljahresbeschwerden. Dieser Warnhinweis war 2002 nach der Women's Health Initiative (WHI)-Studie eingeführt worden, die ein erhöhtes Brustkrebsrisiko zeigte. Später stellte sich heraus, dass die Studie methodische Schwächen hatte und sich auf ältere Frauen mit oralen, synthetischen Hormonen bezog. Für jüngere Frauen (unter 60, unter 10 Jahren nach Menopause) mit transdermalem Östradiol und mikronisiertem Progesteron sind die Risiken nach heutigem Forschungsstand deutlich geringer als ursprünglich kommuniziert.",
   },
   {
     question: "Ist Hormonersatztherapie sicher für Frauen unter 60?",
@@ -50,7 +50,7 @@ const faqs = [
   {
     question: "Wie lange kann man Hormonersatztherapie nehmen?",
     answer:
-      "Es gibt keine universelle Zeitbegrenzung mehr. Frühere Empfehlungen (maximal 5 Jahre) gelten als überholt. Die aktuellen Leitlinien (NICE 2023, DGGG 2020) empfehlen, die HRT so lange fortzuführen, wie der individuelle Nutzen die Risiken überwiegt – und das Gespräch über Fortführung oder Absetzen jährlich zu führen. Frauen, die HRT wegen kardiovaskulären Schutzes, Osteoporoseprävention oder starker Wechseljahresbeschwerden nehmen, können laut aktuellem Konsens lange von der Therapie profitieren.",
+      "Es gibt keine universelle Zeitbegrenzung mehr. Frühere Empfehlungen (maximal 5 Jahre) gelten als überholt. Die aktuellen Leitlinien (NICE 2023, DGGG 2020) empfehlen, die HRT so lange fortzuführen, wie der individuelle Nutzen die Risiken überwiegt, und das Gespräch über Fortführung oder Absetzen jährlich zu führen. Frauen, die HRT wegen kardiovaskulären Schutzes, Osteoporoseprävention oder starker Wechseljahresbeschwerden nehmen, können laut aktuellem Konsens lange von der Therapie profitieren.",
   },
   {
     question: "Was kostet Hormonersatztherapie in Deutschland?",
@@ -110,7 +110,7 @@ export default function Hormonersatztherapie2026Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema(breadcrumbs))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(faqs))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(medicalWebPageSchema({
-        name: "Hormonersatztherapie 2026: Was hat sich geändert – und für wen ist HRT sinnvoll?",
+        name: "Hormonersatztherapie 2026: Was hat sich geändert, und für wen ist HRT sinnvoll?",
         description: "FDA Black Box Removal 2025, bioidentische Hormone, aktuelle Risikobewertung: Der Stand der HRT-Forschung für Frauen in Deutschland.",
         url: PAGE_URL,
         datePublished: "2026-04-24",
@@ -139,10 +139,10 @@ export default function Hormonersatztherapie2026Page() {
             Hormontherapie · Aktuell 2026
           </span>
           <h1 className="text-4xl md:text-5xl font-headline font-bold text-on-surface leading-tight mb-6">
-            Hormonersatztherapie 2026: Was hat sich geändert – und für wen ist HRT sinnvoll?
+            Hormonersatztherapie 2026: Was hat sich geändert, und für wen ist HRT sinnvoll?
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
-            2025 hat die FDA den jahrzehntelangen Schwarzen-Kasten-Warnhinweis von HRT entfernt. Was bedeutet das – und was sagt die aktuelle Forschung wirklich über Nutzen und Risiken?
+            2025 hat die FDA den jahrzehntelangen Schwarzen-Kasten-Warnhinweis von HRT entfernt. Was bedeutet das, und was sagt die aktuelle Forschung wirklich über Nutzen und Risiken?
           </p>
         </header>
 
@@ -153,7 +153,7 @@ export default function Hormonersatztherapie2026Page() {
             <div>
               <p className="font-bold text-amber-900 dark:text-amber-200 text-sm mb-1">November 2025: Wendepunkt in der HRT-Geschichte</p>
               <p className="text-amber-800 dark:text-amber-300 text-sm font-body leading-relaxed">
-                Die US-amerikanische Arzneimittelbehörde FDA entfernte den Schwarzen-Kasten-Warnhinweis von Östrogen-Präparaten gegen Wechseljahresbeschwerden – nach 23 Jahren. Der Warnhinweis war 2002 nach der umstrittenen Women's Health Initiative (WHI)-Studie eingeführt worden. Die aktuelle Entscheidung spiegelt den wissenschaftlichen Konsens wider, dass die WHI-Daten nicht auf alle Frauen übertragbar waren. In Deutschland und Europa ist HRT-Verschreibung bereits seit Jahren liberaler – diese Entscheidung beschleunigt nun auch hierzulande die öffentliche Neubewertung.
+                Die US-amerikanische Arzneimittelbehörde FDA entfernte den Schwarzen-Kasten-Warnhinweis von Östrogen-Präparaten gegen Wechseljahresbeschwerden, nach 23 Jahren. Der Warnhinweis war 2002 nach der umstrittenen Women's Health Initiative (WHI)-Studie eingeführt worden. Die aktuelle Entscheidung spiegelt den wissenschaftlichen Konsens wider, dass die WHI-Daten nicht auf alle Frauen übertragbar waren. In Deutschland und Europa ist HRT-Verschreibung bereits seit Jahren liberaler. Diese Entscheidung beschleunigt nun auch hierzulande die öffentliche Neubewertung.
               </p>
             </div>
           </div>
@@ -173,7 +173,7 @@ export default function Hormonersatztherapie2026Page() {
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
-              Es gibt keine universelle Zeitbegrenzung mehr – Fortführung so lange wie individuell sinnvoll
+              Es gibt keine universelle Zeitbegrenzung mehr: Fortführung so lange wie individuell sinnvoll
             </li>
             <li className="flex gap-2">
               <span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>
@@ -185,16 +185,16 @@ export default function Hormonersatztherapie2026Page() {
         {/* Section 1: Warum die alte HRT-Angst falsch war */}
         <section className="mb-16" aria-labelledby="whi-heading">
           <h2 id="whi-heading" className="text-2xl font-headline font-bold mb-6">
-            Die WHI-Studie: Was wirklich drin stand – und was falsch kommuniziert wurde
+            Die WHI-Studie: Was wirklich drin stand, und was falsch kommuniziert wurde
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
               2002 erschien die Women's Health Initiative (WHI)-Studie mit dem Ergebnis, dass HRT das Brustkrebsrisiko erhöht. Presse und Medizin reagierten mit einem raschen HRT-Rückgang um 60–80 %. Was damals kaum kommuniziert wurde:
             </p>
             <ul className="space-y-2">
-              <li>Die WHI-Studie verwendete <strong>orale, synthetische Hormone</strong> (konjugiertes Pferdeöstrogen + Medroxyprogesteronacetat) – nicht die heute empfohlenen bioidentischen Präparate</li>
-              <li>Die Teilnehmerinnen waren im Schnitt <strong>63 Jahre alt</strong> – viele hatten die Menopause bereits weit hinter sich</li>
-              <li>Der beobachtete Risikoanstieg für Brustkrebs betrug in absoluten Zahlen <strong>8 Fälle pro 10.000 Frauenjahre</strong> – vergleichbar mit dem Risiko durch täglichen Alkohol</li>
+              <li>Die WHI-Studie verwendete <strong>orale, synthetische Hormone</strong> (konjugiertes Pferdeöstrogen + Medroxyprogesteronacetat), nicht die heute empfohlenen bioidentischen Präparate</li>
+              <li>Die Teilnehmerinnen waren im Schnitt <strong>63 Jahre alt</strong>, viele hatten die Menopause bereits weit hinter sich</li>
+              <li>Der beobachtete Risikoanstieg für Brustkrebs betrug in absoluten Zahlen <strong>8 Fälle pro 10.000 Frauenjahre</strong>, vergleichbar mit dem Risiko durch täglichen Alkohol</li>
               <li>Das kardiovaskuläre Risiko war nur bei <strong>älteren Frauen</strong> erhöht; jüngere Frauen zeigten sogar einen schützenden Effekt</li>
             </ul>
             <p>
@@ -214,7 +214,7 @@ export default function Hormonersatztherapie2026Page() {
                 icon: "local_fire_department",
                 titel: "Hitzewallungen & Nachtschweiss",
                 evidenz: "Sehr hoch",
-                beschreibung: "HRT ist die wirksamste Behandlung von Hitzewallungen – Reduktion um 75–90 % in Studien.",
+                beschreibung: "HRT ist die wirksamste Behandlung von Hitzewallungen: Reduktion um 75–90 % in Studien.",
               },
               {
                 icon: "bedtime",
@@ -300,7 +300,7 @@ export default function Hormonersatztherapie2026Page() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              HRT ist nicht risikofrei – aber die Risiken wurden lange überbewertet und gelten nicht für alle Präparattypen gleichermaßen:
+              HRT ist nicht risikofrei, aber die Risiken wurden lange überbewertet und gelten nicht für alle Präparattypen gleichermaßen:
             </p>
           </div>
           <div className="mt-6 space-y-3">
@@ -312,7 +312,7 @@ export default function Hormonersatztherapie2026Page() {
               },
               {
                 risiko: "Thrombose / Lungenembolie",
-                einschraenkung: "Nur bei oraler Einnahme. Transdermales Östrogen (Pflaster, Gel) hat kein erhöhtes Thromboserisiko – weil es den Lebererstpasseffekt umgeht.",
+                einschraenkung: "Nur bei oraler Einnahme. Transdermales Östrogen (Pflaster, Gel) hat kein erhöhtes Thromboserisiko, weil es den Lebererstpasseffekt umgeht.",
                 farbe: "amber",
               },
               {
@@ -367,7 +367,7 @@ export default function Hormonersatztherapie2026Page() {
             {[
               { href: "/menopause", label: "Menopause & Perimenopause", desc: "Alle Symptome und der vollständige Übergangsguide" },
               { href: "/menopause/hitzewallungen", label: "Hitzewallungen", desc: "Ursachen, Dauer und was wirklich hilft" },
-              { href: "/menopause/schlafstoerungen", label: "Schlafstörungen in den Wechseljahren", desc: "Warum Frauen schlechter schlafen – und was hilft" },
+              { href: "/menopause/schlafstoerungen", label: "Schlafstörungen in den Wechseljahren", desc: "Warum Frauen schlechter schlafen und was hilft" },
               { href: "/fragen/hormonersatztherapie-vor-und-nachteile", label: "HRT Vor- und Nachteile", desc: "Detaillierter Vergleich aller Aspekte" },
               { href: "/fragen/oestrogen-natuerlich-erhoehen", label: "Östrogen natürlich erhöhen", desc: "Was funktioniert ohne Medikamente?" },
               { href: "/themen/darm-und-hormone", label: "Darm und Hormone", desc: "Warum das Mikrobiom deine Hormone beeinflusst" },
@@ -386,7 +386,7 @@ export default function Hormonersatztherapie2026Page() {
             Unsicher, ob HRT für dich sinnvoll ist?
           </h2>
           <p className="text-on-primary/80 mb-8 max-w-lg mx-auto font-body">
-            Mach unseren Symptom-Check und erfahre, welche Beschwerden du hast – als Vorbereitung auf das Gespräch mit deiner Ärztin.
+            Mach unseren Symptom-Check und erfahre, welche Beschwerden du hast, als Vorbereitung auf das Gespräch mit deiner Ärztin.
           </p>
           <Link
             href="/check"

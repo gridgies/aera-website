@@ -9,19 +9,19 @@ const PAGE_URL = `${BASE_URL}/hashimoto/ursachen`;
 export const metadata: Metadata = {
   title: { absolute: "Hashimoto Ursachen: Genetik, Hormone & Auslöser erklärt (2026)" },
   description:
-    "Die Ursachen von Hashimoto Thyreoiditis: Genetik, hormonelle Faktoren, Jod, Selen, Stress und Infektionen. Was die Forschung weiß – und was Sie selbst tun können.",
+    "Die Ursachen von Hashimoto Thyreoiditis: Genetik, hormonelle Faktoren, Jod, Selen, Stress und Infektionen. Was die Forschung weiß, und was Sie selbst tun können.",
   alternates: { canonical: "/hashimoto/ursachen" },
   openGraph: {
     title: "Hashimoto Ursachen: Genetik, Hormone, Umwelt & Lebensstil",
     description:
-      "Warum entwickeln manche Frauen Hashimoto? Genetische Veranlagung, Östrogen, Jodüberschuss, Infektionen und Stress – alle Ursachen erklärt.",
+      "Warum entwickeln manche Frauen Hashimoto? Genetische Veranlagung, Östrogen, Jodüberschuss, Infektionen und Stress, alle Ursachen erklärt.",
     url: PAGE_URL,
     images: [{ url: ogUrl("Hashimoto Ursachen: Genetik, Hormone, Umwelt & Lebensstil", "Warum entwickeln manche Frauen Hashimoto? Genetische Veranlagung, Östrogen, Jodüberschuss, Infektionen und Stress erklärt."), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Hashimoto Ursachen: Genetik, Hormone, Umwelt & Lebensstil",
-    description: "Warum entwickeln manche Frauen Hashimoto? Genetische Veranlagung, Östrogen, Jodüberschuss, Infektionen und Stress – alle Ursachen erklärt.",
+    description: "Warum entwickeln manche Frauen Hashimoto? Genetische Veranlagung, Östrogen, Jodüberschuss, Infektionen und Stress, alle Ursachen erklärt.",
     images: [ogUrl("Hashimoto Ursachen: Genetik, Hormone, Umwelt & Lebensstil", "Warum entwickeln manche Frauen Hashimoto? Genetische Veranlagung, Östrogen, Jodüberschuss, Infektionen und Stress erklärt.")],
   },
 };
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Ist Hashimoto vererbbar?",
     answer:
-      "Ja. Die genetische Komponente ist stark: Wenn ein Elternteil Hashimoto hat, liegt das Risiko für Kinder bei 20–30 %. Bestimmte HLA-Gene (v. a. HLA-DR3, HLA-DR5) erhöhen die Anfälligkeit erheblich. Vererbung allein reicht aber nicht – Umweltfaktoren müssen hinzukommen.",
+      "Ja. Die genetische Komponente ist stark: Wenn ein Elternteil Hashimoto hat, liegt das Risiko für Kinder bei 20–30 %. Bestimmte HLA-Gene (v. a. HLA-DR3, HLA-DR5) erhöhen die Anfälligkeit erheblich. Vererbung allein reicht aber nicht. Umweltfaktoren müssen hinzukommen.",
   },
   {
     question: "Kann Stress Hashimoto auslösen?",
@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "Warum sind Frauen viel häufiger von Hashimoto betroffen als Männer?",
     answer:
-      "Östrogen hat eine immunstimulierende Wirkung und fördert Th2-dominante Immunantworten, die bei Autoimmunerkrankungen eine Rolle spielen. Progesteron wirkt teilweise gegenregulierend – weshalb Hashimoto oft nach der Geburt (wenn Progesteron abfällt) oder in der Perimenopause eskaliert. Auch X-chromosomale Gene spielen eine Rolle.",
+      "Östrogen hat eine immunstimulierende Wirkung und fördert Th2-dominante Immunantworten, die bei Autoimmunerkrankungen eine Rolle spielen. Progesteron wirkt teilweise gegenregulierend, weshalb Hashimoto oft nach der Geburt (wenn Progesteron abfällt) oder in der Perimenopause eskaliert. Auch X-chromosomale Gene spielen eine Rolle.",
   },
   {
     question: "Kann man Hashimoto durch Ernährungsumstellung verhindern?",
@@ -101,7 +101,7 @@ export default function HashimotoUrsachenPage() {
             Hashimoto Ursachen: Warum greift das Immunsystem die Schilddrüse an?
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
-            Hashimoto Thyreoiditis ist keine Erkrankung mit einer einzigen Ursache – sie entsteht aus dem Zusammenspiel von genetischer Veranlagung, hormonellen Faktoren und äußeren Auslösern.
+            Hashimoto Thyreoiditis ist keine Erkrankung mit einer einzigen Ursache. Sie entsteht aus dem Zusammenspiel von genetischer Veranlagung, hormonellen Faktoren und äußeren Auslösern.
           </p>
         </header>
 
@@ -109,8 +109,8 @@ export default function HashimotoUrsachenPage() {
         <div className="bg-primary-container rounded-2xl p-8 mb-16 speakable">
           <h2 className="text-lg font-bold text-on-primary-container mb-4">Auf einen Blick</h2>
           <ul className="space-y-2 text-on-primary-container/80 text-sm font-body">
-            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Genetische Veranlagung ist der wichtigste Einzelfaktor – aber allein nicht ausreichend</li>
-            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Frauen erkranken 7–10-mal häufiger als Männer – Östrogen spielt eine zentrale Rolle</li>
+            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Genetische Veranlagung ist der wichtigste Einzelfaktor, aber allein nicht ausreichend</li>
+            <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Frauen erkranken 7–10-mal häufiger als Männer: Östrogen spielt eine zentrale Rolle</li>
             <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Umweltfaktoren (Jodüberschuss, Selenm­angel, Infektionen) können als Auslöser wirken</li>
             <li className="flex gap-2"><span className="material-symbols-outlined text-sm font-extralight flex-shrink-0">check_circle</span>Chronischer Stress aktiviert latente Autoimmunprozesse bei genetisch Veranlagten</li>
           </ul>
@@ -120,9 +120,9 @@ export default function HashimotoUrsachenPage() {
         <section className="mb-16" aria-labelledby="genetik-heading">
           <h2 id="genetik-heading" className="text-2xl font-headline font-bold mb-6">Genetische Veranlagung: Die wichtigste Grundlage</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
-            <p>Hashimoto ist zu einem erheblichen Teil genetisch bedingt. Zwillingsstudien zeigen eine Konkordanzrate von ca. 30–60 % bei eineiigen Zwillingen – das bedeutet, wenn ein eineiiger Zwilling Hashimoto entwickelt, tut es das andere mit einer Wahrscheinlichkeit von einem Drittel bis zur Hälfte. Diese Zahl verdeutlicht: Die Gene legen die Bühne, aber Umweltfaktoren ziehen den Vorhang auf.</p>
+            <p>Hashimoto ist zu einem erheblichen Teil genetisch bedingt. Zwillingsstudien zeigen eine Konkordanzrate von ca. 30–60 % bei eineiigen Zwillingen. Das bedeutet: Wenn ein eineiiger Zwilling Hashimoto entwickelt, tut es das andere mit einer Wahrscheinlichkeit von einem Drittel bis zur Hälfte. Diese Zahl verdeutlicht: Die Gene legen die Bühne, aber Umweltfaktoren ziehen den Vorhang auf.</p>
             <p>Besonders relevant sind Varianten der HLA-Gene (Human Leukocyte Antigen), insbesondere HLA-DR3, HLA-DR4 und HLA-DR5. Diese Gene bestimmen, wie das Immunsystem körpereigene Strukturen erkennt und toleriert. Bestimmte Varianten führen dazu, dass Schilddrüsen-Proteine (TPO, Thyreoglobulin) als „fremd" eingestuft und angegriffen werden. Weitere Risikogene betreffen CTLA-4 (reguliert T-Zell-Aktivierung), PTPN22 (Signalweiterleitung in Immunzellen) und CD40 (B-Zell-Aktivierung).</p>
-            <p>Praktische Konsequenz: Wenn Mutter, Schwester oder Tante Hashimoto, Morbus Basedow oder eine andere Autoimmunerkrankung (Typ-1-Diabetes, Lupus, Zöliakie) hat, lohnen sich regelmäßige TSH- und Anti-TPO-Kontrollen – auch ohne Symptome.</p>
+            <p>Praktische Konsequenz: Wenn Mutter, Schwester oder Tante Hashimoto, Morbus Basedow oder eine andere Autoimmunerkrankung (Typ-1-Diabetes, Lupus, Zöliakie) hat, lohnen sich regelmäßige TSH- und Anti-TPO-Kontrollen, auch ohne Symptome.</p>
           </div>
         </section>
 
@@ -130,8 +130,8 @@ export default function HashimotoUrsachenPage() {
         <section className="mb-16" aria-labelledby="hormone-heading">
           <h2 id="hormone-heading" className="text-2xl font-headline font-bold mb-6">Hormonelle Faktoren: Warum Frauen 7–10-mal häufiger betroffen sind</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
-            <p>Der massive Geschlechterunterschied bei Hashimoto ist kein Zufall – Östrogen hat direkte Auswirkungen auf das Immunsystem. Östrogen fördert Th2-dominante Immunantworten und die Produktion von Autoantikörpern durch B-Zellen. Gleichzeitig hemmt es regulatorische T-Zellen (Tregs), die normalerweise Autoimmunreaktionen im Zaum halten. Dieses Ungleichgewicht macht das weibliche Immunsystem anfälliger für Autoimmunerkrankungen im Allgemeinen.</p>
-            <p>Drei Lebensphasen zeigen erhöhte Hashimoto-Inzidenz: Pubertät (erste Östrogenwelle), Schwangerschaft/Postpartum (dramatische Hormonschwankungen) und Perimenopause (Östrogen- und Progesteroninstabilität). Die postpartale Thyreoiditis – eine Hashimoto-Variante nach der Geburt – betrifft 5–10 % aller Frauen und manifestiert sich oft als erstes Zeichen einer zugrunde liegenden genetischen Disposition.</p>
+            <p>Der massive Geschlechterunterschied bei Hashimoto ist kein Zufall. Östrogen hat direkte Auswirkungen auf das Immunsystem. Östrogen fördert Th2-dominante Immunantworten und die Produktion von Autoantikörpern durch B-Zellen. Gleichzeitig hemmt es regulatorische T-Zellen (Tregs), die normalerweise Autoimmunreaktionen im Zaum halten. Dieses Ungleichgewicht macht das weibliche Immunsystem anfälliger für Autoimmunerkrankungen im Allgemeinen.</p>
+            <p>Drei Lebensphasen zeigen erhöhte Hashimoto-Inzidenz: Pubertät (erste Östrogenwelle), Schwangerschaft/Postpartum (dramatische Hormonschwankungen) und Perimenopause (Östrogen- und Progesteroninstabilität). Die postpartale Thyreoiditis, eine Hashimoto-Variante nach der Geburt, betrifft 5–10 % aller Frauen und manifestiert sich oft als erstes Zeichen einer zugrunde liegenden genetischen Disposition.</p>
             <p>Progesteron wirkt teilweise gegenregulierend: Es fördert Th1-Immunantworten und dämpft die B-Zell-Aktivität. In der Lutealphase (wenn Progesteron hoch ist) berichten viele Hashimoto-Patientinnen von besserer Verträglichkeit. In Phasen mit relativem Progesteronmangel (Perimenopause, Lutealinsuffizienz) verschlechtern sich Symptome häufig.</p>
           </div>
         </section>
@@ -142,7 +142,7 @@ export default function HashimotoUrsachenPage() {
           <div className="space-y-6">
             <div className="bg-surface-container rounded-xl p-6 border border-outline-variant/10">
               <h3 className="font-bold text-on-surface mb-2">Jodüberschuss</h3>
-              <p className="text-sm text-on-surface-variant font-body leading-relaxed">Jod ist für die Schilddrüsenhormonproduktion essenziell – aber in zu hoher Menge toxisch für die Schilddrüse. Hohe Joddosen oxidieren Thyreoglobulin zu einer stärker immunogenen Form und fördern so Autoantikörper-Bildung. In Japan, wo der Jodkonsum sehr hoch ist, sind Hashimoto-Raten erhöht. Besonders problematisch: hochdosierte Algen- und Seepflanzenpräparate sowie jodhaltiges Kontrastmittel.</p>
+              <p className="text-sm text-on-surface-variant font-body leading-relaxed">Jod ist für die Schilddrüsenhormonproduktion essenziell, aber in zu hoher Menge toxisch für die Schilddrüse. Hohe Joddosen oxidieren Thyreoglobulin zu einer stärker immunogenen Form und fördern so Autoantikörper-Bildung. In Japan, wo der Jodkonsum sehr hoch ist, sind Hashimoto-Raten erhöht. Besonders problematisch: hochdosierte Algen- und Seepflanzenpräparate sowie jodhaltiges Kontrastmittel.</p>
             </div>
             <div className="bg-surface-container rounded-xl p-6 border border-outline-variant/10">
               <h3 className="font-bold text-on-surface mb-2">Selenmangel</h3>
@@ -163,7 +163,7 @@ export default function HashimotoUrsachenPage() {
         <section className="mb-16" aria-labelledby="stress-heading">
           <h2 id="stress-heading" className="text-2xl font-headline font-bold mb-6">Chronischer Stress als Auslöser</h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
-            <p>Stress verursacht Hashimoto nicht direkt – aber er kann bei genetisch veranlagten Frauen als letzter Auslöser wirken. Der Mechanismus: Chronisch erhöhtes Cortisol unterdrückt zunächst das Immunsystem (akute Stressantwort), danach kommt es zu einer kompensatorischen Immunaktivierung (Rebound). Diese Aktivierungsphase kann latente Autoimmunprozesse in Gang setzen oder verstärken.</p>
+            <p>Stress verursacht Hashimoto nicht direkt, aber er kann bei genetisch veranlagten Frauen als letzter Auslöser wirken. Der Mechanismus: Chronisch erhöhtes Cortisol unterdrückt zunächst das Immunsystem (akute Stressantwort), danach kommt es zu einer kompensatorischen Immunaktivierung (Rebound). Diese Aktivierungsphase kann latente Autoimmunprozesse in Gang setzen oder verstärken.</p>
             <p>In einer deutschen Studie berichteten über 70 % der Hashimoto-Patientinnen, dass ihre Symptome in einer Phase erhöhten psychosozialen Stresses erstmals auftraten. Kritische Lebensereignisse wie Trennung, Trauerfälle, Burnout oder intensive Arbeitsphasen werden besonders häufig genannt. Dies erklärt auch, warum Hashimoto oft nach der Geburt (maximale körperliche und psychische Belastung) erstdiagnostiziert wird.</p>
           </div>
         </section>
@@ -185,13 +185,13 @@ export default function HashimotoUrsachenPage() {
                   ["HLA-Genotyp", "Sehr hoch", "Nein"],
                   ["Weibliches Geschlecht / Östrogen", "Sehr hoch", "Nein"],
                   ["Positive Familienanamnese", "Hoch", "Nein"],
-                  ["Selenm­angel", "Moderat–hoch", "Ja – Supplementierung"],
-                  ["Jodüberschuss", "Moderat", "Ja – Quellen meiden"],
-                  ["Chronischer Stress", "Moderat", "Ja – Stressmanagement"],
-                  ["EBV-Infektion", "Moderat", "Bedingt – Impfschutz allgemein"],
-                  ["Vitamin-D-Mangel", "Moderat", "Ja – Supplementierung"],
+                  ["Selenm­angel", "Moderat–hoch", "Ja: Supplementierung"],
+                  ["Jodüberschuss", "Moderat", "Ja: Quellen meiden"],
+                  ["Chronischer Stress", "Moderat", "Ja: Stressmanagement"],
+                  ["EBV-Infektion", "Moderat", "Bedingt: Impfschutz allgemein"],
+                  ["Vitamin-D-Mangel", "Moderat", "Ja: Supplementierung"],
                   ["Andere Autoimmunerkrankungen", "Hoch", "Nein"],
-                  ["Schwangerschaft / Postpartum", "Moderat", "Bedingt – engmaschige Kontrollen"],
+                  ["Schwangerschaft / Postpartum", "Moderat", "Bedingt: engmaschige Kontrollen"],
                 ].map(([faktor, einfluss, beeinflussbar]) => (
                   <tr key={faktor} className="border-t border-outline-variant/10">
                     <td className="p-4 text-on-surface font-medium">{faktor}</td>
@@ -223,7 +223,7 @@ export default function HashimotoUrsachenPage() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { href: "/hashimoto", label: "Hashimoto Ratgeber", desc: "Symptome, Diagnose und Behandlung im Überblick" },
-              { href: "/hashimoto/ernaehrung", label: "Hashimoto & Ernährung", desc: "Was essen, was meiden – evidenzbasiert" },
+              { href: "/hashimoto/ernaehrung", label: "Hashimoto & Ernährung", desc: "Was essen, was meiden, evidenzbasiert" },
               { href: "/fragen/hashimoto-schub-symptome", label: "Hashimoto-Schub erkennen", desc: "Symptome und was bei einem Schub hilft" },
               { href: "/fragen/kann-hashimoto-geheilt-werden", label: "Kann Hashimoto geheilt werden?", desc: "Was die Forschung sagt" },
             ].map(({ href, label, desc }) => (

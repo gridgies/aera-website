@@ -160,7 +160,7 @@ export default async function VergleichPage({ params }: Props) {
               Gemeinsame Symptome
             </h2>
             <p className="text-on-surface-variant font-body text-sm mb-8">
-              Diese Symptome treten bei beiden auf – sie helfen nicht bei der Unterscheidung:
+              Diese Symptome treten bei beiden auf, sie helfen nicht bei der Unterscheidung:
             </p>
             <div className="grid sm:grid-cols-2 gap-3">
               {sharedSymptomsData.map((symptom) => (

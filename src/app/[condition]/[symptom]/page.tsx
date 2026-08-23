@@ -143,7 +143,7 @@ export default async function ConditionSymptomPage({ params }: Props) {
             {symptom.name} bei {condition.topicName}: Ursachen, Diagnose & Hilfe
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic">
-            {symptom.description} Im Zusammenhang mit {condition.topicName} ist {symptom.name.toLowerCase()} ein häufiges und belastendes Symptom – aber es gibt wirksame Hilfe.
+            {symptom.description} Im Zusammenhang mit {condition.topicName} ist {symptom.name.toLowerCase()} ein häufiges und belastendes Symptom, aber es gibt wirksame Hilfe.
           </p>
         </header>
 
@@ -341,7 +341,7 @@ export default async function ConditionSymptomPage({ params }: Props) {
         <div className="mb-16">
           <InlineSignupForm
             source={`${conditionSlug}-${symptomSlug}`}
-            subline={`Erhalte fundierte Infos zu ${condition.topicName} und hormoneller Gesundheit – direkt in dein Postfach.`}
+            subline={`Erhalte fundierte Infos zu ${condition.topicName} und hormoneller Gesundheit, direkt in dein Postfach.`}
           />
         </div>
 

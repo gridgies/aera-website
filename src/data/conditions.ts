@@ -147,7 +147,7 @@ export const CONDITIONS_DATA: Record<string, Condition> = {
       "Progesteronmangel",
     ],
     description:
-      "Hormonelle Dysbalancen betreffen viele Frauen und können sich durch ein breites Spektrum von Symptomen äußern – von Stimmungsschwankungen bis zu Gewichtsproblemen.",
+      "Hormonelle Dysbalancen betreffen viele Frauen und können sich durch ein breites Spektrum von Symptomen äußern, von Stimmungsschwankungen bis zu Gewichtsproblemen.",
     metaDescription:
       "Hormonelle Dysbalancen bei Frauen: Symptome, Ursachen, Hormontest und natürliche Regulierung. Wann zum Arzt und welche Hormone testen lassen.",
     symptoms: [

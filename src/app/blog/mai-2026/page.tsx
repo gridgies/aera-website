@@ -34,9 +34,9 @@ const breadcrumbs = [
 ];
 
 const highlights = [
-  "FDA entfernt 23-jährigen HRT-Warnhinweis — was das für dich bedeutet",
+  "FDA entfernt 23-jährigen HRT-Warnhinweis: was das für dich bedeutet",
   "Menstruationsgesundheits-Monat: Schmerz ist nicht normal",
-  "Femtech-Investitionen auf Rekordhoch — neue Technologien für Frauen",
+  "Femtech-Investitionen auf Rekordhoch: neue Technologien für Frauen",
   "Menopause und Alzheimer: der wissenschaftliche Zusammenhang",
 ];
 
@@ -183,7 +183,7 @@ export default function BlogMai2026Page() {
                 </p>
                 <p className="text-amber-800 dark:text-amber-300 text-sm font-body leading-relaxed">
                   Die FDA entfernte den schwarzen Warnhinweis von sechs
-                  Hormontherapie-Präparaten — nach 23 Jahren.
+                  Hormontherapie-Präparaten, nach 23 Jahren.
                 </p>
               </div>
             </div>
@@ -200,8 +200,8 @@ export default function BlogMai2026Page() {
             <p>
               Im Februar 2026 hat die US-amerikanische FDA etwas getan, das Millionen Frauen
               weltweit betrifft: Sie entfernte den sogenannten „Black Box Warning" von sechs
-              Hormontherapie-Präparaten (HRT). Dieser Warnhinweis hatte 23 Jahre lang — seit
-              der kontroversen Women&apos;s Health Initiative (WHI)-Studie von 2002 — dafür
+              Hormontherapie-Präparaten (HRT). Dieser Warnhinweis hatte 23 Jahre lang, seit
+              der kontroversen Women&apos;s Health Initiative (WHI)-Studie von 2002, dafür
               gesorgt, dass HRT als gefährlich galt und die Verschreibungsraten um bis zu 80 %
               einbrachen.
             </p>
@@ -211,14 +211,14 @@ export default function BlogMai2026Page() {
               Herzerkrankungsrisiko um bis zu{" "}
               <strong>50 % senken</strong>, das Alzheimer-Risiko um{" "}
               <strong>35 % reduzieren</strong> und das Frakturrisiko um bis zu{" "}
-              <strong>60 % verringern</strong>. Und das Brustkrebsrisiko — der ursprüngliche
-              Auslöser der Panik — gilt bei dieser Kombination nach aktuellen Daten als nicht
+              <strong>60 % verringern</strong>. Und das Brustkrebsrisiko, der ursprüngliche
+              Auslöser der Panik, gilt bei dieser Kombination nach aktuellen Daten als nicht
               erhöht.
             </p>
             <p>
               Trotzdem: Nur rund 2 Millionen von 41 Millionen infrage kommenden US-Frauen
               erhalten derzeit eine HRT-Verschreibung. Das ist nicht nur eine medizinische
-              Lücke — es ist ein generationelles Versagen der Kommunikation. In Deutschland
+              Lücke, es ist ein generationelles Versagen der Kommunikation. In Deutschland
               kämpfen Frauen zusätzlich damit, dass die gesetzliche Krankenversicherung HRT
               in der Regel nicht erstattet.
             </p>
@@ -250,7 +250,7 @@ export default function BlogMai2026Page() {
               className="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all"
             >
               <span className="material-symbols-outlined text-base">arrow_forward</span>
-              Vollständiger Artikel: HRT 2026 — Was sich geändert hat
+              Vollständiger Artikel: Was sich bei HRT 2026 geändert hat
             </Link>
           </div>
         </section>
@@ -261,7 +261,7 @@ export default function BlogMai2026Page() {
             id="menstruation-heading"
             className="text-2xl font-headline font-bold mb-6"
           >
-            Mai ist Menstruationsgesundheits-Monat — mit einem unbequemen Thema
+            Mai ist Menstruationsgesundheits-Monat: ein unbequemes Thema
           </h2>
 
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
@@ -273,17 +273,17 @@ export default function BlogMai2026Page() {
             <p>
               Gemeint sind Symptome wie starke Krämpfe, die Frauen arbeitsunfähig machen,
               exzessiv starke Blutungen, die zu Erschöpfung und Eisenmangel führen, oder
-              chronische Beckenschmerzen — Beschwerden, die jahrzehntelang als „eben so"
+              chronische Beckenschmerzen, Beschwerden, die jahrzehntelang als „eben so"
               abgetan wurden. Hinter diesen Symptomen stecken häufig behandelbare
               Erkrankungen wie Endometriose, Myome oder Adenomyose.
             </p>
             <p>
               In Deutschland dauert es im Schnitt{" "}
               <strong>7–10 Jahre</strong>, bis Endometriose diagnostiziert wird. Das ist kein
-              medizinisches Versagen allein — es ist auch ein kulturelles Problem: Schmerz
+              medizinisches Versagen allein, es ist auch ein kulturelles Problem: Schmerz
               bei Frauen wird zu selten ernst genommen. Die Kampagne setzt genau hier an und
-              fordert, dass Frauen aufhören, Schmerzen als unvermeidlich hinzunehmen — und
-              stattdessen nach Antworten fragen.
+              fordert, dass Frauen aufhören, Schmerzen als unvermeidlich hinzunehmen, und
+              stattdessen nach Antworten zu fragen.
             </p>
           </div>
 
@@ -342,12 +342,12 @@ export default function BlogMai2026Page() {
               </span>
               <div>
                 <p className="font-bold text-on-surface text-sm mb-2">
-                  Peri — das erste Wearable für die Perimenopause
+                  Peri: das erste Wearable für die Perimenopause
                 </p>
                 <p className="text-sm text-on-surface-variant font-body leading-relaxed">
                   Am 2. April 2026 hat <em>Peri</em> das erste Wearable speziell für die
                   Perimenopause auf den Markt gebracht. Es misst kontinuierlich Biomarker,
-                  die Hormonschwankungen sichtbar machen — noch bevor Symptome auftreten.
+                  die Hormonschwankungen sichtbar machen, noch bevor Symptome auftreten.
                   Das ermöglicht objektive Daten statt subjektiver Selbsteinschätzung.
                 </p>
               </div>
@@ -363,7 +363,7 @@ export default function BlogMai2026Page() {
                 </p>
                 <p className="text-sm text-on-surface-variant font-body leading-relaxed">
                   Binden und Tampons werden zu „datengestützten Gesundheitspunkten"
-                  weiterentwickelt — sie könnten bald Biomarker messen, die auf Myome,
+                  weiterentwickelt: Sie könnten bald Biomarker messen, die auf Myome,
                   Anämie und Endometriose hindeuten. Eine noch frühe, aber vielversprechende
                   Entwicklung an der Grenze von Femtech und Diagnostik.
                 </p>
@@ -381,7 +381,7 @@ export default function BlogMai2026Page() {
                 <p className="text-sm text-on-surface-variant font-body leading-relaxed">
                   Das MIT hat eine Initiative gestartet, um KI gezielt für die Erkennung
                   frauenspezifischer Erkrankungen zu entwickeln. Frauen sind in KI-Medizin-
-                  Datensätzen systematisch unterrepräsentiert — das soll sich ändern.
+                  Datensätzen systematisch unterrepräsentiert, das soll sich ändern.
                 </p>
               </div>
             </div>
@@ -394,7 +394,7 @@ export default function BlogMai2026Page() {
             id="gehirn-heading"
             className="text-2xl font-headline font-bold mb-6"
           >
-            Menopause ist eine Gehirnfrage — und das wird endlich anerkannt
+            Menopause ist eine Gehirnfrage, und das wird endlich anerkannt
           </h2>
 
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
@@ -402,14 +402,14 @@ export default function BlogMai2026Page() {
               Einer der wichtigsten Paradigmenwechsel in 2026: Menopause wird nicht mehr
               nur als reproduktiver Übergang verstanden, sondern als{" "}
               <strong>neurologisches Ereignis</strong>. Das Gehirn ist ein
-              östrogenabhängiges Organ — wenn der Spiegel sinkt, verändern sich
+              östrogenabhängiges Organ: Wenn der Spiegel sinkt, verändern sich
               Energieproduktion, Entzündungsregulation und neuronale Plastizität.
             </p>
             <p>
               Die Zahlen sind bemerkenswert:{" "}
               <strong>Zwei Drittel aller Alzheimer-Erkrankten sind Frauen</strong>.
               Forschende sehen einen direkten Zusammenhang mit dem Östrogenabfall in der
-              Menopause — und aktuelle Studien zeigen, dass HRT, innerhalb von 5 Jahren
+              Menopause. Aktuelle Studien zeigen, dass HRT, innerhalb von 5 Jahren
               nach Menopausebeginn gestartet, das Alzheimer-Risiko um bis zu 30 % senken
               kann.
             </p>
@@ -417,7 +417,7 @@ export default function BlogMai2026Page() {
               Das gibt dieser Debatte eine neue Dringlichkeit: Wer Menopause-Versorgung
               verbessert, betreibt gleichzeitig Demenz-Prävention. Pivotal Ventures und
               Wellcome Leap haben 100 Millionen US-Dollar für Frauengesundheitsforschung
-              zugesagt — ein Zeichen, dass diese Verbindung auch auf Investorenebene
+              zugesagt, ein Zeichen, dass diese Verbindung auch auf Investorenebene
               angekommen ist.
             </p>
           </div>
@@ -427,7 +427,7 @@ export default function BlogMai2026Page() {
               Was das für dich bedeutet
             </p>
             <p className="text-sm text-on-primary-container/80 font-body leading-relaxed">
-              Perimenopause-Symptome sind nicht nur lästig — sie können frühe Signale einer
+              Perimenopause-Symptome sind nicht nur lästig, sie können frühe Signale einer
               neurologischen Veränderung sein. Das ist kein Grund zur Panik, aber ein guter
               Grund, sie ernst zu nehmen und frühzeitig mit einer Ärztin zu besprechen.
             </p>
@@ -444,7 +444,7 @@ export default function BlogMai2026Page() {
           </h2>
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
-              Frauengesundheit ist kein Nischenthema mehr — weder wissenschaftlich noch
+              Frauengesundheit ist kein Nischenthema mehr, weder wissenschaftlich noch
               wirtschaftlich noch politisch. Was sich gerade verändert, ist fundamental:
               Das medizinische System beginnt, Frauen als primäre Zielgruppe zu behandeln
               und nicht als Sonderfall des männlichen Standardpatienten.
@@ -452,8 +452,8 @@ export default function BlogMai2026Page() {
             <p>
               Gleichzeitig gibt es erhebliche Lücken: Zwischen dem, was die Forschung
               weiß, und dem, was Frauen tatsächlich an Versorgung erhalten, klafft eine
-              enorme Lücke. Diese Lücke zu schließen — durch Information, bessere Tools
-              und den Zugang zu passenden Spezialistinnen — ist der Kern dessen, woran
+              enorme Lücke. Diese Lücke zu schließen, durch Information, bessere Tools
+              und den Zugang zu passenden Spezialistinnen, ist der Kern dessen, woran
               wir bei Aera arbeiten.
             </p>
             <p>
@@ -477,7 +477,7 @@ export default function BlogMai2026Page() {
               {
                 href: "/themen/hormonersatztherapie-2026",
                 label: "Hormonersatztherapie 2026",
-                desc: "Was sich durch den FDA-Entscheid geändert hat — und was das für dich bedeutet",
+                desc: "Was sich durch den FDA-Entscheid geändert hat, und was das für dich bedeutet",
               },
               {
                 href: "/themen/glp1-pcos-wechseljahre",
@@ -514,7 +514,7 @@ export default function BlogMai2026Page() {
           </h2>
           <p className="text-on-primary/80 mb-8 max-w-lg mx-auto font-body">
             Trag dich auf die Warteliste ein und erhalte unseren monatlichen Newsletter
-            zur Frauengesundheit — kostenlos, ohne Werbung.
+            zur Frauengesundheit, kostenlos und ohne Werbung.
           </p>
           <Link
             href="/check"

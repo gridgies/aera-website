@@ -23,7 +23,7 @@ const HOME_FAQS = [
   {
     question: "Für wen ist Aera Health geeignet?",
     answer:
-      "Aera Health richtet sich an Frauen, die unter hormonellen Beschwerden leiden – insbesondere Wechseljahre (Perimenopause, Menopause), Hashimoto Thyreoiditis, Schilddrüsenunterfunktion oder allgemeine Hormonstörungen.",
+      "Aera Health richtet sich an Frauen, die unter hormonellen Beschwerden leiden, insbesondere Wechseljahre (Perimenopause, Menopause), Hashimoto Thyreoiditis, Schilddrüsenunterfunktion oder allgemeine Hormonstörungen.",
   },
   {
     question: "Ersetzt Aera Health den Arztbesuch?",
@@ -166,7 +166,7 @@ export default function HomePage() {
                   Ein ganzheitlicher Blick auf deine Gesundheit
                 </h3>
                 <p className="text-on-secondary-container/70 text-sm font-body">
-                  Deinen Körper als ein vollständiges, vernetztes System betrachten – nicht als isolierte Teile.
+                  Deinen Körper als ein vollständiges, vernetztes System betrachten, nicht als isolierte Teile.
                 </p>
               </div>
             </div>

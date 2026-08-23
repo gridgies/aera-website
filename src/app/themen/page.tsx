@@ -129,7 +129,7 @@ export default function ThemenPage() {
             Menopause nach Lebensphase
           </h2>
           <p className="text-on-surface-variant font-body text-sm mb-8">
-            Hormonschwankungen beginnen früher als viele denken – und jede Phase ist anders.
+            Hormonschwankungen beginnen früher als viele denken, und jede Phase ist anders.
           </p>
           <div className="grid grid-cols-3 sm:grid-cols-5 gap-3">
             {Object.entries(AGE_PAGES).map(([alter, page]) => (
@@ -153,7 +153,7 @@ export default function ThemenPage() {
             Symptome verstehen
           </h2>
           <p className="text-on-surface-variant font-body text-sm mb-8">
-            Viele Symptome haben mehrere hormonelle Ursachen – hier findest du sie nach Thema sortiert.
+            Viele Symptome haben mehrere hormonelle Ursachen. Hier findest du sie nach Thema sortiert.
           </p>
           <div className="grid sm:grid-cols-2 gap-4">
             {conditions.map((condition) => (

@@ -20,10 +20,10 @@ export const AGE_PAGES: Record<string, AgePage> = {
     metaDescription:
       "Wechseljahre mit 30? Hormonelle Symptome in den Dreißigern können eine frühe Perimenopause, Hashimoto, PCOS oder Stress sein. Was dahintersteckt und wann zum Arzt.",
     intro:
-      "Zyklusveränderungen, Erschöpfung, Stimmungsschwankungen oder PMS-Symptome mit 30 – das ist kein seltenes Phänomen. Aber echte Wechseljahre mit 30 sind ungewöhnlich. Was dahintersteckt, ist oft eine Kombination aus hormonellen Faktoren, Stress, Schilddrüsenveränderungen oder einer beginnenden Hormondysregulation. Dieses Begleitdokument hilft, die Ursachen zu verstehen.",
+      "Zyklusveränderungen, Erschöpfung, Stimmungsschwankungen oder PMS-Symptome mit 30 sind kein seltenes Phänomen. Aber echte Wechseljahre mit 30 sind ungewöhnlich. Was dahintersteckt, ist oft eine Kombination aus hormonellen Faktoren, Stress, Schilddrüsenveränderungen oder einer beginnenden Hormondysregulation. Dieses Begleitdokument hilft, die Ursachen zu verstehen.",
     phase: "Prämenopause / mögliche frühe Hormondysregulation",
     phaseDescription:
-      "Mit 30 ist eine echte Perimenopause sehr ungewöhnlich – sie betrifft nur etwa 1 % der Frauen unter 35. Wahrscheinlichere Ursachen hormoneller Symptome mit 30 sind: Hashimoto-Thyreoiditis (häufig in dieser Altersgruppe), PCOS (polyzystisches Ovarsyndrom), Eisenmangel, Vitamin-D-Mangel, chronischer Stress mit Cortisolanstieg oder das Absetzen hormoneller Verhütung.",
+      "Mit 30 ist eine echte Perimenopause sehr ungewöhnlich, sie betrifft nur etwa 1 % der Frauen unter 35. Wahrscheinlichere Ursachen hormoneller Symptome mit 30 sind: Hashimoto-Thyreoiditis (häufig in dieser Altersgruppe), PCOS (polyzystisches Ovarsyndrom), Eisenmangel, Vitamin-D-Mangel, chronischer Stress mit Cortisolanstieg oder das Absetzen hormoneller Verhütung.",
     typicalSymptoms: [
       "Zyklusveränderungen (kürzer, länger oder unregelmäßig)",
       "Verstärkte PMS-Symptome",
@@ -35,12 +35,12 @@ export const AGE_PAGES: Record<string, AgePage> = {
     uniqueContext:
       "Mit 30 ist es besonders wichtig, andere Ursachen vollständig auszuschließen, bevor eine frühe Perimenopause vermutet wird. Ein vollständiges Hormonpanel (TSH, Anti-TPO, FSH, Östradiol, Testosteron, DHEA-S, AMH, Ferritin, Vitamin D) gibt Aufschluss. Hashimoto ist in dieser Altersgruppe besonders häufig und kann alle typischen 'Hormonsymptome' verursachen.",
     whenToSeeDoctor:
-      "Wenn Sie mit 30 unregelmäßige Zyklen, starke PMS-Symptome, anhaltende Müdigkeit oder Haarausfall bemerken: Gynäkologin oder Endokrinologin aufsuchen. Eine frühe Diagnose – egal ob Hashimoto, PCOS oder eine andere Hormonstörung – ermöglicht frühzeitige Unterstützung. Vorzeitige Ovarialinsuffizienz (POI) sollte bei anhaltend erhöhtem FSH ausgeschlossen werden.",
+      "Wenn Sie mit 30 unregelmäßige Zyklen, starke PMS-Symptome, anhaltende Müdigkeit oder Haarausfall bemerken: Gynäkologin oder Endokrinologin aufsuchen. Eine frühe Diagnose, egal ob Hashimoto, PCOS oder eine andere Hormonstörung, ermöglicht frühzeitige Unterstützung. Vorzeitige Ovarialinsuffizienz (POI) sollte bei anhaltend erhöhtem FSH ausgeschlossen werden.",
     faqs: [
       {
         question: "Kann man mit 30 schon in den Wechseljahren sein?",
         answer:
-          "Echte Wechseljahre (Perimenopause) mit 30 sind sehr selten – sie betreffen ca. 1 % der Frauen. Eine vorzeitige Ovarialinsuffizienz (POI, früher 'vorzeitige Menopause') tritt bei ca. 1 % der Frauen unter 40 auf und ist durch dauerhaft erhöhte FSH-Werte und ausbleibende Periode gekennzeichnet. Häufiger sind mit 30 andere hormonelle Ursachen: Hashimoto, PCOS, Stress-Hormonstörungen oder Nachwirkungen nach dem Absetzen der Pille.",
+          "Echte Wechseljahre (Perimenopause) mit 30 sind sehr selten, sie betreffen ca. 1 % der Frauen. Eine vorzeitige Ovarialinsuffizienz (POI, früher 'vorzeitige Menopause') tritt bei ca. 1 % der Frauen unter 40 auf und ist durch dauerhaft erhöhte FSH-Werte und ausbleibende Periode gekennzeichnet. Häufiger sind mit 30 andere hormonelle Ursachen: Hashimoto, PCOS, Stress-Hormonstörungen oder Nachwirkungen nach dem Absetzen der Pille.",
       },
       {
         question: "Was kann hormonelle Symptome mit 30 verursachen?",
@@ -60,9 +60,9 @@ export const AGE_PAGES: Record<string, AgePage> = {
     alterLabel: "35",
     title: "Wechseljahre mit 35: Frühe Perimenopause verstehen",
     metaDescription:
-      "Wechseljahre mit 35? Frühe Perimenopause ist real. Symptome, Ursachen und was Sie jetzt tun können – medizinisch fundiert.",
+      "Wechseljahre mit 35? Frühe Perimenopause ist real. Symptome, Ursachen und was Sie jetzt tun können. Medizinisch fundiert.",
     intro:
-      "Wechseljahre mit 35 klingt ungewöhnlich – aber frühe hormonelle Veränderungen betreffen mehr Frauen, als viele denken. Zwischen dem 35. und 40. Lebensjahr beginnt bei vielen Frauen eine Phase, in der die Hormonspiegel leicht zu schwanken beginnen. Das ist keine Seltenheit, sondern Biologie.",
+      "Wechseljahre mit 35 klingt ungewöhnlich, aber frühe hormonelle Veränderungen betreffen mehr Frauen, als viele denken. Zwischen dem 35. und 40. Lebensjahr beginnt bei vielen Frauen eine Phase, in der die Hormonspiegel leicht zu schwanken beginnen. Das ist keine Seltenheit, sondern Biologie.",
     phase: "Frühe Perimenopause / Prämenopause",
     phaseDescription:
       "Mit 35 können erste Hormonschwankungen beginnen, die auf eine beginnende Perimenopause hinweisen. Die Eierstöcke produzieren noch ausreichend Östrogen, aber der Zyklus kann unregelmäßiger werden.",
@@ -101,9 +101,9 @@ export const AGE_PAGES: Record<string, AgePage> = {
     alterLabel: "40",
     title: "Wechseljahre mit 40: Perimenopause erkennen und verstehen",
     metaDescription:
-      "Wechseljahre mit 40: Welche Symptome sind typisch? Perimenopause ab 40 – was sich hormonell verändert und was Sie tun können.",
+      "Wechseljahre mit 40: Welche Symptome sind typisch? Perimenopause ab 40: was sich hormonell verändert und was Sie tun können.",
     intro:
-      "Mit 40 beginnt für viele Frauen eine Phase spürbarer hormoneller Veränderungen. Die Perimenopause – die Zeit vor der eigentlichen Menopause – startet häufig zwischen dem 40. und 45. Lebensjahr. Viele Frauen sind überrascht, wie früh sich der Körper verändern kann.",
+      "Mit 40 beginnt für viele Frauen eine Phase spürbarer hormoneller Veränderungen. Die Perimenopause, die Zeit vor der eigentlichen Menopause, startet häufig zwischen dem 40. und 45. Lebensjahr. Viele Frauen sind überrascht, wie früh sich der Körper verändern kann.",
     phase: "Perimenopause (Beginn)",
     phaseDescription:
       "In den 40ern beginnt die Perimenopause für viele Frauen ernsthaft. Die Eierstöcke produzieren weniger Progesteron, Östrogenspiegel schwanken stärker. Der Zyklus verändert sich, und erste typische Wechseljahresbeschwerden treten auf.",
@@ -116,7 +116,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
       "Müdigkeit und Konzentrationsprobleme",
     ],
     uniqueContext:
-      "Mit 40 sind viele Frauen noch mitten im Berufsleben und in der Familienplanung. Die Symptome der Perimenopause werden oft als Stress abgetan. Wichtig: Auch mit 40 ist eine Schwangerschaft noch möglich – Kontrazeption ist weiterhin nötig.",
+      "Mit 40 sind viele Frauen noch mitten im Berufsleben und in der Familienplanung. Die Symptome der Perimenopause werden oft als Stress abgetan. Wichtig: Auch mit 40 ist eine Schwangerschaft noch möglich, Kontrazeption ist weiterhin nötig.",
     whenToSeeDoctor:
       "Wenn Symptome den Alltag beeinträchtigen oder Zyklusveränderungen stark sind, Gynäkologin aufsuchen. Ein Hormonpanel kann Klarheit schaffen, auch wenn FSH-Werte in der Perimenopause stark schwanken.",
     faqs: [
@@ -145,7 +145,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
     metaDescription:
       "Wechseljahre mit 45: Typische Symptome, Hormonstatus und was jetzt hilft. Alles über Perimenopause ab 45.",
     intro:
-      "Mit 45 befinden sich die meisten Frauen mitten in der Perimenopause. Die Hormonspiegel – besonders Östrogen und Progesteron – schwanken erheblich, und viele Frauen erleben einen Höhepunkt der Beschwerden. Das ist die intensivste Phase vor der eigentlichen Menopause.",
+      "Mit 45 befinden sich die meisten Frauen mitten in der Perimenopause. Die Hormonspiegel, besonders Östrogen und Progesteron, schwanken erheblich, und viele Frauen erleben einen Höhepunkt der Beschwerden. Das ist die intensivste Phase vor der eigentlichen Menopause.",
     phase: "Perimenopause (Hochphase)",
     phaseDescription:
       "Mit 45 sind Zyklusveränderungen häufig deutlich spürbar. Hitzewallungen, Schlafstörungen und Stimmungsschwankungen können intensiver werden. Die Östrogenspiegel schwanken stark und beginnen langfristig zu sinken.",
@@ -161,12 +161,12 @@ export const AGE_PAGES: Record<string, AgePage> = {
     uniqueContext:
       "Mit 45 lohnt es sich, eine Basismessung der Knochendichte zu erwägen, da Östrogen die Knochen schützt. Auch kardiovaskuläre Gesundheit wird relevanter, da Östrogen das Herz-Kreislauf-System schützt.",
     whenToSeeDoctor:
-      "Bei stark belastenden Symptomen – besonders schwere Schlafstörungen, depressive Verstimmungen oder Herzrasen – unbedingt zur Ärztin. Hormonersatztherapie (HRT) kann ab diesem Alter eine wertvolle Option sein.",
+      "Bei stark belastenden Symptomen, besonders schwere Schlafstörungen, depressive Verstimmungen oder Herzrasen, unbedingt zur Ärztin. Hormonersatztherapie (HRT) kann ab diesem Alter eine wertvolle Option sein.",
     faqs: [
       {
         question: "Wie lange dauern Wechseljahresbeschwerden ab 45?",
         answer:
-          "Die intensivste Phase der Perimenopause dauert typischerweise 2–8 Jahre. Hitzewallungen können bei manchen Frauen noch Jahre nach der Menopause anhalten. Ohne Behandlung variiert die Dauer stark – viele Frauen erleben zwischen 45 und 55 die intensivsten Beschwerden.",
+          "Die intensivste Phase der Perimenopause dauert typischerweise 2–8 Jahre. Hitzewallungen können bei manchen Frauen noch Jahre nach der Menopause anhalten. Ohne Behandlung variiert die Dauer stark. Viele Frauen erleben zwischen 45 und 55 die intensivsten Beschwerden.",
       },
       {
         question: "Sollte ich mit 45 eine Hormontherapie (HRT) beginnen?",
@@ -176,7 +176,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
       {
         question: "Nehmen Frauen mit 45 in den Wechseljahren zu?",
         answer:
-          "Viele Frauen berichten von Gewichtszunahme – besonders im Bauchbereich – ab Mitte 40. Das liegt am sinkenden Östrogenspiegel (der Fettspeicherung verlagert), am Muskelabbau und einem langsameren Stoffwechsel. Krafttraining und proteinreiche Ernährung sind die effektivsten Gegenmaßnahmen.",
+          "Viele Frauen berichten von Gewichtszunahme, besonders im Bauchbereich, ab Mitte 40. Das liegt am sinkenden Östrogenspiegel (der Fettspeicherung verlagert), am Muskelabbau und einem langsameren Stoffwechsel. Krafttraining und proteinreiche Ernährung sind die effektivsten Gegenmaßnahmen.",
       },
     ],
   },
@@ -188,7 +188,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
     metaDescription:
       "Wechseljahre mit 50: Die Menopause naht. Was passiert im Körper, welche Symptome sind normal und wie geht das Leben danach weiter?",
     intro:
-      "Mit 50 nähern sich die meisten Frauen dem Zeitpunkt der Menopause – dem Ende der Menstruation. Das Durchschnittsalter der Menopause in Deutschland liegt bei 51 Jahren. Dieser Übergang ist ein großer Meilenstein, der mit vielen Veränderungen verbunden ist – aber auch mit einer neuen Phase der Gesundheit.",
+      "Mit 50 nähern sich die meisten Frauen dem Zeitpunkt der Menopause, dem Ende der Menstruation. Das Durchschnittsalter der Menopause in Deutschland liegt bei 51 Jahren. Dieser Übergang ist ein großer Meilenstein, der mit vielen Veränderungen verbunden ist, aber auch mit einer neuen Phase der Gesundheit.",
     phase: "Späte Perimenopause / Menopause",
     phaseDescription:
       "Um das 50. Lebensjahr herum erleben viele Frauen die letzte Menstruation oder lange Aussetzer. Der Körper stellt sich auf einen dauerhaft niedrigeren Östrogenspiegel ein.",
@@ -231,7 +231,7 @@ export const AGE_PAGES: Record<string, AgePage> = {
     metaDescription:
       "Wechseljahre mit 55: Was ist in der Postmenopause normal? Langzeitgesundheit, Knochen, Herz und Wohlbefinden.",
     intro:
-      "Mit 55 sind die meisten Frauen in der Postmenopause – der Körper hat sich an ein Leben mit dauerhaft niedrigem Östrogenspiegel angepasst. Viele Beschwerden der intensiven Perimenopause-Phase klingen ab, aber die Langzeitgesundheit rückt in den Fokus: Knochen, Herz und allgemeines Wohlbefinden.",
+      "Mit 55 sind die meisten Frauen in der Postmenopause. Der Körper hat sich an ein Leben mit dauerhaft niedrigem Östrogenspiegel angepasst. Viele Beschwerden der intensiven Perimenopause-Phase klingen ab, aber die Langzeitgesundheit rückt in den Fokus: Knochen, Herz und allgemeines Wohlbefinden.",
     phase: "Postmenopause",
     phaseDescription:
       "Mit 55 sind die meisten Frauen seit einigen Jahren in der Postmenopause. Der Hormonhaushalt hat sich auf einem dauerhaft niedrigeren Niveau stabilisiert.",
@@ -271,14 +271,14 @@ export const AGE_PAGES: Record<string, AgePage> = {
     alterLabel: "60",
     title: "Wechseljahre mit 60: Postmenopause, Knochen & Herz",
     metaDescription:
-      "Wechseljahre mit 60: Was passiert in der Postmenopause? Osteoporose, Herzgesundheit, Beschwerden und was Frauen ab 60 wissen sollten – medizinisch fundiert.",
+      "Wechseljahre mit 60: Was passiert in der Postmenopause? Osteoporose, Herzgesundheit, Beschwerden und was Frauen ab 60 wissen sollten. Medizinisch fundiert.",
     intro:
-      "Mit 60 sind die meisten Frauen seit einigen Jahren in der Postmenopause – der Phase nach der letzten Menstruation. Hitzewallungen nehmen oft ab, aber andere gesundheitliche Aspekte gewinnen an Bedeutung: Knochengesundheit, Herzgesundheit, kognitive Funktion und Scheidentrockenheit. Diese Phase birgt eigene Herausforderungen und Chancen.",
+      "Mit 60 sind die meisten Frauen seit einigen Jahren in der Postmenopause, der Phase nach der letzten Menstruation. Hitzewallungen nehmen oft ab, aber andere gesundheitliche Aspekte gewinnen an Bedeutung: Knochengesundheit, Herzgesundheit, kognitive Funktion und Scheidentrockenheit. Diese Phase birgt eigene Herausforderungen und Chancen.",
     phase: "Postmenopause (meist 7–15+ Jahre nach der letzten Menstruation)",
     phaseDescription:
       "Die Postmenopause beginnt 12 Monate nach der letzten Menstruation und hält für den Rest des Lebens an. Östrogen bleibt dauerhaft auf niedrigem Niveau. Typisch sind: nachlassende Hitzewallungen bei vielen Frauen, aber persistierende oder neue Beschwerden wie Scheidentrockenheit, Gelenkschmerzen, kognitive Veränderungen und erhöhtes Risiko für Osteoporose und Herzerkrankungen.",
     typicalSymptoms: [
-      "Scheidentrockenheit und Beschwerden beim Geschlechtsverkehr (GSM – genitourinary syndrome of menopause)",
+      "Scheidentrockenheit und Beschwerden beim Geschlechtsverkehr (GSM: genitourinary syndrome of menopause)",
       "Erhöhtes Osteoporoserisiko durch anhaltenden Östrogenmangel",
       "Gelenkschmerzen und Muskelabbau",
       "Kognitive Veränderungen ('Brain Fog', Gedächtnisveränderungen)",
@@ -286,24 +286,24 @@ export const AGE_PAGES: Record<string, AgePage> = {
       "Gewichtszunahme, insbesondere viszerales Fettgewebe",
     ],
     uniqueContext:
-      "Mit 60 rücken Prävention und Langzeitgesundheit in den Vordergrund: Knochendichtemessung (DXA) empfohlen, kardiovaskuläres Risiko überprüfen, Koloskopie und Mammographie aktuell halten. Scheidentrockenheit (GSM) wird von vielen Frauen schweigend ertragen – lokale Östrogentherapie (vaginal) ist auch noch nach Jahren der Postmenopause wirksam und sicher. Hashimoto tritt auch in der Postmenopause häufig erstmals auf – TSH-Kontrolle sinnvoll.",
+      "Mit 60 rücken Prävention und Langzeitgesundheit in den Vordergrund: Knochendichtemessung (DXA) empfohlen, kardiovaskuläres Risiko überprüfen, Koloskopie und Mammographie aktuell halten. Scheidentrockenheit (GSM) wird von vielen Frauen schweigend ertragen. Lokale Östrogentherapie (vaginal) ist auch noch nach Jahren der Postmenopause wirksam und sicher. Hashimoto tritt auch in der Postmenopause häufig erstmals auf, eine TSH-Kontrolle ist sinnvoll.",
     whenToSeeDoctor:
-      "Bei Osteoporose-Risikofaktoren (Rauchen, Untergewicht, Familienanamnese, langjährige Kortison-Einnahme) ist eine DXA-Knochendichtemessung wichtig. Bei neu auftretenden Beschwerden wie starker Müdigkeit, Gewichtszunahme oder Kälteunverträglichkeit: Schilddrüse abklären. Scheidentrockenheit und Blasenbeschwerden: Gynäkologin aufsuchen – wirksame lokale Therapien sind verfügbar.",
+      "Bei Osteoporose-Risikofaktoren (Rauchen, Untergewicht, Familienanamnese, langjährige Kortison-Einnahme) ist eine DXA-Knochendichtemessung wichtig. Bei neu auftretenden Beschwerden wie starker Müdigkeit, Gewichtszunahme oder Kälteunverträglichkeit: Schilddrüse abklären. Scheidentrockenheit und Blasenbeschwerden: Gynäkologin aufsuchen, wirksame lokale Therapien sind verfügbar.",
     faqs: [
       {
         question: "Hören Hitzewallungen mit 60 endlich auf?",
         answer:
-          "Für viele Frauen ja – aber nicht für alle. Studien zeigen, dass etwa 40 % der Frauen auch in der Postmenopause (über 60) noch Hitzewallungen haben. Die SWAN-Studie zeigte, dass Hitzewallungen im Median 7,4 Jahre andauern, bei manchen Frauen aber 10–15 Jahre. Wenn Hitzewallungen mit 60 noch stark sind und die Lebensqualität beeinträchtigen, ist ein Gespräch über Therapieoptionen (inklusive lokaler oder systemischer HRT) sinnvoll.",
+          "Für viele Frauen ja, aber nicht für alle. Studien zeigen, dass etwa 40 % der Frauen auch in der Postmenopause (über 60) noch Hitzewallungen haben. Die SWAN-Studie zeigte, dass Hitzewallungen im Median 7,4 Jahre andauern, bei manchen Frauen aber 10–15 Jahre. Wenn Hitzewallungen mit 60 noch stark sind und die Lebensqualität beeinträchtigen, ist ein Gespräch über Therapieoptionen (inklusive lokaler oder systemischer HRT) sinnvoll.",
       },
       {
         question: "Wie schütze ich meine Knochen in der Postmenopause?",
         answer:
-          "Die wichtigsten Maßnahmen: täglich 1000–1200 mg Kalzium über Ernährung (Milchprodukte, grünes Gemüse, calciumreiches Mineralwasser), Vitamin D auf 40–60 ng/ml optimieren, 2× wöchentlich Krafttraining (der stärkste Knochenstimulus), kein Rauchen, wenig Alkohol. Eine Knochendichtemessung (DXA-Scan) gibt Auskunft über den aktuellen Status – empfohlen für Frauen ab 60 oder früher bei Risikofaktoren.",
+          "Die wichtigsten Maßnahmen: täglich 1000–1200 mg Kalzium über Ernährung (Milchprodukte, grünes Gemüse, calciumreiches Mineralwasser), Vitamin D auf 40–60 ng/ml optimieren, 2× wöchentlich Krafttraining (der stärkste Knochenstimulus), kein Rauchen, wenig Alkohol. Eine Knochendichtemessung (DXA-Scan) gibt Auskunft über den aktuellen Status, empfohlen für Frauen ab 60 oder früher bei Risikofaktoren.",
       },
       {
         question: "Kann ich mit 60 noch mit Hormontherapie anfangen?",
         answer:
-          "Das hängt von Ihrer individuellen Situation ab. Die aktuelle S3-Leitlinie der DGGG empfiehlt, HRT am besten innerhalb von 10 Jahren nach der Menopause und vor dem 60. Lebensjahr zu beginnen ('Window of Opportunity'). Wer nach diesem Fenster beginnt, hat ein höheres kardiovaskuläres Risiko. Für lokale Beschwerden wie Scheidentrockenheit ist eine vaginale (lokale) Östrogentherapie auch deutlich später noch sicher und wirksam – ohne systemische Risiken.",
+          "Das hängt von Ihrer individuellen Situation ab. Die aktuelle S3-Leitlinie der DGGG empfiehlt, HRT am besten innerhalb von 10 Jahren nach der Menopause und vor dem 60. Lebensjahr zu beginnen ('Window of Opportunity'). Wer nach diesem Fenster beginnt, hat ein höheres kardiovaskuläres Risiko. Für lokale Beschwerden wie Scheidentrockenheit ist eine vaginale (lokale) Östrogentherapie auch deutlich später noch sicher und wirksam, ohne systemische Risiken.",
       },
     ],
   },

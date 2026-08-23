@@ -46,12 +46,12 @@ const faqs = [
   {
     question: "Welcher TSH-Wert gilt für Frauen mit 60 Jahren als normal?",
     answer:
-      "Mit 60 Jahren und älter ist ein TSH bis 6,0 mU/L laborüblich noch im Referenzbereich, da TSH physiologisch mit dem Alter leicht ansteigt. Das bedeutet jedoch nicht, dass höhere Werte bei Beschwerden ignoriert werden sollten. Bei Frauen ab 60 mit Müdigkeit, Kälteempfindlichkeit oder Gewichtszunahme sollte TSH zusammen mit fT3 und fT4 bewertet werden – der Zielbereich für symptomatische Frauen liegt auch im Alter bei 1,0–3,0 mU/L.",
+      "Mit 60 Jahren und älter ist ein TSH bis 6,0 mU/L laborüblich noch im Referenzbereich, da TSH physiologisch mit dem Alter leicht ansteigt. Das bedeutet jedoch nicht, dass höhere Werte bei Beschwerden ignoriert werden sollten. Bei Frauen ab 60 mit Müdigkeit, Kälteempfindlichkeit oder Gewichtszunahme sollte TSH zusammen mit fT3 und fT4 bewertet werden. Der Zielbereich für symptomatische Frauen liegt auch im Alter bei 1,0–3,0 mU/L.",
   },
   {
     question: "Was bedeutet TSH-Referenzbereich in Deutschland 2025/2026?",
     answer:
-      "In Deutschland gilt gemäß AWMF-Leitlinie (060-002) der TSH-Referenzbereich von 0,4–4,0 mU/L als Standardwert für Erwachsene. Dieser Wert ist seit Jahren unverändert – trotz wissenschaftlicher Diskussion, ob die obere Grenze auf 2,5 mU/L gesenkt werden sollte. Viele deutsche Endokrinologinnen behandeln symptomatische Patientinnen bereits ab TSH 2,5–3,0 mU/L.",
+      "In Deutschland gilt gemäß AWMF-Leitlinie (060-002) der TSH-Referenzbereich von 0,4–4,0 mU/L als Standardwert für Erwachsene. Dieser Wert ist seit Jahren unverändert, trotz wissenschaftlicher Diskussion, ob die obere Grenze auf 2,5 mU/L gesenkt werden sollte. Viele deutsche Endokrinologinnen behandeln symptomatische Patientinnen bereits ab TSH 2,5–3,0 mU/L.",
   },
   {
     question: "Kann der TSH-Wert normal sein, obwohl ich Symptome habe?",
@@ -81,12 +81,12 @@ const faqs = [
   {
     question: "Welcher TSH-Wert gilt in der Schwangerschaft als zu hoch?",
     answer:
-      "Im 1. Trimester gilt TSH über 2,5 mU/L als behandlungsbedürftig. Viele Fachgesellschaften empfehlen einen Zielwert unter 2,0 mU/L. Im 2. und 3. Trimester liegt die Grenze bei 3,0–3,5 mU/L. Der L-Thyroxin-Bedarf steigt in der Schwangerschaft um 25–50 % an – regelmäßige Kontrollen sind essenziell.",
+      "Im 1. Trimester gilt TSH über 2,5 mU/L als behandlungsbedürftig. Viele Fachgesellschaften empfehlen einen Zielwert unter 2,0 mU/L. Im 2. und 3. Trimester liegt die Grenze bei 3,0–3,5 mU/L. Der L-Thyroxin-Bedarf steigt in der Schwangerschaft um 25–50 % an, regelmäßige Kontrollen sind daher essenziell.",
   },
   {
     question: "Was ist der Unterschied zwischen TSH und fT3/fT4?",
     answer:
-      "TSH (Thyreoidea-stimulierendes Hormon) ist ein Steuerhormon der Hypophyse – es zeigt an, wie stark die Schilddrüse angetrieben wird. fT4 (freies Thyroxin) ist das von der Schilddrüse produzierte Vorläuferhormon. fT3 (freies Trijodthyronin) ist das aktiv wirksame Schilddrüsenhormon, das in Körperzellen aus T4 umgewandelt wird. TSH ist der beste Screeningwert; fT3 und fT4 geben Aufschluss über die tatsächliche Hormonversorgung.",
+      "TSH (Thyreoidea-stimulierendes Hormon) ist ein Steuerhormon der Hypophyse: Es zeigt an, wie stark die Schilddrüse angetrieben wird. fT4 (freies Thyroxin) ist das von der Schilddrüse produzierte Vorläuferhormon. fT3 (freies Trijodthyronin) ist das aktiv wirksame Schilddrüsenhormon, das in Körperzellen aus T4 umgewandelt wird. TSH ist der beste Screeningwert; fT3 und fT4 geben Aufschluss über die tatsächliche Hormonversorgung.",
   },
 ];
 
@@ -99,7 +99,7 @@ const ageTable = [
 ];
 
 const pregnancyTable = [
-  { trimester: "1. Trimester", ziel: "< 2,0 mU/L", grenze: "< 2,5 mU/L", hinweis: "Kritischste Phase – sofort behandeln wenn erhöht" },
+  { trimester: "1. Trimester", ziel: "< 2,0 mU/L", grenze: "< 2,5 mU/L", hinweis: "Kritischste Phase; sofort behandeln, wenn erhöht" },
   { trimester: "2. Trimester", ziel: "< 2,5 mU/L", grenze: "< 3,0 mU/L", hinweis: "L-Thyroxin-Bedarf steigt um 25–50 %" },
   { trimester: "3. Trimester", ziel: "< 3,0 mU/L", grenze: "< 3,5 mU/L", hinweis: "Regelmäßige Kontrolle alle 4–6 Wochen" },
 ];
@@ -150,7 +150,7 @@ export default function TshWertTabellePage() {
               Schilddrüsenwerte & TSH-Wert Tabelle für Frauen nach Alter
             </h1>
             <p className="text-lg text-on-surface-variant font-body leading-relaxed mb-4">
-              Welche TSH-Werte sind normal – mit 30, 40, 50 oder in der Schwangerschaft?
+              Welche TSH-Werte sind normal: mit 30, 40, 50 oder in der Schwangerschaft?
               Hier finden Sie alle Referenzbereiche auf einen Blick: nach Alter, nach Lebenssituation
               und den wichtigen Unterschied zwischen „laborüblich normal" und „optimal für Ihr Wohlbefinden".
             </p>
@@ -239,12 +239,12 @@ export default function TshWertTabellePage() {
               <div className="bg-surface-container rounded-xl p-5 text-center">
                 <div className="text-xl font-bold text-tertiary mb-1">{"> 4,0 mU/L"}</div>
                 <div className="text-sm font-semibold text-on-surface mb-1">Zu hoch</div>
-                <div className="text-xs text-on-surface-variant">Manifeste Hypothyreose – Therapie indiziert</div>
+                <div className="text-xs text-on-surface-variant">Manifeste Hypothyreose: Therapie indiziert</div>
               </div>
             </div>
             <div className="bg-surface-container-low rounded-xl p-5 text-sm text-on-surface-variant font-body">
               <strong className="text-on-surface">Wichtig:</strong> TSH allein reicht bei Hashimoto nicht.
-              Immer auch fT3, fT4 und Anti-TPO bestimmen – denn eine Konversionsstörung (normales fT4, aber
+              Immer auch fT3, fT4 und Anti-TPO bestimmen, denn eine Konversionsstörung (normales fT4, aber
               niedriges fT3) erklärt viele anhaltende Beschwerden trotz „normalem" TSH.
             </div>
           </section>
@@ -293,13 +293,13 @@ export default function TshWertTabellePage() {
             </h2>
             <p className="text-on-surface-variant font-body leading-relaxed mb-4">
               Der klassische Referenzbereich von 0,4–4,0 mU/L wurde aus gemischten Bevölkerungsstichproben
-              berechnet — die auch Personen mit unerkannten Schilddrüsenerkrankungen enthielten. Das setzt
+              berechnet, die auch Personen mit unerkannten Schilddrüsenerkrankungen enthielten. Das setzt
               die obere Grenze künstlich hoch.
             </p>
             <p className="text-on-surface-variant font-body leading-relaxed mb-4">
               Mehrere Studien zeigen, dass Frauen im Bereich TSH 2,5–4,0 mU/L mit gleichzeitigen
               Hypothyreose-Symptomen von einer L-Thyroxin-Therapie profitieren können. Viele
-              Endokrinologinnen behandeln deshalb symptomatische Patientinnen bereits ab TSH 2,5 mU/L —
+              Endokrinologinnen behandeln deshalb symptomatische Patientinnen bereits ab TSH 2,5 mU/L,
               auch wenn das Labor den Wert noch als „normal" markiert.
             </p>
             <div className="bg-amber-50 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800 rounded-xl p-5 text-sm font-body">
@@ -307,7 +307,7 @@ export default function TshWertTabellePage() {
               <span className="text-amber-900 dark:text-amber-200">
                 „Normal" im Labor bedeutet nicht automatisch „optimal für Sie". Wenn Ihr TSH labortechnisch
                 normal ist, Sie aber typische Schilddrüsensymptome haben, lassen Sie fT3, fT4 und
-                Antikörper bestimmen — und suchen Sie eine Spezialistin auf.
+                Antikörper bestimmen und suchen Sie eine Spezialistin auf.
               </span>
             </div>
           </section>
@@ -322,13 +322,13 @@ export default function TshWertTabellePage() {
             </p>
             <div className="space-y-3">
               {[
-                { wert: "< 0,1 mU/L", label: "Stark erniedrigt", farbe: "error", bedeutung: "Manifeste Überfunktion oder deutliche L-Thyroxin-Überdosierung – sofort mit Ärztin besprechen." },
+                { wert: "< 0,1 mU/L", label: "Stark erniedrigt", farbe: "error", bedeutung: "Manifeste Überfunktion oder deutliche L-Thyroxin-Überdosierung. Sofort mit Ärztin besprechen." },
                 { wert: "0,1–0,4 mU/L", label: "Leicht erniedrigt", farbe: "tertiary", bedeutung: "Latente Hyperthyreose oder Überdosierung. FT3/fT4 bestimmen, Dosis ggf. anpassen." },
                 { wert: "0,4–1,0 mU/L", label: "Niedrig-normal", farbe: "primary", bedeutung: "Für die meisten Frauen gut. Bei Hashimoto oft der optimale Bereich." },
                 { wert: "1,0–2,5 mU/L", label: "Optimal", farbe: "primary", bedeutung: "Idealer Zielbereich für die meisten Frauen, insbesondere mit Hashimoto oder Schilddrüsenunterfunktion." },
                 { wert: "2,5–4,0 mU/L", label: "Laborüblich normal", farbe: "tertiary", bedeutung: "Laborüblich unauffällig, aber bei Symptomen (Müdigkeit, Frieren) lohnt ein Therapieversuch." },
                 { wert: "4,0–10,0 mU/L", label: "Erhöht", farbe: "error", bedeutung: "Subklinische bis manifeste Hypothyreose. L-Thyroxin-Therapie meist indiziert." },
-                { wert: "> 10,0 mU/L", label: "Stark erhöht", farbe: "error", bedeutung: "Manifeste Hypothyreose – L-Thyroxin-Therapie dringend erforderlich." },
+                { wert: "> 10,0 mU/L", label: "Stark erhöht", farbe: "error", bedeutung: "Manifeste Hypothyreose. L-Thyroxin-Therapie dringend erforderlich." },
               ].map((row) => (
                 <div key={row.wert} className="flex items-start gap-4 bg-surface-container-low rounded-xl p-4">
                   <div className="shrink-0 text-sm font-bold font-body text-on-surface w-32">{row.wert}</div>

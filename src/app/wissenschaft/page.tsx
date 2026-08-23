@@ -57,7 +57,7 @@ export default function WissenschaftPage() {
               <span className="italic">ganzheitliche</span> Langlebigkeit.
             </h1>
             <p className="text-xl md:text-2xl text-on-surface-variant font-body max-w-2xl leading-relaxed mb-10">
-              Aera wird von einem deutschen Expert:innen-Team entwickelt – eine Verbindung aus
+              Aera wird von einem deutschen Expert:innen-Team entwickelt, eine Verbindung aus
               klinischer Präzision und fortschrittlicher Technologie für personalisierte Gesundheit.
             </p>
             <p className="text-sm font-body text-on-surface-variant italic">
@@ -250,7 +250,7 @@ export default function WissenschaftPage() {
           Bereit für deine Aera?
         </h2>
         <p className="text-xl text-on-surface-variant font-body mb-12 max-w-2xl mx-auto leading-relaxed">
-          Beginne noch heute deine Reise zu optimaler Gesundheit – unterstützt durch
+          Beginne noch heute deine Reise zu optimaler Gesundheit, unterstützt durch
           deutsche Präzision und wissenschaftliche Erkenntnisse.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

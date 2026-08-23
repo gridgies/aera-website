@@ -10,20 +10,20 @@ const BASE_URL = "https://www.aerahealth.de";
 export const metadata: Metadata = {
   title: { absolute: "Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026" },
   description:
-    "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet von der Aera Health Redaktion.",
+    "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet von der Aera Health Redaktion.",
   alternates: { canonical: "/fragen" },
   openGraph: {
     title: "Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026",
     description:
-      "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet.",
+      "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet.",
     url: `${BASE_URL}/fragen`,
-    images: [{ url: ogUrl("Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026", "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet."), width: 1200, height: 630 }],
+    images: [{ url: ogUrl("Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026", "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet."), width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026",
-    description: "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet.",
-    images: [ogUrl("Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026", "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet.")],
+    description: "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet.",
+    images: [ogUrl("Fragen zu Wechseljahren, Hashimoto & Hormonen – Antworten 2026", "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet.")],
   },
 };
 
@@ -48,7 +48,7 @@ export default function FragenIndex() {
           medicalWebPageSchema({
             name: "Fragen & Antworten: Wechseljahre, Hashimoto, Hormone",
             description:
-              "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet.",
+              "Häufige Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet.",
             url: pageUrl,
             dateModified: today,
           })
@@ -69,7 +69,7 @@ export default function FragenIndex() {
             Fragen & Antworten
           </h1>
           <p className="text-xl text-on-surface-variant font-body leading-relaxed italic max-w-2xl">
-            Die häufigsten Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen – medizinisch fundiert beantwortet.
+            Die häufigsten Fragen zu Wechseljahren, Hashimoto, Schilddrüse und Hormonen, medizinisch fundiert beantwortet.
           </p>
         </header>
 

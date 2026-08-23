@@ -34,10 +34,10 @@ const breadcrumbs = [
 ];
 
 const highlights = [
-  "Frauen-Subreddits wachsen rasant — r/askwomenover60 legte im Jahresvergleich um 1.924 % zu — und 81 % der Frauen fühlen sich dort wohler als bei Familie oder Ärzt:innen",
+  "Frauen-Subreddits wachsen rasant: r/askwomenover60 legte im Jahresvergleich um 1.924 % zu, und 81 % der Frauen fühlen sich dort wohler als bei Familie oder Ärzt:innen",
   "Nur 11 % der NIH-Forschungsprioritäten betrafen zwischen 2018 und 2020 frauenspezifische Erkrankungen",
   "GLP-1-Präparate wirken laut einer Harvard-Auswertung stärker auf die Frauenerwerbsquote als ein Hochschulabschluss",
-  "29 % der Frauen nennen Energie und Erschöpfung als drängendstes Gesundheitsthema — noch vor Gewicht und Hormonbalance",
+  "29 % der Frauen nennen Energie und Erschöpfung als drängendstes Gesundheitsthema, noch vor Gewicht und Hormonbalance",
 ];
 
 const topics = [
@@ -162,9 +162,9 @@ export default function BlogAugust2026Page() {
                   +1.924 % Wachstum bei r/askwomenover60
                 </p>
                 <p className="text-rose-800 dark:text-rose-300 text-sm font-body leading-relaxed">
-                  So stark ist eine einzelne Frauen-Community im Jahresvergleich gewachsen —
-                  ein Muster, das sich auch bei r/osteoporosis (+256 %) und r/menopause
-                  (+53 %) zeigt.
+                  So stark ist eine einzelne Frauen-Community im Jahresvergleich gewachsen.
+                  Ein ähnliches Muster zeigt sich auch bei r/osteoporosis (+256 %) und
+                  r/menopause (+53 %).
                 </p>
               </div>
             </div>
@@ -177,8 +177,8 @@ export default function BlogAugust2026Page() {
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
               Eine von Reddit gemeinsam mit der PR-Agentur Weber Shandwick beauftragte Studie
-              — die Interessenlage ist hier offensichtlich, die Zahlen decken sich aber mit
-              unabhängiger Berichterstattung — liefert dazu ein deutliches Bild: 81 % der
+              (die Interessenlage ist hier offensichtlich, die Zahlen decken sich aber mit
+              unabhängiger Berichterstattung) liefert dazu ein deutliches Bild: 81 % der
               befragten Frauen geben an, sich beim Sprechen über sensible Gesundheitsthemen
               wie Beckengesundheit oder sexuelles Trauma auf Reddit wohler zu fühlen als im
               Gespräch mit Familie oder Freund:innen. Befragt wurden 886 erwachsene Frauen und
@@ -187,7 +187,7 @@ export default function BlogAugust2026Page() {
             <p>
               Sichtbar wird das auch im Wachstum einzelner Communities: r/askwomenover60 legte
               im Jahresvergleich um 1.924 % zu, r/osteoporosis um 256 % und r/menopause um
-              53 %. Frauen nutzen Reddit dabei nicht nur für die eigene Gesundheit — 57 % der
+              53 %. Frauen nutzen Reddit dabei nicht nur für die eigene Gesundheit: 57 % der
               Befragten informieren sich dort auch über die Symptome ihrer Partner:innen, um
               sie im Ernstfall besser unterstützen zu können.
             </p>
@@ -195,7 +195,7 @@ export default function BlogAugust2026Page() {
               Der Grund dafür ist kein Zufall. Eine Auswertung der NIH-Forschungsprioritäten
               zeigt, dass zwischen 2018 und 2020 nur rund 11 % der Projekte frauenspezifische
               Erkrankungen adressierten. Klinische Studien und Leitlinien basieren bis heute
-              überwiegend auf männlichen Datensätzen — die gelebte Erfahrung von Frauen findet
+              überwiegend auf männlichen Datensätzen, und die gelebte Erfahrung von Frauen findet
               darin oft keine Sprache. Genau diese Lücke füllen Communities wie Reddit: mit
               echten Erfahrungsberichten statt Studienzusammenfassungen.
             </p>
@@ -203,16 +203,16 @@ export default function BlogAugust2026Page() {
               Der Effekt ist messbar: 7 von 10 Frauen fühlten sich laut der Studie nach der
               Reddit-Nutzung besser auf ärztliche Gespräche vorbereitet. 47 % gaben an,
               dadurch besser einschätzen zu können, was „normal" und was
-              „besorgniserregend" ist — gegenüber 20 % bei Frauen, die Reddit nicht nutzen.
+              „besorgniserregend" ist, gegenüber 20 % bei Frauen, die Reddit nicht nutzen.
               Und 39 % gingen selbstbewusster in Arzttermine, verglichen mit 16 % ohne
               Reddit-Nutzung.
             </p>
             <p>
-              Das ist nachvollziehbar — und trotzdem kein Ersatz für eine Diagnose.
+              Das ist nachvollziehbar. Trotzdem ist es kein Ersatz für eine Diagnose.
               Erfahrungsberichte ersetzen keine ärztliche Abklärung, und nicht jede Empfehlung
               aus einem Forum ist für den eigenen Körper richtig. Genau deshalb versuchen wir
               bei Aera, diese Lücke anders zu schließen: mit KI, die ausschließlich auf
-              geprüften Quellen wie AWMF-Leitlinien und PubMed-Studien basiert — nicht auf
+              geprüften Quellen wie AWMF-Leitlinien und PubMed-Studien basiert, nicht auf
               Meinungen, so gut gemeint sie auch sein mögen.
             </p>
           </div>
@@ -222,7 +222,7 @@ export default function BlogAugust2026Page() {
               Warum Aera hier bewusst anders ansetzt
             </p>
             <p className="text-sm text-on-surface-variant font-body leading-relaxed">
-              Wir haben kein festes Ärzteteam — und sagen das offen, statt es zu
+              Wir haben kein festes Ärzteteam, und wir sagen das offen, statt es zu
               verschweigen. Statt dessen bauen wir auf KI, die ausschließlich auf geprüften
               Quellen basiert.{" "}
               <Link href="/experten" className="text-primary font-semibold hover:underline">
@@ -250,7 +250,7 @@ export default function BlogAugust2026Page() {
               benachteiligt haben.
             </p>
             <p>
-              Auch im Femtech-Bereich wird GLP-1 zunehmend als Querschnittsthema behandelt —
+              Auch im Femtech-Bereich wird GLP-1 zunehmend als Querschnittsthema behandelt:
               nicht als reines Gewichtsthema, sondern als Hebel bei PCOS, Fertilitätsplanung
               und Wechseljahresbeschwerden. Erste Anbieter erproben niedrig dosierte
               GLP-1-Ansätze gezielt für diese Übergänge, statt sie ausschließlich zur
@@ -259,7 +259,7 @@ export default function BlogAugust2026Page() {
             <p>
               Für uns bei Aera heißt das vor allem: GLP-1 ist kein Thema, das man isoliert
               betrachten sollte. Wer mit PCOS, Kinderwunsch oder Wechseljahresbeschwerden zu
-              tun hat, sollte wissen, wo diese Wirkstoffe helfen können — und wo die
+              tun hat, sollte wissen, wo diese Wirkstoffe helfen können und wo die
               Studienlage noch dünn ist.
             </p>
           </div>
@@ -285,13 +285,13 @@ export default function BlogAugust2026Page() {
             <p>
               Eine aktuelle Befragung zu Gesundheitsprioritäten liefert ein Ergebnis, das viele
               überraschen dürfte: 29 % der Frauen nennen Energie- und
-              Erschöpfungsmanagement als ihr wichtigstes Gesundheitsanliegen — noch vor
+              Erschöpfungsmanagement als ihr wichtigstes Gesundheitsanliegen, noch vor
               Gewichtsmanagement, Darmgesundheit und Hormonbalance.
             </p>
             <p>
               Das passt zu einem Muster, das wir auch in den Zone-of-Chaos-Debatten der
               vergangenen Monate gesehen haben: Erschöpfung wird selten isoliert behandelt,
-              obwohl sie eines der häufigsten und am schwersten einzuordnenden Symptome ist —
+              obwohl sie eines der häufigsten und am schwersten einzuordnenden Symptome ist,
               sowohl in der Perimenopause als auch bei Schilddrüsenerkrankungen oder
               hormonellen Dysbalancen. Wer „einfach nur müde" ist, bekommt in der
               Regelversorgung oft keine gezielte Abklärung, obwohl dahinter behandelbare
@@ -304,9 +304,9 @@ export default function BlogAugust2026Page() {
               Erschöpfung ernst nehmen
             </p>
             <p className="text-sm text-on-surface-variant font-body leading-relaxed">
-              Anhaltende Müdigkeit ist kein Charakterzug, sondern ein Symptom — und eines,
-              das sich oft auf konkrete hormonelle oder Schilddrüsen-bezogene Ursachen
-              zurückführen lässt.{" "}
+              Anhaltende Müdigkeit ist kein Charakterzug, sondern ein Symptom, das sich oft
+              auf konkrete hormonelle oder Schilddrüsen-bezogene Ursachen zurückführen
+              lässt.{" "}
               <Link href="/check" className="text-primary font-semibold hover:underline">
                 Starte den Symptom-Check
               </Link>
@@ -326,14 +326,14 @@ export default function BlogAugust2026Page() {
               Branchenanalysen zeichnen für 2026 ein klares Bild: Femtech verabschiedet sich
               vom reinen Symptom-Tracking und bewegt sich Richtung proaktiver,
               KI-gestützter Vorhersage. Statt nur zu dokumentieren, was bereits passiert ist,
-              sollen Anwendungen Muster erkennen, bevor Beschwerden auftreten — bei
+              sollen Anwendungen Muster erkennen, bevor Beschwerden auftreten, und zwar bei
               Schwangerschaft, Wechseljahren und Autoimmunerkrankungen gleichermaßen.
             </p>
             <p>
               Menopause- und Hormongesundheit bleiben dabei der am schnellsten wachsende
               Bereich innerhalb von Femtech, wie bereits unsere Juli-Ausgabe zeigte. Neu ist
               die Verschiebung der Erwartungshaltung: Nutzerinnen wollen nicht mehr nur
-              Daten sehen, sondern verständliche Einordnung — was diese Daten bedeuten und
+              Daten sehen, sondern verständliche Einordnung: was diese Daten bedeuten und
               was als Nächstes zu tun ist.
             </p>
           </div>
@@ -350,14 +350,14 @@ export default function BlogAugust2026Page() {
           <div className="prose prose-sm max-w-none text-on-surface-variant font-body leading-relaxed space-y-4">
             <p>
               Vier Entwicklungen, ein gemeinsamer Nenner: Frauen suchen sich ihre
-              Gesundheitsinformationen zunehmend dort, wo sie tatsächlich verstanden werden —
+              Gesundheitsinformationen zunehmend dort, wo sie tatsächlich verstanden werden:
               in Communities, nicht in Sprechzimmern, in denen ihnen im Schnitt zu wenig Zeit
               und Gehör gegeben wird. Das ist keine Randnotiz, sondern ein strukturelles
               Symptom einer Forschungs- und Versorgungslücke, die Jahrzehnte alt ist.
             </p>
             <p>
               Die gute Nachricht: Kapital, Forschung und Technologie beginnen, dieser Lücke
-              gezielt zu begegnen — von GLP-1-Anwendungen jenseits des Gewichts bis zu
+              gezielt zu begegnen, von GLP-1-Anwendungen jenseits des Gewichts bis zu
               vorausschauender Femtech. Die Herausforderung bleibt, all das so aufzubereiten,
               dass es bei Frauen ankommt, bevor sie überhaupt erst bei Reddit nach Antworten
               suchen müssen. Genau daran arbeiten wir bei Aera.
@@ -416,7 +416,7 @@ export default function BlogAugust2026Page() {
           </h2>
           <p className="text-on-primary/80 mb-8 max-w-lg mx-auto font-body">
             Trag dich auf die Warteliste ein und erhalte unseren monatlichen Newsletter
-            zur Frauengesundheit — kostenlos, ohne Werbung.
+            zur Frauengesundheit, kostenlos und ohne Werbung.
           </p>
           <Link
             href="/check"
