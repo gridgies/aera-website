@@ -287,6 +287,16 @@ export default function BlogMai2026Page() {
             </p>
           </div>
 
+          <div className="mt-6">
+            <Link
+              href="/themen/endometriose"
+              className="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all"
+            >
+              <span className="material-symbols-outlined text-base">arrow_forward</span>
+              Endometriose erkennen: Symptome und Diagnoseweg im Detail
+            </Link>
+          </div>
+
           <div className="mt-8 bg-surface-container-low rounded-2xl p-6 border border-outline-variant/10">
             <p className="text-xs font-bold uppercase tracking-[0.15em] text-on-surface/40 mb-4">
               Wann solltest du zur Ärztin?

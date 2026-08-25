@@ -46,10 +46,12 @@ const D = {
   darmHormone:    gitDate("src/app/themen/darm-und-hormone/page.tsx"),
   hrt2026:        gitDate("src/app/themen/hormonersatztherapie-2026/page.tsx"),
   glp1Pcos:       gitDate("src/app/themen/glp1-pcos-wechseljahre/page.tsx"),
+  endometriose:   gitDate("src/app/themen/endometriose/page.tsx"),
   // Blog
   blogIndex:      gitDate("src/app/blog/page.tsx"),
   blogMai2026:    gitDate("src/app/blog/mai-2026/page.tsx"),
   blogJuli2026:   gitDate("src/app/blog/juli-2026/page.tsx"),
+  blogAugust2026: gitDate("src/app/blog/august-2026/page.tsx"),
   // Data-driven page groups — date reflects last content update to the data file
   conditions:   gitDate("src/data/conditions.ts"),
   symptoms:     gitDate("src/data/symptoms.ts"),
@@ -79,10 +81,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/themen/darm-und-hormone`,           lastModified: D.darmHormone, changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE_URL}/themen/hormonersatztherapie-2026`,  lastModified: D.hrt2026,     changeFrequency: "monthly", priority: 0.85 },
     { url: `${BASE_URL}/themen/glp1-pcos-wechseljahre`,     lastModified: D.glp1Pcos,    changeFrequency: "monthly", priority: 0.80 },
+    { url: `${BASE_URL}/themen/endometriose`,               lastModified: D.endometriose, changeFrequency: "monthly", priority: 0.85 },
     // Blog
     { url: `${BASE_URL}/blog`,             lastModified: D.blogIndex,   changeFrequency: "weekly",  priority: 0.85 },
     { url: `${BASE_URL}/blog/juli-2026`,   lastModified: D.blogJuli2026, changeFrequency: "monthly", priority: 0.80 },
     { url: `${BASE_URL}/blog/mai-2026`,    lastModified: D.blogMai2026, changeFrequency: "monthly", priority: 0.80 },
+    { url: `${BASE_URL}/blog/august-2026`, lastModified: D.blogAugust2026, changeFrequency: "monthly", priority: 0.80 },
   ];
 
   const conditionPages: MetadataRoute.Sitemap = Object.values(CONDITIONS_DATA).map((c) => ({
