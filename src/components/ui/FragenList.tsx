@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { useState } from "react";
 import type { FrageData } from "@/data/fragenData";
 

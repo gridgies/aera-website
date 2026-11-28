@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { CONDITIONS_DATA } from "@/data/conditions";
 import { FRAGEN_LIST } from "@/data/fragenData";
 import { AGE_PAGES } from "@/data/agePages";

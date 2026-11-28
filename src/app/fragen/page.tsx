@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { FRAGEN_LIST } from "@/data/fragenData";
 import { breadcrumbSchema, medicalWebPageSchema, jsonLd } from "@/lib/schema";
 import { FragenList } from "@/components/ui/FragenList";

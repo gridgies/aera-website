@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { CONDITIONS, STEPS, TRUST_BADGES, PROBLEM_ITEMS } from "@/lib/constants";
 import { WaitlistForm } from "@/components/ui/WaitlistForm";
 import { faqSchema, jsonLd } from "@/lib/schema";

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { breadcrumbSchema, jsonLd } from "@/lib/schema";
 import { ogUrl } from "@/lib/og";
 

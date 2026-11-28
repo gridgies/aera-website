@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { FRAGEN_DATA, FRAGEN_LIST } from "@/data/fragenData";
 import { CONDITIONS_DATA } from "@/data/conditions";
 import { faqSchema, breadcrumbSchema, medicalWebPageSchema, jsonLd } from "@/lib/schema";

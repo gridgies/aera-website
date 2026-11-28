@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { createBrowserClient } from "@supabase/ssr";
 
 type Mode = "login" | "signup";

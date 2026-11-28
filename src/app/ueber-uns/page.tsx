@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { medicalWebPageSchema, organizationSchema, jsonLd } from "@/lib/schema";
 import { ogUrl } from "@/lib/og";
 

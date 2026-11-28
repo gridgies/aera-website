@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { QuizAnswer } from "@/types";
 import { berechneErgebnis, QuizResult, PROFILE_DEFINITIONS } from "@/lib/quizEngine";
 import { ResultEmailCapture } from "./ResultEmailCapture";

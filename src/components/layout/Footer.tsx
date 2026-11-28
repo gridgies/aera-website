@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 
 const CONDITION_LINKS = [
   { href: "/menopause", label: "Menopause" },

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { METHODOLOGY_STEPS, SCIENCE_PRINCIPLES } from "@/lib/constants";
 import { breadcrumbSchema, medicalWebPageSchema, jsonLd } from "@/lib/schema";
 import { ogUrl } from "@/lib/og";

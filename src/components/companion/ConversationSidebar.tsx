@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 
 const AGE_LABELS: Record<string, string> = {
   young:      "15–24 Jahre",

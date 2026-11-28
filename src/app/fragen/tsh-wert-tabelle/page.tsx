@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { breadcrumbSchema, faqSchema, medicalWebPageSchema, jsonLd } from "@/lib/schema";
 import { LeadMagnetCTA } from "@/components/ui/LeadMagnetCTA";
 import { ogUrl } from "@/lib/og";

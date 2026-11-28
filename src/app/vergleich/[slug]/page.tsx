@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { VERGLEICHE_DATA, VERGLEICHE_LIST } from "@/data/vergleiche";
 import { CONDITIONS_DATA } from "@/data/conditions";
 import { SYMPTOMS_DATA } from "@/data/symptoms";

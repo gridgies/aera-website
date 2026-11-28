@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 import { AGE_PAGES } from "@/data/agePages";
 import { faqSchema, breadcrumbSchema, medicalWebPageSchema, jsonLd } from "@/lib/schema";
 import { ogUrl } from "@/lib/og";

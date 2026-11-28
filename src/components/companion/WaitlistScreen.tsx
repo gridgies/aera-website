@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/PrefetchOnHoverLink";
 
 export function WaitlistScreen({ vorname }: { vorname: string | null }) {
   const greeting = vorname ? `Hallo ${vorname}` : "Hallo";
