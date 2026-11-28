@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Noto_Serif, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
@@ -8,17 +8,23 @@ import { EngagementTracker } from "@/components/ui/EngagementTracker";
 import { organizationSchema, websiteSchema, jsonLd } from "@/lib/schema";
 import { Analytics } from "@vercel/analytics/next";
 
-const notoSerif = Noto_Serif({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  style: ["normal", "italic"],
+// Self-hosted (latin subset, variable weight) instead of next/font/google:
+// Google Fonts serves `/l/font?kit=…&skey=…` URLs to Vercel build machines,
+// which Turbopack's Google font loader can't parse (build fails).
+const notoSerif = localFont({
+  src: [
+    { path: "./fonts/noto-serif-latin-var.woff2", weight: "400 700", style: "normal" },
+    { path: "./fonts/noto-serif-italic-latin-var.woff2", weight: "400 700", style: "italic" },
+  ],
   variable: "--font-noto-serif",
+  display: "swap",
 });
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+const manrope = localFont({
+  src: "./fonts/manrope-latin-var.woff2",
   variable: "--font-manrope",
+  weight: "200 800",
+  display: "swap",
 });
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
