@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { QUIZ_QUESTIONS } from "@/lib/constants";
+import { PROFILE_DEFINITIONS, type ProfileKey } from "@/lib/quizEngine";
+import { clientIp, isHoneypotFilled, isValidEmail, rateLimit, tooManyRequests } from "@/lib/requestGuard";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 interface QuizSubmitBody {
@@ -403,13 +405,69 @@ function buildEmailHtml(body: QuizSubmitBody): string {
 }
 
 // ─── Route handler ────────────────────────────────────────────────────────────
+// Validates the untrusted request and rebuilds the body from known values.
+// The title shown in subject/HTML comes from PROFILE_DEFINITIONS, never from
+// the client — otherwise anyone could send arbitrary branded HTML from
+// check@aerahealth.de to any address.
+function sanitize(raw: unknown): QuizSubmitBody | null {
+  if (!raw || typeof raw !== "object") return null;
+  const r = raw as Record<string, unknown>;
+  if (!isValidEmail(r.email)) return null;
+  const result = r.result as Record<string, unknown> | undefined;
+  if (!result || typeof result !== "object") return null;
+  const key = result.primaryKey;
+  if (typeof key !== "string" || !Object.prototype.hasOwnProperty.call(PROFILE_DEFINITIONS, key)) return null;
+  const profile = PROFILE_DEFINITIONS[key as ProfileKey];
+
+  if (!Array.isArray(r.answers) || r.answers.length > 50) return null;
+  const answers: QuizSubmitBody["answers"] = [];
+  for (const a of r.answers as unknown[]) {
+    const q = (a as Record<string, unknown>)?.questionId;
+    const o = (a as Record<string, unknown>)?.selectedOption;
+    const okOpt = (v: unknown) => Number.isInteger(v) && (v as number) >= 0 && (v as number) < 50;
+    if (!Number.isInteger(q)) return null;
+    if (Array.isArray(o) ? o.length > 20 || !o.every(okOpt) : !okOpt(o)) return null;
+    answers.push({ questionId: q as number, selectedOption: o as number | number[] });
+  }
+
+  const klarheitNum = Number(result.klarheit);
+  const scores: Record<string, number> = {};
+  if (result.scores && typeof result.scores === "object") {
+    for (const [k, v] of Object.entries(result.scores as Record<string, unknown>).slice(0, 20)) {
+      if (k.length <= 4 && Number.isFinite(Number(v))) scores[k] = Number(v);
+    }
+  }
+  const ageGroup = typeof result.ageGroup === "string" && /^[a-z0-9_-]{1,20}$/i.test(result.ageGroup) ? result.ageGroup : "";
+
+  return {
+    email: (r.email as string).trim().toLowerCase(),
+    answers,
+    result: {
+      primaryKey: key,
+      primaryTitel: profile.titel,
+      klarheit: Number.isFinite(klarheitNum) ? Math.max(0, Math.min(100, Math.round(klarheitNum))) : 0,
+      ageGroup,
+      scores,
+      noPattern: result.noPattern === true,
+      lowScore: result.lowScore === true,
+    },
+  };
+}
+
 export async function POST(req: NextRequest) {
   try {
-    const body: QuizSubmitBody = await req.json();
+    const raw = await req.json();
+    // Bot filled the hidden field: pretend success, send nothing.
+    if (isHoneypotFilled(raw)) return NextResponse.json({ ok: true });
 
-    if (!body.email || !body.email.includes("@")) {
-      return NextResponse.json({ error: "Invalid email" }, { status: 400 });
+    if (!rateLimit(`quiz:${clientIp(req)}`, 5, 10 * 60_000)) return tooManyRequests();
+
+    const body = sanitize(raw);
+    if (!body) {
+      return NextResponse.json({ error: "Invalid request" }, { status: 400 });
     }
+    // At most 2 result emails per address per hour (stops mail-bombing one inbox).
+    if (!rateLimit(`quiz-mail:${body.email}`, 2, 60 * 60_000)) return tooManyRequests();
 
     const errors: string[] = [];
 

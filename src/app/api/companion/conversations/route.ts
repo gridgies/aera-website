@@ -1,8 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseServer } from "@/lib/supabase-server";
+import { COMPANION_ENABLED, companionDisabledResponse } from "@/lib/requestGuard";
 
 // GET /api/companion/conversations — list all conversations for the user
 export async function GET() {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 
@@ -21,6 +23,7 @@ export async function GET() {
 
 // POST /api/companion/conversations — create a new conversation
 export async function POST() {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 
@@ -38,6 +41,7 @@ export async function POST() {
 
 // PATCH /api/companion/conversations — update conversation title
 export async function PATCH(request: NextRequest) {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 

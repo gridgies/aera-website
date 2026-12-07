@@ -40,6 +40,8 @@ export async function proxy(request: NextRequest) {
   return supabaseResponse;
 }
 
-export const proxyConfig = {
+// Must be named `config`, otherwise Next ignores the matcher and runs the
+// proxy (incl. a Supabase auth call) on every single request.
+export const config = {
   matcher: ["/companion/:path*"],
 };

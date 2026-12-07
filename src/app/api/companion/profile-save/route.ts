@@ -1,11 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseServer } from "@/lib/supabase-server";
+import { COMPANION_ENABLED, companionDisabledResponse } from "@/lib/requestGuard";
 
 /**
  * POST /api/companion/profile-save
  * Saves quiz results to an already-authenticated user's profile.
  */
 export async function POST(request: NextRequest) {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 

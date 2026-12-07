@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Honeypot } from "@/components/ui/Honeypot";
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
@@ -26,6 +27,7 @@ export function KontaktForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const website = new FormData(e.currentTarget as HTMLFormElement).get("website") ?? "";
     setStatus("loading");
     setErrorMsg("");
 
@@ -33,7 +35,7 @@ export function KontaktForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, website }),
       });
 
       const data = await res.json();
@@ -156,6 +158,7 @@ export function KontaktForm() {
               onSubmit={handleSubmit}
               className="bg-surface-container-lowest rounded-3xl p-10 md:p-12 shadow-sm space-y-6"
             >
+              <Honeypot />
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
                   <label

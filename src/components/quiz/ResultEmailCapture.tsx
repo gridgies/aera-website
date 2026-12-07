@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { createBrowserClient } from "@supabase/ssr";
 import { QuizAnswer } from "@/types";
 import { QuizResult } from "@/lib/quizEngine";
+import { COMPANION_ENABLED } from "@/lib/features";
+import { Honeypot } from "@/components/ui/Honeypot";
 
 interface Props {
   result: QuizResult;
@@ -277,6 +279,7 @@ function EmailOnlyForm({ result, answers }: Props) {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!isValid) return;
+    const website = new FormData(e.currentTarget as HTMLFormElement).get("website") ?? "";
     setState("loading");
     setErrorMsg("");
 
@@ -286,6 +289,7 @@ function EmailOnlyForm({ result, answers }: Props) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           email,
+          website,
           answers,
           result: {
             primaryKey:   result.primary.key,
@@ -323,6 +327,7 @@ function EmailOnlyForm({ result, answers }: Props) {
         Nur Auswertung per E-Mail
       </h3>
       <form onSubmit={handleSubmit} className="space-y-3">
+        <Honeypot />
         <input
           type="email"
           required
@@ -444,6 +449,17 @@ function LoggedInProfileSave({ result, answers }: Props) {
 
 // ─── Main exported component ──────────────────────────────────────────────────
 export function ResultEmailCapture({ result, answers }: Props) {
+  if (!COMPANION_ENABLED) {
+    return (
+      <section className="px-6 max-w-4xl mx-auto pb-16">
+        <EmailOnlyForm result={result} answers={answers} />
+      </section>
+    );
+  }
+  return <ResultEmailCaptureWithCompanion result={result} answers={answers} />;
+}
+
+function ResultEmailCaptureWithCompanion({ result, answers }: Props) {
   const [mode, setMode] = useState<Mode>("companion");
   const [isLoggedIn, setIsLoggedIn] = useState<boolean | null>(null);
 

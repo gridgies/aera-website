@@ -1,3 +1,4 @@
+import { timingSafeEqual } from "crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase";
 import { buildApprovalEmailHtml, buildApprovalEmailText } from "@/lib/emails";
@@ -12,8 +13,14 @@ import { buildApprovalEmailHtml, buildApprovalEmailText } from "@/lib/emails";
  */
 export async function POST(request: NextRequest) {
   const authHeader = request.headers.get("authorization") ?? "";
-  const token = authHeader.replace("Bearer ", "");
-  if (!token || token !== process.env.ADMIN_SECRET) {
+  const token = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
+  const expected = process.env.ADMIN_SECRET ?? "";
+  const ok =
+    token.length > 0 &&
+    expected.length > 0 &&
+    token.length === expected.length &&
+    timingSafeEqual(Buffer.from(token), Buffer.from(expected));
+  if (!ok) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 

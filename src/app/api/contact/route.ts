@@ -1,10 +1,22 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase";
+import { clientIp, isHoneypotFilled, isValidEmail, optionalText, rateLimit, tooManyRequests } from "@/lib/requestGuard";
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { name, email, subject, message } = body;
+    if (isHoneypotFilled(body)) {
+      return NextResponse.json({ message: "Deine Nachricht wurde erfolgreich gesendet. Wir melden uns bald!" }, { status: 201 });
+    }
+    if (!rateLimit(`contact:${clientIp(request)}`, 5, 10 * 60_000)) return tooManyRequests();
+
+    const { email } = body;
+    const name = optionalText(body.name, 100);
+    const subject = optionalText(body.subject, 200);
+    const message = optionalText(body.message, 5000);
+    if (name === undefined || subject === undefined || message === undefined) {
+      return NextResponse.json({ error: "Eingabe zu lang. Bitte kürze deine Nachricht." }, { status: 400 });
+    }
 
     if (!name || !email || !message) {
       return NextResponse.json(
@@ -13,7 +25,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    if (!email.includes("@")) {
+    if (!isValidEmail(email)) {
       return NextResponse.json(
         { error: "Bitte gib eine gültige E-Mail-Adresse an." },
         { status: 400 }
@@ -21,10 +33,10 @@ export async function POST(request: NextRequest) {
     }
 
     const { error } = await getSupabaseAdmin().from("contact_submissions").insert({
-      name: name.trim(),
+      name,
       email: email.toLowerCase().trim(),
-      subject: subject?.trim() || null,
-      message: message.trim(),
+      subject,
+      message,
       status: "new",
     });
 

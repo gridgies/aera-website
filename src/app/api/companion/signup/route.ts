@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase";
 import { buildWaitlistEmailHtml, buildWaitlistEmailText } from "@/lib/emails";
+import { COMPANION_ENABLED, companionDisabledResponse } from "@/lib/requestGuard";
 
 /**
  * POST /api/companion/signup
@@ -8,6 +9,7 @@ import { buildWaitlistEmailHtml, buildWaitlistEmailText } from "@/lib/emails";
  * Users land on the waitlist (approved = false) until manually approved.
  */
 export async function POST(request: NextRequest) {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const body = await request.json();
   const { vorname, email, password, profile } = body;
 

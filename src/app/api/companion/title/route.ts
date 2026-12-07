@@ -2,9 +2,11 @@ import { NextRequest, NextResponse } from "next/server";
 import { generateText } from "ai";
 import { anthropic } from "@ai-sdk/anthropic";
 import { getSupabaseServer } from "@/lib/supabase-server";
+import { COMPANION_ENABLED, companionDisabledResponse } from "@/lib/requestGuard";
 
 // POST /api/companion/title — generate a short title from the first user message
 export async function POST(request: NextRequest) {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 

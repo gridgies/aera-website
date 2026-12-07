@@ -6,7 +6,14 @@ export async function GET(request: NextRequest) {
   const { searchParams, origin } = new URL(request.url);
   const token_hash = searchParams.get("token_hash");
   const type = searchParams.get("type") as "signup" | "email" | "recovery" | "invite" | null;
-  const next = searchParams.get("next") ?? "/companion";
+  // Only same-site paths: `new URL(next, origin)` would happily follow an
+  // absolute or protocol-relative URL to another site (open redirect).
+  const rawNext = searchParams.get("next") ?? "/companion";
+  const next =
+    rawNext.startsWith("/") && !rawNext.startsWith("//") && !rawNext.startsWith("/\\") &&
+    new URL(rawNext, origin).origin === origin
+      ? rawNext
+      : "/companion";
 
   if (token_hash && type) {
     const cookieStore = await cookies();

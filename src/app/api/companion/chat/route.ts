@@ -3,6 +3,7 @@ import { streamText, UIMessage, convertToModelMessages, isTextUIPart } from "ai"
 import { anthropic } from "@ai-sdk/anthropic";
 import { getSupabaseServer } from "@/lib/supabase-server";
 import { buildSystemPrompt } from "@/lib/companionPrompt";
+import { COMPANION_ENABLED, companionDisabledResponse } from "@/lib/requestGuard";
 
 const MAX_MESSAGES_PER_CONVERSATION = 30;
 const MAX_HISTORY_SENT_TO_AI = 6;
@@ -10,6 +11,7 @@ const MAX_TOKENS_PER_RESPONSE = 900;
 const BETA_USER_MESSAGE_LIMIT = 5;
 
 export async function POST(request: NextRequest) {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 

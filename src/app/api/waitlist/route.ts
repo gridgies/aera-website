@@ -1,12 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase";
+import { clientIp, isValidEmail, optionalText, rateLimit, tooManyRequests } from "@/lib/requestGuard";
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { email, topic } = body;
+    if (!rateLimit(`waitlist:${clientIp(request)}`, 5, 10 * 60_000)) return tooManyRequests();
+    const { email } = body;
+    const topic = optionalText(body.topic, 100);
 
-    if (!email || !email.includes("@")) {
+    if (!isValidEmail(email) || topic === undefined) {
       return NextResponse.json(
         { error: "Bitte gib eine gültige E-Mail-Adresse an." },
         { status: 400 }

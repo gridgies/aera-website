@@ -1,8 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseServer } from "@/lib/supabase-server";
+import { COMPANION_ENABLED, companionDisabledResponse } from "@/lib/requestGuard";
 
 // GET /api/companion/messages?conversationId=xxx
 export async function GET(request: NextRequest) {
+  if (!COMPANION_ENABLED) return companionDisabledResponse();
   const supabase = await getSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
 
